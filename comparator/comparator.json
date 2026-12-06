@@ -1,0 +1,33 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DingClutter",
+  "theorem_names": [
+    "DingClutter.lemma_2_2_r_ideal_polyhedral",
+    "DingClutter.lemma_2_3_Jk_and_lehman_bounds",
+    "DingClutter.lemma_2_4_basic_mm_structure",
+    "DingClutter.example_3_1_H5_unweighted_minimal",
+    "DingClutter.theorem_3_2_weighted_equivalence",
+    "DingClutter.theorem_3_3_NStar_family",
+    "DingClutter.proposition_3_4_N3star_minor_minimal",
+    "DingClutter.theorem_3_5_scalar_gap_bound",
+    "DingClutter.corollary_3_6_r3_scalar_consequences",
+    "DingClutter.theorem_4_1_common_apex_structure",
+    "DingClutter.lemma_4_2_contraction_deletion_ceiling",
+    "DingClutter.theorem_4_3_boundary_exclusion_r6789",
+    "DingClutter.lemma_4_4_allr_common_apex_tools",
+    "DingClutter.theorem_4_5_U1_6_and_r8_exclusion",
+    "DingClutter.corollary_4_6_common_apex_exclusion_r3_to_r8",
+    "DingClutter.lemma_5_1_sharp_displacement",
+    "DingClutter.theorem_5_2_sharp_pure_deletion",
+    "DingClutter.lemma_5_3_protected_deletion",
+    "DingClutter.theorem_5_4_sharp_dc_exclusions",
+    "DingClutter.theorem_5_5_nonsharp_excess_and_parity"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
