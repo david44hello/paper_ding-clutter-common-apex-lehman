@@ -92,9 +92,10 @@ status:
     Classical.choice, Quot.sound), with zero custom axioms, zero external hypotheses, zero
     native_decide, and zero sorry anywhere in lean/DingClutter/ or lean/RegistrySolution.lean.
     The self-contained Mathlib-only Palomar challenge (lean/RegistryChallenge.lean, 603 lines /
-    28.4 KiB, module mode, namespace DingClutter) compares all 11 flagship theorems,
-    propositions, and headline corollaries (Theorems 3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4,
-    5.5; Proposition 3.4; Corollary 4.6) directly against lean/RegistrySolution.lean. The
+    28.4 KiB, module mode, namespace DingClutter, statement-side Comparator scaffolding
+    containing 11 deliberate sorry stubs for the compared targets) compares all 11 flagship
+    theorems, propositions, and headline corollaries (Theorems 3.2, 3.3, 3.5, 4.1, 4.3, 4.5,
+    5.2, 5.4, 5.5; Proposition 3.4; Corollary 4.6) directly against lean/RegistrySolution.lean. The
     companion library DingClutter.Paper.Statements and 20-target comparator under comparator/
     additionally prove and compare all 9 supporting numbered results (Lemmas 2.2-2.4, Example
     3.1, Corollary 3.6, and Lemmas 4.2, 4.4, 5.1, 5.3). Explicitly NOT formalized in Lean:
