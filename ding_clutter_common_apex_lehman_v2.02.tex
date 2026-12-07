@@ -14,6 +14,8 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{openproblem}[theorem]{Open Problem}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \newtheorem{example}[theorem]{Example}
@@ -55,7 +57,7 @@ Common-Apex (Ranks 3--8) and Infinite Lehman-Minor Families}}
 
 \author{Dave Goel}
 
-\date{\small First version: December 6, 2026. This version (2.01): December 7, 2026.}
+\date{\small First version: December 6, 2026. This version (2.02): December 7, 2026.}
 
 \begin{document}
 \maketitle
@@ -63,7 +65,7 @@ Common-Apex (Ranks 3--8) and Infinite Lehman-Minor Families}}
 \begin{abstract}
 A clutter is a finite family of pairwise incomparable subsets of a ground set. For an integer $r \ge 1$, its $r$-cover number $\tau_r$ is the minimum total multiplicity of a vertex multiset hitting every edge at least $r$ times, with ordinary covering number $\tau := \tau_1$. In 1993, Guoli Ding proved that every minor-minimal clutter satisfying $\tau_2 < 2\tau$ either contains a degenerate projective plane $J_k$ ($k \ge 2$) as a minor or has minimum edges and minimum covers obeying Alfred Lehman's square-matrix core identity, and conjectured that the same dichotomy holds for every integer $r \ge 2$. The conjecture has remained open for every $r \ge 3$ for over three decades.
 
-We establish three structural advances for $r \ge 3$. First, calling a clutter \emph{$r$-ideal} if $\tau_r^{(w)} = r\tau^{(w)}$ for all nonnegative integer weights $w$ (and \emph{ideal} if $r$-ideal for all $r \ge 1$), we prove Ding's unweighted conjecture at rank $r$ is equivalent to characterizing minor-minimal non-$r$-ideal clutters for all $r \ge 2$. When $\min|e| = r$ and all proper minors are $r$-ideal, we prove $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal ($k \ge 2$) of the $r$-edges. We also build an all-$r$ family ($r \ge 3$) of Lehman-core clutters that are not minimally non-ideal: at $r = 3$, exhaustive computer search confirms its $14$-vertex member is minor-minimal non-$3$-ideal—refuting the strengthening to minimal non-idealness—whereas every $r \ge 4$ member has a triangle minor. Second, for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose $r$-edges share a common apex, we prove universal order and edge-size bounds and rule out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, for minor-minimal non-$r$-ideal clutters $\cN$ with $\min|e| = r$ whose $r$-edges need at least two vertices to cover, we consider proper Lehman minors $\cN \setminus D / C$ on $m$ vertices with minimum edge size $q \ge r + 1$ and covering number $s \ge 2$ (so $m \ge rs + 1$): at sharp order $m = rs + 1$, we rule out infinite families under pure deletions ($C = \emptyset$, $r \ge 3$) and under $(|D|, |C|) \in \{(2, 1), (2, 2)\}$ ($r \ge 4$), and we establish excess and parity laws when $m > rs + 1$. The main results are verified in Lean.\footnote{Theorems~3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and~5.5, Proposition~3.4, and Corollary~4.6 are proved in Lean~4 from Lean's three standard axioms alone, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1} while all supporting numbered results (Lemmas~2.2--2.4, 4.2, 4.4, 5.1, and~5.3, Example~3.1, and Corollary~3.6) are likewise proved and comparator-checked in the Lean source: \url{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean}}
+We establish three structural advances for $r \ge 3$. First, calling a clutter \emph{$r$-ideal} if $\tau_r^{(w)} = r\tau^{(w)}$ for all nonnegative integer weights $w$ (and \emph{ideal} if $r$-ideal for all $r \ge 1$), we prove Ding's unweighted conjecture at rank $r$ is equivalent to characterizing minor-minimal non-$r$-ideal clutters for all $r \ge 2$. When $\min|e| = r$ and all proper minors are $r$-ideal, we prove $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal ($k \ge 2$) of the $r$-edges. We also build an infinite family (one for each $r \ge 3$) of Lehman-core clutters that are not minimally non-ideal: at $r = 3$, exhaustive computer search confirms its $14$-vertex member is minor-minimal non-$3$-ideal—refuting the strengthening to minimal non-idealness—whereas every $r \ge 4$ member has a triangle minor. Second, for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose $r$-edges share a common apex, we prove universal order and edge-size bounds and rule out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, for minor-minimal non-$r$-ideal clutters $\cN$ with $\min|e| = r$ whose $r$-edges need at least two vertices to cover, we consider proper Lehman minors $\cN \setminus D / C$ on $m$ vertices with minimum edge size $q \ge r + 1$ and covering number $s \ge 2$ (so $m \ge rs + 1$): at the minimum order $m = rs + 1$, we rule out infinite families under pure deletions ($C = \emptyset$, $r \ge 3$) and under $(|D|, |C|) \in \{(2, 1), (2, 2)\}$ ($r \ge 4$), and we establish excess and parity laws when $m > rs + 1$. The main results are verified in Lean.\footnote{Theorems~3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and~5.5, Proposition~3.4, and Corollary~4.6 are proved in Lean~4 from Lean's three standard axioms alone, checked with lake comparator using nanoda 0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1} while all supporting numbered results (Lemmas~2.2--2.4, 4.2, 4.4, 5.1, and~5.3, Example~3.1, and Corollary~3.6) are likewise proved and comparator-checked in the Lean source: \url{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean}}
 \end{abstract}
 
 \section{Introduction}
@@ -71,7 +73,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
 
 \begin{figure}[p]
 \centering
-\resizebox{\textwidth}{!}{%
+\resizebox{0.90\textwidth}{!}{%
 \begin{tikzpicture}[
     font=\small,
     >=Stealth,
@@ -96,7 +98,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
 \node[colhead] at (-4.1, 9.85) {BEFORE (Ding 1993; Lehman 1979)};
 \node[colhead] at (4.1, 9.85) {AFTER (This Paper)};
 
-\node[panellabel] at (-7.75, 9.25) {(a) Rank-$r$ Regime: Weighted Equivalence, Scalar Gap, and Non-mni Lehman Cores};
+\node[panellabel, font=\bfseries\small] at (-7.75, 9.25) {(a) Rank-$r$ Regime: Weighted Equivalence, Gap Bound, and Minimally Non-Ideal Cores};
 
 \begin{scope}[shift={(-4.1, 7.62)}]
     \draw[black!25, rounded corners=3pt] (-3.65, -1.28) rectangle (3.65, 1.28);
@@ -110,7 +112,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \node[boxprior, minimum width=0.96cm, minimum height=0.66cm, inner sep=1.5pt] at (-1.35, 0.34) {\scriptsize Ding\\[-2pt]\tiny 1993};
     \node[boxopen, minimum width=4.22cm, minimum height=0.66cm, inner sep=1.5pt] at (1.38, 0.34) {\scriptsize ?};
 
-    \node[font=\scriptsize, anchor=east, align=right] at (-1.92, -0.60) {MNI\\[-1pt]forcing};
+    \node[font=\scriptsize, anchor=east, align=right] at (-1.92, -0.60) {mni\\[-1pt]forcing};
     \node[boxprior, minimum width=0.96cm, minimum height=0.80cm, inner sep=1.5pt] at (-1.35, -0.60) {\scriptsize holds\\[-2pt]\tiny ($J_k$-free)};
     \node[boxopen, minimum width=4.22cm, minimum height=0.80cm, inner sep=1.5pt] at (1.38, -0.60) {\scriptsize non-mni Lehman cores? (?)};
 \end{scope}
@@ -129,7 +131,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \node[boxprior, minimum width=0.96cm, minimum height=0.66cm, inner sep=1.5pt] at (-1.35, 0.34) {\scriptsize prior};
     \node[boxnew, minimum width=4.22cm, text width=4.06cm, minimum height=0.66cm, inner sep=1.5pt] at (1.38, 0.34) {\scriptsize\textbf{All $r \ge 3$:} wt.\ equiv.\ \& gap $\le k{-}2$};
 
-    \node[font=\scriptsize, anchor=east, align=right] at (-1.92, -0.60) {MNI\\[-1pt]forcing};
+    \node[font=\scriptsize, anchor=east, align=right] at (-1.92, -0.60) {mni\\[-1pt]forcing};
     \node[boxprior, minimum width=0.96cm, minimum height=0.80cm, inner sep=1.5pt] at (-1.35, -0.60) {\scriptsize prior};
 
     \node[boxfail, minimum width=1.42cm, minimum height=0.80cm, inner sep=1pt] at (-0.02, -0.60) {};
@@ -140,7 +142,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \node[font=\tiny\bfseries, text=black, fill=white, fill opacity=0.80, text opacity=1, inner sep=0.8pt, align=center] at (0.22, -0.60) {FALSE\\[-1pt]$\cN_3^*$, $14$};
 
     \node[boxfail, minimum width=1.70cm, minimum height=0.80cm, inner sep=1pt] at (1.63, -0.60) {};
-    \begin{scope}[shift={(1.05, -0.62)}]
+    \begin{scope}[shift={(0.95, -0.62)}]
         \draw[failline!90!black, line width=0.85pt, fill=white, fill opacity=0.88] (90:0.18cm) -- (210:0.18cm) -- (330:0.18cm) -- cycle;
         \fill[failline!90!black] (90:0.18cm) circle (0.028cm) (210:0.18cm) circle (0.028cm) (330:0.18cm) circle (0.028cm);
     \end{scope}
@@ -175,7 +177,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \node[font=\scriptsize, text=newfill!85!black, align=center] at (0, -0.78) {\textbf{All $r \ge 3$:} $\tau(\cN_0)=1$, $n \le (r-1)\lfloor r/2\rfloor + 1$,\\$r_{\mathrm{next}} \le r+\lfloor\sqrt{r-2}\rfloor-1$, $|U_1|\ge 7$ ($r\ge 8$)};
 \end{scope}
 
-\node[panellabel, font=\bfseries\small] at (-7.75, 2.25) {(c) Lehman Minors $\cM = \cN \setminus D / C$ ($\tau(\cN_r) \ge 2$): Sharp Grid ($m = rs + 1$) \& Nonsharp Ray};
+\node[panellabel, font=\bfseries\small] at (-7.75, 2.25) {(c) Lehman Minors $\cM = \cN \setminus D / C$ ($\tau(\cN_r) \ge 2$): Minimum ($m = rs + 1$) \& Larger Orders};
 
 \begin{scope}[shift={(-4.1, -0.55)}]
     \draw[black!25, rounded corners=3pt] (-3.65, -2.45) rectangle (3.65, 2.45);
@@ -233,7 +235,7 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \draw[->, line width=1.1pt, black!60] (-3.35, -0.16) -- (3.46, -0.16);
     \fill[black!65] (-1.62, -0.16) circle (0.06cm);
     \node[font=\tiny\bfseries, anchor=north] at (-1.62, -0.20) {$m = rs + 1$};
-    \node[font=\tiny, anchor=north] at (1.15, -0.20) {$m > rs + 1$ (nonsharp)};
+    \node[font=\tiny, anchor=north] at (1.15, -0.20) {$m > rs + 1$};
     \node[font=\scriptsize, text=black!65] at (0.86, 0.14) {excess \& parity laws? (?)};
     \node[font=\tiny\bfseries, anchor=east] at (-1.86, 0.14) {Order $m$:};
 \end{scope}
@@ -247,17 +249,17 @@ We establish three structural advances for $r \ge 3$. First, calling a clutter \
     \fill[newfill!85!black] (-1.62, -0.16) circle (0.06cm);
     \node[font=\tiny\bfseries, text=newfill!85!black, anchor=north] at (-1.62, -0.20) {$m = rs + 1$};
     \node[font=\tiny, text=newfill!85!black, anchor=north] at (1.15, -0.20) {$m > rs + 1$ ($d{=}1$ or $q{=}r{+}1$)};
-    \node[font=\scriptsize\bfseries, text=white] at (0.86, 0.14) {$r\!\sum e_i \le (m{-}rs)(m{-}h)$ \& parity};
+    \node[font=\scriptsize\bfseries, text=white] at (0.86, 0.14) {Excess bound \& parity laws};
     \node[font=\tiny\bfseries, anchor=east] at (-1.86, 0.14) {Order $m$:};
 \end{scope}
 
 \end{tikzpicture}%
 }
-\caption{Visual before-and-after overview of the results proved in this paper for Guoli Ding's (1993) clutter conjecture~\cite{Ding1993}. Pale green indicates prior results (Ding 1993 at $r = 2$); dark green indicates theorems proved in this paper; hatched red indicates disproofs or failures of minor-minimality; dashed light gray (?) indicates open cases. Here $\cN_r$ denotes the sub-clutter of minimum $r$-edges, $\cN_0 := \cN \setminus d_0$ denotes the apex-free sub-clutter (Panel~(b)), $\cM := \cN \setminus D / C$ denotes a proper Lehman minor on $m$ vertices with minimum edge size $q$, covering number $s$, and $d = qs - m$ (Panel~(c)), $U_1$ is the common intersection of apex-free edges, and $r_{\mathrm{next}}$ is the next smallest edge size. In Panel~(a), Theorem~\ref{thm:equiv} establishes weighted equivalence for all $r \ge 2$ and Theorem~\ref{thm:gap-bound} bounds $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal of $\cN_r$; $\cN_3^*$ ($n = 14$) is a computer-verified minor-minimal non-$3$-ideal, non-mni Lehman core (Proposition~\ref{prop:N3star-minimal}), while $\cN_r^*$ has a $C_3^2$ triangle minor for all $r \ge 4$ (Theorem~\ref{thm:Nrstar}) and other non-mni cores at $r \ge 4$ remain open. In Panel~(b), $J_k$ ($k \ge 2$) are the sole common-apex obstructions at $r = 2$, whereas $\min|h| = r \ge 3$ excludes $J_k$ automatically. In Panel~(c), starred pure-deletion rows $(|D| \ge 3, 0)^*$ assume $D$ is an inclusion-minimal transversal of $\cN_r$ (automatic when $|D| = 2$), ``?~(bound)'' denotes $|D|(r-1) \ge 3r + 1$, and the $m > rs + 1$ ray summarizes the excess and odd-cycle / three-cover parity laws of Theorem~\ref{thm:nonsharp}.}
+\caption{Overview of the results proved in this paper for Guoli Ding's (1993) clutter conjecture~\cite{Ding1993} (before and after). Pale green indicates prior results (Ding 1993 at $r = 2$); dark green indicates theorems proved in this paper; hatched red indicates disproofs or failures of minor-minimality; dashed light gray (?) indicates open cases. Here mni abbreviates \emph{minimally non-ideal}, $n = |V|$ is the vertex count of $\cN$, $\cN_r$ denotes the sub-clutter of minimum $r$-edges, $d_0$ is their common apex and $\cN_0 := \cN \setminus d_0$ the apex-free sub-clutter (Panel~(b)), $\cM := \cN \setminus D / C$ denotes a proper Lehman minor on $m$ vertices with minimum edge size $q$, covering number $s$, and $d = qs - m$ (Panel~(c)), $U_1$ is the common intersection of apex-free edges, and $r_{\mathrm{next}}$ is the next smallest edge size. In Panel~(a), Theorem~\ref{thm:equiv} establishes weighted equivalence for all $r \ge 2$ and Theorem~\ref{thm:gap-bound} bounds $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal of $\cN_r$; $\cN_3^*$ ($n = 14$) is a computer-verified minor-minimal non-$3$-ideal Lehman core that is not minimally non-ideal (Proposition~\ref{prop:N3star-minimal}), while $\cN_r^*$ has a $C_3^2$ triangle minor for all $r \ge 4$ (Theorem~\ref{thm:Nrstar}) and other non-mni cores at $r \ge 4$ remain open. In Panel~(b), $J_k$ ($k \ge 2$) are the sole common-apex obstructions at $r = 2$, whereas $\min|e| = r \ge 3$ excludes $J_k$ automatically. In Panel~(c), starred pure-deletion rows $(|D| \ge 3, 0)^*$ assume $D$ is an inclusion-minimal transversal of $\cN_r$ (automatic when $|D| = 2$), ``?~(bound)'' denotes $|D|(r-1) \ge 3r + 1$, and the $m > rs + 1$ ray summarizes the excess and odd-cycle / three-cover parity laws of Theorem~\ref{thm:larger-order}.}
 \label{fig:tldr}
 \end{figure}
 
-Imagine a network of checkpoints (vertices) and required patrol routes (edges), none contained inside another; in combinatorial optimization, such a set system is called a \emph{clutter}. Suppose we must station guards at checkpoints so that every route contains at least $r$ guards, using as few guards in total as possible; denote this minimum by $\tau_r$, and write $\tau := \tau_1$ for the ordinary covering number. Repeating a minimum $1$-guard placement $r$ times always gives $\tau_r \le r\tau$. Usually nothing better is possible ($\tau_r = r\tau$), yet clever overlap can save a guard ($\tau_r < r\tau$): on a triangle of three checkpoints whose routes are the three pairs, $\tau = 2$, whereas placing one guard at each checkpoint covers every route twice with $\tau_2 = 3 < 4 = 2\tau$. Since $\frac{1}{r}\tau_r$ interpolates between integer covering $\tau$ and the LP fractional covering number $\tau^* = \lim_{r \to \infty}\frac{1}{r}\tau_r$, understanding when $\tau_r < r\tau$ occurs is central to combinatorial optimization. Figure~\ref{fig:tldr} on page~2 previews our main advances; we now state Guoli Ding's conjecture precisely.
+Imagine a network of checkpoints (vertices) and required patrol routes (edges), none contained inside another; in combinatorial optimization, such a set system is called a \emph{clutter}. Suppose we must station guards at checkpoints so that every route contains at least $r$ guards, using as few guards in total as possible; denote this minimum by $\tau_r$, and write $\tau := \tau_1$ for the ordinary covering number. Repeating a minimum $1$-guard placement $r$ times always gives $\tau_r \le r\tau$. Usually nothing better is possible ($\tau_r = r\tau$), yet clever overlap can save a guard ($\tau_r < r\tau$): on a triangle of three checkpoints whose routes are the three pairs, $\tau = 2$, whereas placing one guard at each checkpoint covers every route twice with $\tau_2 = 3 < 4 = 2\tau$. Since $\frac{1}{r}\tau_r$ interpolates between integer covering $\tau$ and the linear-programming fractional covering number $\tau^* = \lim_{r \to \infty}\frac{1}{r}\tau_r$, understanding when $\tau_r < r\tau$ occurs is central to combinatorial optimization. Figure~\ref{fig:tldr} on page~2 previews our main advances; we now state Guoli Ding's conjecture precisely.
 
 In 1993, Guoli Ding~\cite{Ding1993} characterized the exact minimal obstructions to $\tau_2 = 2\tau$ and posed a conjecture for every integer $r \ge 2$. Recall that a \emph{minor} of a clutter $\cH = (V, E)$ is obtained by repeatedly \emph{deleting} a vertex $v$ (keeping only edges avoiding $v$, denoted $\cH \setminus v$) or \emph{contracting} a vertex $v$ (removing $v$ from every edge and retaining only inclusion-minimal resulting sets, denoted $\cH / v$). For $k \ge 2$, the \emph{degenerate projective plane} $J_k$ is the clutter on $\{0, 1, \dots, k\}$ with edges $\{0, 1\}, \{0, 2\}, \dots, \{0, k\}$ and $\{1, 2, \dots, k\}$. A clutter $\cH$ on $n = |V|$ vertices satisfies \emph{Lehman's core property}~\cite{Lehman1979,Lehman1990} if its minimum-size edges (of common size $r_0 \ge 2$) and minimum-size covers (of common size $s_0 = \tau(\cH) \ge 2$) number $n$ each and their $n \times n$ incidence matrices $\overline{A}, \overline{B}$ can be ordered so that
 \begin{equation}
@@ -271,7 +273,7 @@ where $J_n$ is the $n \times n$ all-ones matrix, $I_n$ is the $n \times n$ ident
 \emph{For every integer $r \ge 2$, every minor-minimal clutter $\cH$ satisfying $\tau_r(\cH) < r\tau(\cH)$ either contains a $J_k$ minor ($k \ge 2$) or satisfies Lehman's core property~\eqref{eq:lehman-core}.}
 \medskip
 
-Ding~\cite{Ding1993} proved this conjecture for $r = 2$. Featured with high importance in the Open Problem Garden~\cite{OPG2007} and rooted directly in Alfred Lehman's width-length theorem~\cite{Lehman1979,Lehman1990}, Seymour's characterization of matroids with the max-flow min-cut (MFMC) property~\cite{Seymour1977}, Cornu\'ejols's monograph on packing and covering~\cite{Cornuejols2001}, and modern work on ideal clutters~\cite{ACGT2022,MPR2019,LM1998}, the conjecture has remained open for every $r \ge 3$ for more than thirty years. In essence, Ding's conjecture asks whether every finite-level integrality gap obstruction at level $r$ collapses to either a degenerate projective plane $J_k$ or Lehman's rigid square-matrix law~\eqref{eq:lehman-core}.
+Ding~\cite{Ding1993} proved this conjecture for $r = 2$. Featured in the Open Problem Garden~\cite{OPG2007} and rooted directly in Alfred Lehman's width-length theorem~\cite{Lehman1979,Lehman1990}, Seymour's characterization of matroids with the max-flow min-cut (MFMC) property~\cite{Seymour1977}, Cornu\'ejols's monograph on packing and covering~\cite{Cornuejols2001}, and modern work on ideal clutters~\cite{ACGT2022,MPR2019,LM1998}, the conjecture has remained open for every $r \ge 3$ for more than thirty years. Thus Ding's conjecture asks whether every minimal obstruction to $\tau_r = r\tau$ reduces either to a degenerate projective plane $J_k$ or to Lehman's matrix identity~\eqref{eq:lehman-core}.
 
 \begin{remark}[Clarification of the Open Problem Garden summary]
 \label{rem:opg}
@@ -280,9 +282,9 @@ Readers consulting the 2007 Open Problem Garden entry~\cite{OPG2007} should note
 
 \subsection{Main results}
 
-This paper establishes three structural advances on Ding's conjecture across arbitrary rank $r \ge 3$. First, we reduce Ding's unweighted conjecture to weighted $r$-idealness for every $r \ge 2$, bound the unweighted gap $r\tau - \tau_r$ whenever some edge avoids a minimum-edge transversal, and exhibit a $14$-vertex $r = 3$ obstruction showing that Ding's conjecture cannot be strengthened to minimal non-idealness (while its all-rank generalization loses minor-minimality for every $r \ge 4$). Second, we develop a universal theory for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose minimum edges share a common apex, ruling out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, when the minimum edges require at least two vertices to cover, we rule out infinite families of sharp-order Lehman minors under pure deletions and small contractions, and prove excess and parity bounds beyond sharp order.
+This paper establishes three structural advances on Ding's conjecture across arbitrary rank $r \ge 3$. First, we reduce Ding's unweighted conjecture to weighted $r$-idealness for every $r \ge 2$, bound the unweighted gap $r\tau - \tau_r$ whenever some edge avoids a minimum-edge transversal, and exhibit a $14$-vertex $r = 3$ obstruction showing that Ding's conjecture cannot be strengthened to minimal non-idealness (while its generalization to all $r \ge 4$ loses minor-minimality). Second, we develop a general theory for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose minimum edges share a common apex, ruling out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, when the minimum edges require at least two vertices to cover, we rule out infinite families of minimum-order ($m = rs + 1$) Lehman minors under pure deletions and small contractions, and prove excess and parity bounds for larger orders ($m > rs + 1$).
 
-All structural theorems in Sections~\ref{sec:base-layer}--\ref{sec:lehman-ext} are proved directly from proper-minor $r$-idealness, without invoking Ding's $r = 2$ theorem (which automatically yields $2$-idealness whenever $\min|h| = r \ge 3$, via Theorem~\ref{thm:equiv}) and without assuming $(r - 1)$-idealness of $\cN$ itself (i.e., without inducting on $r$). All proofs are analytic except Proposition~\ref{prop:N3star-minimal}, where minor-minimality of $\cN_3^*$ at $r = 3$ is established by exhaustive computer verification. Figure~\ref{fig:tldr} summarizes the before-and-after landscape visually, and Table~\ref{tab:before-after} records our main results alongside the best prior results.
+All structural theorems in Sections~\ref{sec:common-apex}--\ref{sec:lehman-ext} are proved directly from proper-minor $r$-idealness, without invoking Ding's $r = 2$ theorem (which automatically yields $2$-idealness whenever $\min|h| = r \ge 3$, via Theorem~\ref{thm:equiv}) and without assuming $(r - 1)$-idealness of $\cN$ itself (i.e., without inducting on $r$). All proofs are computer-free except Proposition~\ref{prop:N3star-minimal}, where minor-minimality of $\cN_3^*$ at $r = 3$ is established by exhaustive computer verification. Figure~\ref{fig:tldr} summarizes our results alongside prior work, and Table~\ref{tab:before-after} records our main results alongside the best prior results.
 
 \begin{table}[ht]
 \centering
@@ -292,13 +294,13 @@ All structural theorems in Sections~\ref{sec:base-layer}--\ref{sec:lehman-ext} a
 \toprule
 \textbf{Best result before this paper} & \textbf{New result in this paper} \\
 \midrule
-Ding~\cite{Ding1993} proved the scalar conjecture at $r = 2$; for $r \ge 3$ the exact weighted equivalence and general scalar gap bound were unrecorded. & \textbf{Weighted equivalence \& scalar gap (Theorems~\ref{thm:equiv}, \ref{thm:gap-bound}, Corollary~\ref{cor:r3-scalar}):} Logical equivalence of unweighted Ding's conjecture and weighted $r$-idealness for all $r \ge 2$, plus the all-$r \ge 3$ bound $r\tau(\cN) \le n + k - 2$ when $\min|h| = r$ and some edge avoids a $k$-element transversal $S$ of $\cN_r$ ($k \ge 2$), with $r = 3$ unweighted corollaries. \\
+Ding~\cite{Ding1993} proved the unweighted conjecture at $r = 2$; for $r \ge 3$ the exact weighted equivalence and general unweighted gap bound were unrecorded. & \textbf{Weighted equivalence \& unweighted gap (Theorems~\ref{thm:equiv}, \ref{thm:gap-bound}, Corollary~\ref{cor:r3-unweighted}):} Logical equivalence of Ding's unweighted conjecture and weighted $r$-idealness for all $r \ge 2$, plus the bound $r\tau(\cN) \le n + k - 2$ (for all $r \ge 3$) when $\min|h| = r$ and some edge avoids a $k$-element transversal $S$ of $\cN_r$ ($k \ge 2$), with $r = 3$ unweighted corollaries. \\
 \addlinespace[4pt]
-No minor-minimal non-$3$-ideal, non-mni Lehman-core clutter was previously documented for Ding's conjecture. & \textbf{Non-mni Lehman-core family $\cN_r^*$ (Theorem~\ref{thm:Nrstar}, Proposition~\ref{prop:N3star-minimal}):} Explicit construction for all $r \ge 3$ ($n = 2r^2 - r - 1$) with $\overline{A}\overline{B}^T = J_n + I_n$, $\tau_r < r\tau$, and non-ideal circulant deletion $C_{2r+1}^{r+1}$, plus an explicit triangle minor $C_3^2$ refuting minor-minimality for all $r \ge 4$. At $r = 3$ ($n = 14$), exhaustive computer verification confirms $\cN_3^*$ is minor-minimal non-$3$-ideal, showing Ding's conjecture cannot be strengthened to minimal non-idealness. \\
+No minor-minimal non-$3$-ideal Lehman-core clutter failing minimal non-idealness was previously documented for Ding's conjecture. & \textbf{Lehman-core family $\cN_r^*$ not minimally non-ideal (Theorem~\ref{thm:Nrstar}, Proposition~\ref{prop:N3star-minimal}):} Explicit construction for all $r \ge 3$ ($n = 2r^2 - r - 1$) with $\overline{A}\overline{B}^T = J_n + I_n$, $\tau_r < r\tau$, and non-ideal circulant deletion $C_{2r+1}^{r+1}$, plus an explicit triangle minor $C_3^2$ refuting minor-minimality for all $r \ge 4$. At $r = 3$ ($n = 14$), exhaustive computer verification confirms $\cN_3^*$ is minor-minimal non-$3$-ideal, showing Ding's conjecture cannot be strengthened to minimal non-idealness. \\
 \addlinespace[4pt]
-At $r = 2$, Ding~\cite{Ding1993} showed $J_k$ ($k \ge 2$) are the sole common-apex obstructions; for $r \ge 3$, no common-apex exclusions or universal order ceilings were known. & \textbf{Common-apex theory \& exclusion for $r = 3, \dots, 8$ (Theorems~\ref{thm:base-structure}, \ref{thm:boundary-r67}, \ref{thm:r8-extinct}, Lemmas~\ref{lem:tau-MU1-bound}, \ref{lem:allr-tools}, Corollary~\ref{cor:r3to8}):} Universal common-apex structure proved directly from proper-minor $r$-idealness ($\tau(\cN_0) = 1$, $r_{\mathrm{next}} \le r + \lfloor\sqrt{r-2}\rfloor - 1$, $n \le (r-1)\lfloor r/2\rfloor + 1$, $|U_1| \ge 7$ for $r \ge 8$, all-even-$r$ maximum-order exclusion) and complete exclusion $\tau(\cN_r) \ge 2$ across all six consecutive ranks $r = 3, 4, 5, 6, 7, 8$. \\
+At $r = 2$, Ding~\cite{Ding1993} showed $J_k$ ($k \ge 2$) are the sole common-apex obstructions; for $r \ge 3$, no common-apex exclusions or general order bounds were known. & \textbf{Common-apex theory \& exclusion for $r = 3, \dots, 8$ (Theorems~\ref{thm:base-structure}, \ref{thm:boundary-r67}, \ref{thm:r8-exclusion}, Lemmas~\ref{lem:tau-MU1-bound}, \ref{lem:allr-tools}, Corollary~\ref{cor:r3to8}):} General common-apex structure proved directly from proper-minor $r$-idealness ($\tau(\cN_0) = 1$, $r_{\mathrm{next}} \le r + \lfloor\sqrt{r-2}\rfloor - 1$, $n \le (r-1)\lfloor r/2\rfloor + 1$, $|U_1| \ge 7$ for $r \ge 8$, maximum-order exclusion for all even $r$) and complete exclusion $\tau(\cN_r) \ge 2$ across all six consecutive ranks $r = 3, 4, 5, 6, 7, 8$. \\
 \addlinespace[4pt]
-No general-rank ($r \to \infty$) structural exclusions for Lehman minors of minor-minimal non-$r$-ideal clutters were previously known. & \textbf{All-rank sharp \& nonsharp Lehman-minor exclusions (Theorems~\ref{thm:sharp-pure}, \ref{thm:sharp-dc}, \ref{thm:nonsharp}):} For $\min|h| = r$ and $\tau(\cN_r) \ge 2$, exclusion of all sharp-order ($m = rs + 1$) pure $2$-deletions ($s \ge 2$), inclusion-minimal pure deletions ($s \ge 4$ for all $|D| \ge 2$, and $|D| = 3, s = 3$) for all $r \ge 3$, sharp noncycle ($s \ge 3$) $(|D|, |C|) = (2, 1)$ minors and sharp $(2, 2)$ minors ($s \ge 4$) for all $r \ge 4$, plus all-rank nonsharp excess ($d = 1$ or $q = r + 1$) and repeated-label parity/exactness laws. \\
+No general-rank ($r \to \infty$) structural exclusions for Lehman minors of minor-minimal non-$r$-ideal clutters were previously known. & \textbf{Lehman-minor exclusions across all ranks (Theorems~\ref{thm:sharp-pure}, \ref{thm:sharp-dc}, \ref{thm:larger-order}):} For $\min|h| = r$ and $\tau(\cN_r) \ge 2$, exclusion at sharp order ($m = rs + 1$) of all pure $2$-deletions ($s \ge 2$), inclusion-minimal pure deletions ($s \ge 4$ for all $|D| \ge 2$, and $|D| = 3, s = 3$) for all $r \ge 3$, $(|D|, |C|) = (2, 1)$ minors ($s \ge 3$) and $(2, 2)$ minors ($s \ge 4$) for all $r \ge 4$, plus larger-order ($m > rs + 1$) excess ($d = 1$ or $q = r + 1$) and repeated-cover parity/exactness laws. \\
 \bottomrule
 \end{tabular}
 \caption{Comparison of the main theorems proved in this paper against the best prior results on Guoli Ding's (1993) clutter conjecture.}
@@ -306,7 +308,7 @@ No general-rank ($r \to \infty$) structural exclusions for Lehman minors of mino
 \end{table}
 
 \paragraph{Organization.}
-Section~\ref{sec:prelim} recalls clutter minors, blockers, $r$-idealness, and Lehman cores, and establishes the basic polyhedral properties of minor-minimal non-$r$-ideal clutters of minimum edge size $r$. Section~\ref{sec:foundations} proves the all-rank weighted equivalence, constructs $\cN_r^*$ and its $r \ge 4$ $C_3^2$ minor collapse, records the computer-verified minor-minimality of $\cN_3^*$ at $r = 3$, and proves the scalar gap bound. Section~\ref{sec:base-layer} develops the universal common-apex theory and proves $\tau(\cN_r) \ge 2$ for $r = 3, 4, 5, 6, 7, 8$. Section~\ref{sec:lehman-ext} establishes the all-rank sharp and nonsharp Lehman-minor theorems. Section~\ref{sec:discussion} discusses remaining frontiers and records natural open conjectures. To keep the main narrative streamlined, the longer technical proofs for Sections~\ref{sec:base-layer} and~\ref{sec:lehman-ext} are collected in Appendices~\ref{app:common-apex} and~\ref{app:lehman-ext}.
+Section~\ref{sec:prelim} recalls clutter minors, blockers, $r$-idealness, and Lehman cores, and establishes the basic polyhedral properties of minor-minimal non-$r$-ideal clutters of minimum edge size $r$. Section~\ref{sec:foundations} proves the weighted equivalence for all $r \ge 2$, constructs $\cN_r^*$ and its $r \ge 4$ triangle minor $C_3^2$, records the computer-verified minor-minimality of $\cN_3^*$ at $r = 3$, and proves the unweighted gap bound. Section~\ref{sec:common-apex} develops the general common-apex theory and proves $\tau(\cN_r) \ge 2$ for $r = 3, 4, 5, 6, 7, 8$. Section~\ref{sec:lehman-ext} establishes the Lehman-minor exclusions at sharp order ($m = rs + 1$) and the excess and parity bounds for $m > rs + 1$. Section~\ref{sec:discussion} discusses open problems and natural conjectures. The longer proofs for Sections~\ref{sec:common-apex} and~\ref{sec:lehman-ext} are deferred to Appendices~\ref{app:common-apex} and~\ref{app:lehman-ext}.
 
 \section{Preliminaries and Polyhedral Foundations}
 \label{sec:prelim}
@@ -360,7 +362,7 @@ We next record two elementary facts about $J_k$ and Lehman cores that are used r
 (2) Since $\overline{A}, \overline{B}$ are $0$-$1$ matrices whose rows have sums $r_0$ and $s_0$, the diagonal entry $1 + d = |A_i \cap B_i|$ is at most $\min(r_0, s_0)$, giving $d \le \min(r_0, s_0) - 1$ and $n' = r_0 s_0 - d \ge (r_0 - 1) s_0 + 1$. Because $J_{n'} + d I_{n'}$ has eigenvalues $n' + d > 0$ (multiplicity $1$) and $d > 0$ (multiplicity $n' - 1$), both $\overline{A}$ and $\overline{B}$ are nonsingular. Since $\overline{A}\bone = r_0\bone$ and $\overline{B}\bone = s_0\bone$, the identity $(\overline{A}\,\overline{B}^T)\bone = (n' + d)\bone = r_0 s_0\bone$ gives $\overline{B}^T \bone = s_0\bone$ and $\overline{A}^T \bone = r_0\bone$ (every column sum equals the row sum). Hence $\overline{A}$ commutes with $J_{n'} + d I_{n'}$, so $\overline{B}^T \overline{A} = \overline{A}^{-1}(\overline{A}\,\overline{B}^T)\overline{A} = J_{n'} + d I_{n'}$, and transposing yields $\overline{A}^T \overline{B} = J_{n'} + d I_{n'}$.
 \end{proof}
 
-We now assemble the basic structural toolkit for minor-minimal non-$r$-ideal clutters of minimum edge size $r$.
+We next record four basic structural properties of minor-minimal non-$r$-ideal clutters of minimum edge size $r$.
 
 \begin{lemma}[Basic structure of minor-minimal non-$r$-ideal clutters with $\min|h| = r$]
 \label{lem:basic-mm}
@@ -383,21 +385,21 @@ Let $r \ge 3$ and let $\cN = (V, E)$ be a minor-minimal non-$r$-ideal clutter wi
 (4) Suppose $|F \setminus T| \ge r - 1$ for every $F \in E(\cN)$. Since $T \neq \emptyset$, $\cN / T$ is a proper minor of $\cN$, hence $r$-ideal, hence $(r - 1)$-ideal by Lemma~\ref{lem:r-ideal-poly}(3). Because $\bone_{V \setminus T}$ is an $(r - 1)$-cover of $\cN / T$ and $z^*|_{V \setminus T} \in Q(b(\cN / T))$, we obtain $z^*(V \setminus T) \ge r - 1$. Since $T$ is a cover of $\cN$, $z^*(T) \ge 1$, giving $r - \delta = z^*(V) = z^*(T) + z^*(V \setminus T) \ge r$, a contradiction.
 \end{proof}
 
-\section{Weighted Equivalence, Non-mni Lehman Cores, and the Scalar Gap Bound}
+\section{Weighted Equivalence, Lehman-Core Obstructions, and the Unweighted Gap Bound}
 \label{sec:foundations}
 
-We begin by establishing the exact relationship between Ding's unweighted conjecture and weighted $r$-idealness, exposing the non-mni Lehman-core phenomenon at $r \ge 3$, and proving the all-rank scalar gap bound.
+We begin by establishing the exact relationship between Ding's unweighted conjecture and weighted $r$-idealness, analyzing Lehman-core clutters that are not minimally non-ideal for $r \ge 3$, and proving a general unweighted covering-gap bound.
 
 \subsection{Exact weighted equivalence for all \texorpdfstring{$r \ge 2$}{r >= 2}}
 
 Before proving the equivalence, we note a five-vertex example explaining why Ding's unweighted statement requires ``contains a $J_k$ minor'' whereas the weighted statement simplifies to ``equals $J_k$.''
 
-\begin{example}[Why unweighted Ding needs ``has a $J_k$ minor'']
+\begin{example}[Necessity of the $J_k$-minor condition in Ding's unweighted conjecture]
 \label{ex:H5}
 Let $\cH_5$ be the clutter on $\{a, b, 1, 2, 3\}$ with edges $\{a, i\}, \{b, i\}$ ($i \in \{1, 2, 3\}$) and $\{1, 2, 3\}$ (obtained from $J_3$ by replicating its apex $0$ in parallel into $\{a, b\}$). Every $1$-cover either contains $\{1, 2, 3\}$ or misses some $i$ and therefore contains $\{a, b\}$ plus another element of $\{1, 2, 3\}$, so $\tau(\cH_5) = 3$, whereas $y = \bone$ gives $\tau_2(\cH_5) \le 5 < 6 = 2\tau(\cH_5)$. Every proper minor of $\cH_5$ satisfies $\tau_2 = 2\tau$: deleting $a$ or $b$ leaves $J_3$ (which has $\tau(J_3) = 2$ and $\tau_2(J_3) = 4 = 2\tau(J_3)$ unweighted, even though $J_3$ fails weighted $2$-idealness for $w = (2, 1, 1, 1)$, with weight $2$ on the apex $0$ and $1$ on each leaf), deleting $i \in \{1, 2, 3\}$ leaves $C_4$, and contracting any vertex leaves isolated singletons (and possibly a single pair). Thus $\cH_5$ is minor-minimal with $\tau_2 < 2\tau$ without equaling $J_k$ or satisfying~\eqref{eq:lehman-core}—it merely contains $J_3$ as a proper minor.
 \end{example}
 
-\begin{theorem}[Exact polyhedral equivalence of Ding's conjecture, all $r \ge 2$]
+\begin{theorem}[Equivalence of Ding's conjecture and weighted $r$-idealness]
 \label{thm:equiv}
 Fix any integer $r \ge 2$. The following two statements are logically equivalent:
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
@@ -430,13 +432,13 @@ E\bigl(\cN^{[w]}\bigr) \;:=\; \bigl\{\{v_{i_v} : v \in e\} : e \in E(\cN),\; 1 \
 Consequently $u = \bone$, so $\cH' = \cK$ is a minor of $\cN$ satisfying $\tau_r(\cK) < r\tau(\cK)$. Since $\tau_r(\cN) = r\tau(\cN)$, $\cK$ is a proper non-$r$-ideal minor of $\cN$, contradicting minor-minimality of $\cN$.
 \end{proof}
 
-\subsection{The non-mni Lehman-core family \texorpdfstring{$\cN_r^*$}{Nr*} and the \texorpdfstring{$r = 3$}{r = 3} trap}
+\subsection{The family \texorpdfstring{$\cN_r^*$}{Nr*} of Lehman cores that are not minimally non-ideal}
 
-Because Lehman's 1979 theorem guarantees~\eqref{eq:lehman-core} for every minimally non-ideal (mni) clutter, it is tempting to guess that Theorem~\ref{thm:equiv}(2) might strengthen to ``every $J_k$-free minor-minimal non-$r$-ideal clutter is minimally non-ideal.'' We now construct an explicit all-rank family that exposes the exact boundary of this phenomenon.
+Because Lehman's 1979 theorem guarantees~\eqref{eq:lehman-core} for every minimally non-ideal clutter, it is tempting to guess that Theorem~\ref{thm:equiv}(2) might strengthen to ``every $J_k$-free minor-minimal non-$r$-ideal clutter is minimally non-ideal.'' We now construct an explicit family for all $r \ge 3$ illustrating this phenomenon across ranks.
 
 For integers $m \ge k \ge 2$, let $C_m^k$ denote the circulant clutter on $\bZ_m$ whose edges are the $m$ cyclic $k$-intervals $\{i, i+1, \dots, i+k-1\} \pmod m$.
 
-\begin{theorem}[All-$r$ non-mni Lehman-core family and $r \ge 4$ triangle-minor collapse]
+\begin{theorem}[Lehman-core family $\cN_r^*$ and triangle minor for $r \ge 4$]
 \label{thm:Nrstar}
 For every integer $r \ge 3$, set $n := (r - 1)(2r + 1) = 2r^2 - r - 1$, $s_0 := 2r - 1$, and $W_{2r+1} := \{(r - 1)j : j \in \bZ_{2r+1}\} \subset \bZ_n$. Define
 \[
@@ -479,7 +481,7 @@ The $14$-vertex clutter $\cN_3^* = C_{14}^3 \cup C_7^4(W_{\mathrm{even}})$ ($21$
 \begin{proof}
 Write $O := \bZ_{14} \setminus W_{\mathrm{even}}$ for the set of odd indices. By cyclic symmetry of $\cN_3^*$ (shifting by $+2 \bmod 14$), there are only four $1$-vertex minors: $\cN_3^* \setminus 0$, $\cN_3^* / 0$, $\cN_3^* / 1$, and $\cN_3^* \setminus 1$.
 
-First, we determine all minimally non-ideal (mni) minors with minimum edge size $r_0 \ge 4$. Every edge of $\cN_3^*$ of size $\ge 4$ lies in $C_7^4(W_{\mathrm{even}})$, so any mni minor $\cM$ of $\cN_3^*$ with $r_0(\cM) \ge 4$ must be $4$-uniform with $E(\cM) \subseteq E(C_7^4(W_{\mathrm{even}}))$. Since $\cM$ is minimally non-ideal with $r_0(\cM) = 4$ (so $\cM \neq J_k$), Lehman's theorem and Lemma~\ref{lem:Jk-lehman}(2) force $|V(\cM)| \ge (4 - 1)\cdot 2 + 1 = 7$ and $|E(\cM)| \ge 7$; because $E(C_7^4(W_{\mathrm{even}}))$ has only $7$ edges, we must have $E(\cM) = E(C_7^4(W_{\mathrm{even}}))$. Moreover, contracting any odd vertex $2j + 1 \in O$ turns $\{2j, 2j+1, 2j+2\}$ into $\{2j, 2j+2\} \subset W_{\mathrm{even}}$, absorbing $\{2j, 2j+2, 2j+4, 2j+6\}$; hence $C_7^4(W_{\mathrm{even}})$ is the unique mni minor of $\cN_3^*$ with $r_0 \ge 4$, and it survives only inside $\cN_3^* \setminus 1$.
+First, we determine all minimally non-ideal minors with minimum edge size $r_0 \ge 4$. Every edge of $\cN_3^*$ of size $\ge 4$ lies in $C_7^4(W_{\mathrm{even}})$, so any mni minor $\cM$ of $\cN_3^*$ with $r_0(\cM) \ge 4$ must be $4$-uniform with $E(\cM) \subseteq E(C_7^4(W_{\mathrm{even}}))$. Since $\cM$ is minimally non-ideal with $r_0(\cM) = 4$ (so $\cM \neq J_k$), Lehman's theorem and Lemma~\ref{lem:Jk-lehman}(2) force $|V(\cM)| \ge (4 - 1)\cdot 2 + 1 = 7$ and $|E(\cM)| \ge 7$; because $E(C_7^4(W_{\mathrm{even}}))$ has only $7$ edges, we must have $E(\cM) = E(C_7^4(W_{\mathrm{even}}))$. Moreover, contracting any odd vertex $2j + 1 \in O$ turns $\{2j, 2j+1, 2j+2\}$ into $\{2j, 2j+2\} \subset W_{\mathrm{even}}$, absorbing $\{2j, 2j+2, 2j+4, 2j+6\}$; hence $C_7^4(W_{\mathrm{even}})$ is the unique mni minor of $\cN_3^*$ with $r_0 \ge 4$, and it survives only inside $\cN_3^* \setminus 1$.
 
 Second, by Lehman's theorem and the $(2) \implies (1)$ calculation of Theorem~\ref{thm:equiv}, every mni clutter with $r_0 \le 3$ either equals $J_k$ ($k \ge 2$) or satisfies $\tau_3 < 3\tau$. An exhaustive computer enumeration over all $3^{14} = 4{,}782{,}969$ minors of $\cN_3^*$ verifies that no minor of $\cN_3^* \setminus 0$, $\cN_3^* / 0$, $\cN_3^* / 1$, or of any proper contraction $(\cN_3^* \setminus 1)/v$ equals $J_k$ or satisfies $\tau_3 < 3\tau$. Thus none contains an mni minor with $r_0 \le 3$, so $\cN_3^* \setminus 0$, $\cN_3^* / 0$, $\cN_3^* / 1$, and all $(\cN_3^* \setminus 1)/v$ are ideal.
 
@@ -495,7 +497,7 @@ For any $3$-cover $y \in \bZ_{\ge 0}^{13}$ of $\cN_3^* \setminus 1$, summing ove
 \resizebox{\textwidth}{!}{%
 \begin{tikzpicture}[font=\small, >=Stealth]
 
-\begin{scope}[shift={(-4.6, 0)}]
+\begin{scope}[shift={(-5.0, 0)}]
     \node[font=\bfseries\small] at (0, 3.25) {(a) $\cN_3^*$ on $\bZ_{14}$ ($r = 3$, minor-minimal)};
 
     \def\R{2.20}
@@ -519,17 +521,23 @@ For any $3$-cover $y \in \bZ_{\ge 0}^{13}$ of $\cN_3^* \setminus 1$, summing ove
         \else
             \fill[white, draw=black, line width=0.8pt] (\ang:\R) circle (0.11);
         \fi
-        \node[font=\scriptsize] at (\ang:\R-0.45) {\v};
+        \ifnum\v=0
+            \node[font=\scriptsize] at (90+9:\R-0.43) {$0$};
+        \else\ifnum\v=6
+            \node[font=\scriptsize] at ({90 - 6*360/14 - 9}:\R-0.43) {$6$};
+        \else
+            \node[font=\scriptsize] at (\ang:\R-0.45) {\v};
+        \fi\fi
     }
 
     \node[font=\tiny, text=failline, align=center] at (1.22, -0.02) {$C_7^4$ edge\\$\{0,2,4,6\}$};
     \node[font=\scriptsize, text=accentblue!85!black] at (2.15, 2.22) {$C_{14}^3$ arcs};
-    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.95)
+    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.98)
         {$\bullet$ even ($W_{\mathrm{even}}$), $\circ$ odd; green rings = $B_0 = \{0,3,6,9,12\}$\\
         hitting $W_{\mathrm{even}}$ at $\{0,6,12\}$ (interior arcs $2, 2, 0 < 4$).};
 \end{scope}
 
-\begin{scope}[shift={(4.7, 0)}]
+\begin{scope}[shift={(5.05, 0)}]
     \node[font=\bfseries\small] at (0.35, 3.25) {(b) $r = 4$ ($n = 27$, $L = 3$): explicit $C_3^2$ minor};
 
     \def\Rr{1.90}
@@ -566,8 +574,8 @@ For any $3$-cover $y \in \bZ_{\ge 0}^{13}$ of $\cN_3^* \setminus 1$, summing ove
         \node[font=\scriptsize, text=black!65] at (0, -0.1) {$\bZ_{27}$};
     \end{scope}
 
-    \draw[->, line width=1.4pt, black!75] (0.95, 0.2) -- (2.15, 0.2);
-    \node[font=\scriptsize, align=center] at (1.72, 0.58) {$/(K\setminus\{0,1,3\})$};
+    \draw[->, line width=1.4pt, black!75] (1.05, 0.2) -- (2.15, 0.2);
+    \node[font=\scriptsize, align=center] at (1.62, 0.56) {$/(K\setminus\{0,1,3\})$};
 
     \begin{scope}[shift={(3.25, 0.2)}]
         \coordinate (A) at (90:0.95);
@@ -582,28 +590,28 @@ For any $3$-cover $y \in \bZ_{\ge 0}^{13}$ of $\cN_3^* \setminus 1$, summing ove
         \node[font=\scriptsize\bfseries, text=failline] at (0, -1.38) {$C_3^2$ ($\tau=2, \tau_4=6<8$)};
     \end{scope}
 
-    \node[font=\scriptsize, align=center, text=black!75] at (0.35, -2.95)
-        {Gap $5 \notin K$ isolates $\{6,9,12\}$ from $[-2,4]$ (generalizing to $L{+}2 \notin K$ for $L = r - 1 \ge 3$):\\
+    \node[font=\scriptsize, align=center, text=black!75] at (0.35, -2.98)
+        {Gap $5 \notin K$ isolates $\{6,9,12\}$ from $[-2,4]$ (in general, $L{+}2 \notin K$);\\
         $C_n^r$ supplies $\{0,1\},\{1,L\}$; $C_{2r+1}^{r+1}(W_{2r+1})$ supplies $\{0,L\}$.};
 \end{scope}
 \end{tikzpicture}%
 }
-\caption{Geometric structure of the non-mni Lehman-core family $\cN_r^*$. (a)~At $r = 3$ ($n = 14$), every core cover of $C_{14}^3$ hits $W_{\mathrm{even}}$ in at least two vertices leaving strictly interior arcs of length $< 4$ in $\bZ_7$ (two-hit covers leave interior arcs $2$ and $3$; the depicted cover $B_0$ hits three even vertices with interior arcs $2, 2, 0$), so $\overline{A}\overline{B}^T = J_{14} + I_{14}$ while deleting odd vertices exposes $C_7^4 \cong b(C_7^2)$. (b)~For every $r \ge 4$ ($L = r - 1 \ge 3$), deleting outside $K = [1-L, 1+L] \cup \{2L, \dots, rL\}$ leaves a gap separating $\{2L, \dots, rL\}$ from $[1-L, 1+L]$, so contracting $K \setminus \{0, 1, L\}$ produces $C_3^2$.}
+\caption{Geometric structure of the Lehman-core family $\cN_r^*$ (which is not minimally non-ideal). (a)~At $r = 3$ ($n = 14$), every core cover of $C_{14}^3$ hits $W_{\mathrm{even}}$ in at least two vertices leaving strictly interior arcs of length $< 4$ in $\bZ_7$ (two-hit covers leave interior arcs $2$ and $3$; the depicted cover $B_0$ hits three even vertices with interior arcs $2, 2, 0$), so $\overline{A}\overline{B}^T = J_{14} + I_{14}$ while deleting odd vertices leaves $C_7^4 \cong b(C_7^2)$. (b)~For every $r \ge 4$ ($L = r - 1 \ge 3$), deleting outside $K = [1-L, 1+L] \cup \{2L, \dots, rL\}$ leaves a gap separating $\{2L, \dots, rL\}$ from $[1-L, 1+L]$, so contracting $K \setminus \{0, 1, L\}$ produces $C_3^2$.}
 \label{fig:Nrstar}
 \end{figure}
 
-\subsection{The all-rank scalar gap bound}
+\subsection{A general unweighted gap bound}
 
-Before turning to the weighted common-apex and Lehman-minor theories, we record a short, completely general unweighted scalar gap bound valid at every rank $r \ge 3$.
+Before turning to the weighted common-apex and Lehman-minor theories, we record a short, completely general unweighted gap bound valid for every rank $r \ge 3$.
 
-\begin{theorem}[All-$r$ scalar gap bound]
+\begin{theorem}[Unweighted gap bound for all $r \ge 3$]
 \label{thm:gap-bound}
 Let $r \ge 3$, and let $\cN = (V, E)$ be a clutter on $n = |V|$ vertices with $\min_{h \in E(\cN)} |h| = r$ such that every proper minor of $\cN$ is $r$-ideal. Suppose $S \subseteq V$ is a $k$-element transversal ($k \ge 2$) of the minimum $r$-edges $\cN_r$ such that some edge $e \in E(\cN)$ avoids $S$. Then
 \begin{equation}
 \label{eq:gap-bound}
 r\,\tau(\cN) \;\le\; n + k - 2.
 \end{equation}
-In particular, if $\cN$ has a positive unweighted scalar gap $r\tau(\cN) - \tau_r(\cN) > 0$, then $\tau_r(\cN) = n$ and the gap is at most $k - 2$.
+In particular, if $\cN$ has a positive unweighted gap $r\tau(\cN) - \tau_r(\cN) > 0$, then $\tau_r(\cN) = n$ and the gap is at most $k - 2$.
 \end{theorem}
 
 \begin{proof}
@@ -616,11 +624,11 @@ r\,\tau(\cN) \;\le\; r\,\tau(\cN / x) \;=\; \tau_r(\cN / x) \;\le\; \bone^T y \;
 Finally, any unweighted $r$-cover of $\cN$ with a zero coordinate costs at least $r\tau(\cN)$ by proper-contraction $r$-idealness, while every strictly positive integer vector costs at least $n$ and $\bone_V$ is feasible; hence $\tau_r(\cN) < r\tau(\cN)$ forces $\tau_r(\cN) = n$ and $r\tau(\cN) - \tau_r(\cN) \le k - 2$.
 \end{proof}
 
-\begin{corollary}[Rank-$3$ unweighted scalar consequences]
-\label{cor:r3-scalar}
+\begin{corollary}[Rank-$3$ unweighted consequences]
+\label{cor:r3-unweighted}
 Let $\cN$ be a clutter on $n$ vertices with $\min|h| = 3$ whose proper minors are $3$-ideal.
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
-\item If $\tau(\cN_3) = 2$ and either some edge avoids a minimum $2$-cover of $\cN_3$ or $n \ge 6$, then $\tau_3(\cN) = 3\tau(\cN)$ (zero unweighted scalar gap).
+\item If $\tau(\cN_3) = 2$ and either some edge avoids a minimum $2$-cover of $\cN_3$ or $n \ge 6$, then $\tau_3(\cN) = 3\tau(\cN)$ (zero unweighted gap).
 \item If $\tau(\cN_3) \ge 2$ and $n \le 10$, then $\cN$ cannot simultaneously have $\tau_3(\cN) < 3\tau(\cN)$ and a proper Lehman minor $\cM = (\cN \setminus D) / C$ with minimum edge size $r_0 \ge 4$.
 \end{enumerate}
 \end{corollary}
@@ -631,8 +639,8 @@ Let $\cN$ be a clutter on $n$ vertices with $\min|h| = 3$ whose proper minors ar
 (2) Since every edge of $\cM$ has size $\ge 4$, $D$ hits every $3$-edge of $\cN$ and misses every edge projecting to $\cM$. By Lemma~\ref{lem:Jk-lehman}(2), $|V(\cM)| \ge (r_0 - 1) s_0 + 1 \ge 3 \cdot 2 + 1 = 7$, so $2 \le |D| \le n - 7$ and $n \ge 9$. At $n = 9$, $|D| = 2$ gives gap $\le 0$ by Theorem~\ref{thm:gap-bound}. At $n = 10$, $|D| \le 3$ gives gap $3\tau(\cN) - 10 \le 1$, impossible because $3\tau(\cN) - 10 \equiv 2 \pmod 3$.
 \end{proof}
 
-\section{Universal Common-Apex Theory and Exclusion for \texorpdfstring{$r = 3, \dots, 8$}{r = 3, ..., 8}}
-\label{sec:base-layer}
+\section{Common-Apex Structure and Exclusion for \texorpdfstring{$r = 3, \dots, 8$}{r = 3, ..., 8}}
+\label{sec:common-apex}
 
 We now analyze the \emph{common-apex case} $\tau(\cN_r) = 1$ for minor-minimal non-$r$-ideal clutters of minimum edge size $r \ge 3$ with arbitrary mixed edge sizes $\ge r$. Throughout this section, fix $r \ge 3$ and suppose $\cN = (V, E)$ is a minor-minimal non-$r$-ideal clutter with $\min_{h \in E(\cN)} |h| = r$ and $\tau(\cN_r) = 1$: every minimum $r$-edge contains a common apex $d_0 \in V$. Set
 \[
@@ -650,9 +658,9 @@ U_1 \;:=\; \bigcap_{e \in E(\cN_0)} e, \qquad X \;:=\; W \setminus U_1.
 \]
 For each $x \in W$, write $\cH(x) := \{f \in E(\cH) : x \in f\}$ for its star in $\cH$. Notice that by Lemma~\ref{lem:basic-mm}(2), applied at $w \in W$ with cover $\{d_0\}$ of $\cL_w$, we have $z^*_w \le z^*_{d_0} - \delta$ for all $w \in W$, and applied at $d_0$ we get $z^*(C) \ge z^*_{d_0} + \delta > \max_{w \in W} z^*_w$ for every cover $C$ of $\cH$, whence $\tau(\cH) \ge 2$ unconditionally (so $d_0$ is the \emph{unique} vertex hitting all $r$-edges).
 
-\subsection{Universal all-\texorpdfstring{$r$}{r} structure and immediate exclusion of \texorpdfstring{$r = 3, 4, 5$}{r = 3, 4, 5}}
+\subsection{General structure and exclusion of \texorpdfstring{$r = 3, 4, 5$}{r = 3, 4, 5}}
 
-\begin{theorem}[All-$r$ exact-transversal packing, multi-sink descent, and quadratic rank floor]
+\begin{theorem}[Exact-transversal packing, multi-sink descent, and order bounds]
 \label{thm:base-structure}
 Let $r \ge 3$ and let $\cN = (V, E)$ be a minor-minimal non-$r$-ideal clutter with $\min_{h \in E(\cN)} |h| = r$ and $\tau(\cN_r) = 1$, with notation as above. Then:
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
@@ -693,7 +701,7 @@ Equality forces $|B \cap f| = 1$ for all $B \in \cB$ and $f \in E(\cH)$, and $\d
 
 (2) Fix any $u \in X = W \setminus U_1$, and choose $e^* \in E(\cN_0)$ avoiding $u$. Because $\tau(\cH) \ge 2$, at least one $r$-edge $\{d_0\} \sqcup f$ survives in the proper $r$-ideal minor $\cN \setminus u$. Applying Lemma~\ref{lem:r-ideal-poly}(1) to the $r$-cover $\bone_{V \setminus \{u\}}$ of $\cN \setminus u$ gives covers $C_t \in b(\cN \setminus u)$ and $\mu_t > 0$ ($\sum \mu_t = 1$) with $\sum_t \mu_t \bone_{C_t} \le \frac{1}{r}\bone_{V \setminus \{u\}}$. As in~(1), every surviving $r$-edge $\{d_0\} \sqcup f$ ($u \notin f$) is hit with exact equality $|C_t \cap (\{d_0\} \sqcup f)| = 1$ by every $C_t$, forcing $\Prb[d_0 \in C_t] = \frac{1}{r} > 0$. Choose a supported cover $C_t$ containing $d_0$. Since $e^* \in E(\cN \setminus u)$ avoids $d_0$, $C_t$ meets $e^*$ at some vertex $w \in W \setminus \{u\}$. No surviving $r$-edge $\{d_0\} \sqcup f$ can contain $w$ (else $|C_t \cap (\{d_0\} \sqcup f)| \ge 2$), so every $f \in \cH(w)$ must contain $u$: that is, $\cH(w) \subseteq \cH(u)$. By Lemma~\ref{lem:basic-mm}(2), $z^*_w \le z^*_u - \delta < z^*_u$.
 
-In particular, any $u \in \arg\min_{w \in W} z^*_w$ cannot lie in $X$, proving $U_1 \neq \emptyset$. Iterating $v \mapsto w(v)$ strictly decreases $z^*$ in finite $W$, so every $v \in X$ reaches a sink $b(v) \in U_1$ with $\cH(b(v)) \subseteq \cH(v)$, i.e., $\Sigma(v) \neq \emptyset$. For any $B \in \cB$ and $v \in B \setminus U_1$, choosing $f \in \cH(b(v))$ gives $v \in f$, so exact transversality $|B \cap f| = 1$ forces $b(v) \in U_1 \setminus B$ and ensures $b(v) \neq b(v')$ for distinct $v, v' \in B \setminus U_1$ (else $f \in \cH(b(v))$ would contain both $v$ and $v'$). Thus $v \mapsto b(v)$ injects $B \setminus U_1 \hookrightarrow U_1 \setminus B$, giving $|B| \le |U_1|$.
+In particular, any $u \in \arg\min_{w \in W} z^*_w$ cannot lie in $X$, proving $U_1 \neq \emptyset$. Repeatedly passing from a vertex $v \in X$ to such a vertex $w \in W \setminus \{v\}$ strictly decreases $z^*$ in finite $W$, so every $v \in X$ reaches a sink $\sigma(v) \in U_1$ with $\cH(\sigma(v)) \subseteq \cH(v)$, i.e., $\Sigma(v) \neq \emptyset$. For any $B \in \cB$ and $v \in B \setminus U_1$, choosing $f \in \cH(\sigma(v))$ gives $v \in f$, so exact transversality $|B \cap f| = 1$ forces $\sigma(v) \in U_1 \setminus B$ and ensures $\sigma(v) \neq \sigma(v')$ for distinct $v, v' \in B \setminus U_1$ (else $f \in \cH(\sigma(v))$ would contain both $v$ and $v'$). Thus $v \mapsto \sigma(v)$ injects $B \setminus U_1 \hookrightarrow U_1 \setminus B$, giving $|B| \le |U_1|$.
 
 To prove $|B \cap U_1| \le 1$ for every $B \in \cB$, fix $B \in \cB$ and suppose for contradiction that $|e \cap B| \ge 2$ for every $e \in E(\cN_0)$. Since $|f \setminus B| = r - 2 \ge 1$ for all $f \in E(\cH)$, the set $W \setminus B$ is nonempty, so $\cJ := \cN / (W \setminus B)$ is a proper $r$-ideal minor on $\{d_0\} \sqcup B$. Because $B \in b(\cN / d_0)$, no edge of $\cN$ contracts to $\emptyset$ or $\{d_0\}$. Because $|e \cap B| \ge 2$ for all $e \in E(\cN_0)$, no $\cN_0$-edge shrinks to a singleton, so every pair $\{d_0, b\}$ ($b \in B$, existing by Lemma~\ref{lem:basic-mm}(1)) is a minimal edge of $\cJ$ (subsuming all larger $d_0$-edges). Choosing an inclusion-minimal member $S^*$ of $\{e \cap B : e \in E(\cN_0)\}$ ($k := |S^*| \ge 2$) and deleting $B \setminus S^*$ leaves the minor $\cJ \setminus (B \setminus S^*) = \{\{d_0, b\} : b \in S^*\} \cup \{S^*\} \cong J_k$, contradicting Lemma~\ref{lem:Jk-lehman}(1). Hence there exists $e_B \in E(\cN_0)$ with $|e_B \cap B| = 1$. Since $U_1 \subseteq e_B$, we obtain $|B \cap U_1| \le 1$ for every $B \in \cB$. Summing against $\lambda_B$ yields
 \[
@@ -761,7 +769,7 @@ so $(\Delta + 1)|W| \le (r + \Delta - 1)|U_1|$. Substituting $|W| \ge (\Delta + 
 \end{scope}
 
 \begin{scope}[shift={(0.25, -1.75)}, xscale=0.68, yscale=0.075]
-    \node[font=\bfseries\small] at (7.6, 68.5) {(b) $(r, n)$ survival corridor (Theorem~\ref{thm:base-structure})};
+    \node[font=\bfseries\small] at (7.6, 68.5) {(b) Feasible $(r, n)$ region (Theorem~\ref{thm:base-structure})};
 
     \draw[->, black!75, line width=0.8pt] (2.4, 0) -- (12.8, 0) node[right, font=\scriptsize] {$r$};
     \draw[->, black!75, line width=0.8pt] (2.4, 0) -- (2.4, 60) node[above, font=\scriptsize] {$n$};
@@ -793,7 +801,7 @@ so $(\Delta + 1)|W| \le (r + \Delta - 1)|U_1|$. Substituting $|W| \ge (\Delta + 
     \fill[newfill] (7, 19) ellipse (0.14 and 1.35);
     \draw[newfill, line width=3.2pt] (8, 22) -- (8, 29);
 
-    \node[font=\tiny\bfseries, text=newfill!85!black, align=center] at (5.9, 31.0) {Excluded\\$r=3..8$};
+    \node[font=\tiny\bfseries, text=newfill!85!black, align=center] at (5.9, 31.0) {Excluded\\$3 \le r \le 8$};
     \draw[->, newfill!85!black, thin] (5.9, 25.5) -- (5.98, 17.8);
     \draw[->, newfill!85!black, thin] (6.4, 26.0) -- (6.95, 20.6);
     \draw[->, newfill!85!black, thin] (7.0, 28.5) -- (7.78, 26.0);
@@ -805,17 +813,17 @@ so $(\Delta + 1)|W| \le (r + \Delta - 1)|U_1|$. Substituting $|W| \ge (\Delta + 
 
 \end{tikzpicture}%
 }
-\caption{Common-apex geometry and order bounds. (a)~The multi-sink descent maps vertices of any exact transversal $B \in \cB$ outside $U_1$ (the dotted loop encloses $B$, including its at most one vertex $u_0 \in B \cap U_1$, shown in dark green) into pairwise-disjoint sink sets $\Sigma(v) \subseteq U_1 \setminus B$ of size at least $\Delta + 1$. (b)~Plotting the floor $n \ge 3r - 2$ against the ceiling $n \le (r - 1)\lfloor r/2 \rfloor + 1$ immediately eliminates $r \in \{3, 4, 5\}$, pins $r = 6$ to $n = 16$ and $r = 7$ to $n = 19$ (both excluded by Theorem~\ref{thm:boundary-r67}), and confines $r = 8$ to $22 \le n \le 29$ (excluded by Theorem~\ref{thm:r8-extinct}).}
+\caption{Common-apex geometry and order bounds. (a)~The multi-sink descent maps vertices of any exact transversal $B \in \cB$ outside $U_1$ (the dotted loop encloses $B$, including its at most one vertex $u_0 \in B \cap U_1$, shown in dark green) into pairwise-disjoint sink sets $\Sigma(v) \subseteq U_1 \setminus B$ of size at least $\Delta + 1$. (b)~Plotting the floor $n \ge 3r - 2$ against the ceiling $n \le (r - 1)\lfloor r/2 \rfloor + 1$ immediately eliminates $r \in \{3, 4, 5\}$, forces $n = 16$ at $r = 6$ and $n = 19$ at $r = 7$ (both excluded by Theorem~\ref{thm:boundary-r67}), and confines $r = 8$ to $22 \le n \le 29$ (excluded by Theorem~\ref{thm:r8-exclusion}).}
 \label{fig:base-layer}
 \end{figure}
 
-\subsection{Boundary exclusion and complete closure of \texorpdfstring{$r = 6$}{r = 6} and \texorpdfstring{$r = 7$}{r = 7}}
+\subsection{Lower-boundary exclusion and the ranks \texorpdfstring{$r = 6$}{r = 6} and \texorpdfstring{$r = 7$}{r = 7}}
 
-By Theorem~\ref{thm:base-structure}(3)--(4) (illustrated in Figure~\ref{fig:base-layer}), every surviving common-apex clutter at $r = 6$ has $\Delta = 1$, $|U_1| = 5$, and $n = 16 = 3\cdot 6 - 2$, while every surviving clutter at $r = 7$ has $\Delta = 1$, $|U_1| = 6$ (since $(\Delta + 1)(\Delta + 2) = 6 = r - 1$), and $n = 19 = 3\cdot 7 - 2$ (since $|B| \le \lfloor 7/2 \rfloor = 3$). We now rule out the entire lower boundary $(\Delta = 1, n = 3r - 2, |U_1| = r - 1)$ across $r \in \{6, 7, 8, 9\}$ simultaneously, settling $r = 6$ and $r = 7$.
+By Theorem~\ref{thm:base-structure}(3)--(4) (illustrated in Figure~\ref{fig:base-layer}), every remaining common-apex clutter at $r = 6$ has $\Delta = 1$, $|U_1| = 5$, and $n = 16 = 3\cdot 6 - 2$, while every such clutter at $r = 7$ has $\Delta = 1$, $|U_1| = 6$ (since $(\Delta + 1)(\Delta + 2) = 6 = r - 1$), and $n = 19 = 3\cdot 7 - 2$ (since $|B| \le \lfloor 7/2 \rfloor = 3$). We now rule out the entire lower boundary $(\Delta = 1, n = 3r - 2, |U_1| = r - 1)$ across $r \in \{6, 7, 8, 9\}$ simultaneously, settling $r = 6$ and $r = 7$.
 
 We first establish a short universal upper bound on $\tau(\cN_0 / U_1)$ via the contraction-deletion minor $\cR(A; v) := (\cN \setminus v) / A$. For $v \in X$, define $\cH_v := \{f \in E(\cH) : v \notin f\}$ and $Z_v := W \setminus (\{v\} \cup \bigcup_{f \in \cH_v} f)$.
 
-\begin{lemma}[Contraction-deletion cover ceiling and zero $(r - 1)$-partitions]
+\begin{lemma}[Cover bound via contraction-deletion and absence of $(r - 1)$-partitions]
 \label{lem:tau-MU1-bound}
 Under the hypotheses of Theorem~\ref{thm:base-structure} with $r \ge 6$, let $v^* \in \arg\min_{w \in X} z^*_w$. Then $Z_{v^*} = \Sigma(v^*)$, and:
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
@@ -824,9 +832,9 @@ Under the hypotheses of Theorem~\ref{thm:base-structure} with $r \ge 6$, let $v^
 \end{enumerate}
 \end{lemma}
 
-\noindent\emph{Proof idea.} Choosing $v^* \in X$ of minimum fractional weight $z^*_{v^*}$ forces $Z_{v^*} = \Sigma(v^*)$ and $\bigcap_{f \in \cH_{v^*}} f = \emptyset$. Deleting $v^*$ and contracting any $\Delta$-subset $A \subseteq \Sigma(v^*)$ yields a proper $r$-ideal minor $\cR = (\cN \setminus v^*)/A$; conditioning a $\frac{1}{r}$-packing of $\bone_{V_{\cR}}$ on $d_0 \notin C_j$ cancels $|\Sigma(v^*)|$ identically and bounds $\tau((\cN_0/U_1)\setminus v^*)$, which immediately forbids any $(r - 1)$-partition of $W$ at $r \ge 6$. Full proof in Appendix~\ref{app:common-apex}.
+\noindent\emph{Proof idea.} Minimality of $z^*_{v^*}$ over $X$ forces $Z_{v^*} = \Sigma(v^*)$ and $\bigcap_{f \in \cH_{v^*}} f = \emptyset$. Deleting $v^*$ and contracting any $\Delta$-subset $A \subseteq \Sigma(v^*)$ yields a proper $r$-ideal minor $\cR = (\cN \setminus v^*)/A$; conditioning a $\frac{1}{r}$-packing of covers of $\cR$ on the event that a cover avoids $d_0$ cancels $|\Sigma(v^*)|$ identically and bounds $\tau((\cN_0/U_1)\setminus v^*)$, which in turn precludes any $(r - 1)$-partition of $W$ for $r \ge 6$. Full proof in Appendix~\ref{app:common-apex}.
 
-\begin{theorem}[Boundary exclusion for $r \in \{6, 7, 8, 9\}$ and complete closure of $r = 6, 7$]
+\begin{theorem}[Lower-boundary exclusion for $r \in \{6, 7, 8, 9\}$ and exclusion of $r = 6, 7$]
 \label{thm:boundary-r67}
 For every $r \in \{6, 7, 8, 9\}$, there exists no minor-minimal non-$r$-ideal clutter $\cN$ with $\min_{h \in E(\cN)} |h| = r$, $\tau(\cN_r) = 1$, $\Delta = 1$, $n = 3r - 2$, and $|U_1| = r - 1$. Consequently,
 \[
@@ -834,25 +842,25 @@ For every $r \in \{6, 7, 8, 9\}$, there exists no minor-minimal non-$r$-ideal cl
 \]
 \end{theorem}
 
-\noindent\emph{Proof idea.} On the lower boundary $(\Delta = 1, n = 3r - 2, |U_1| = r - 1)$, every packing block $B \in \cB$ has $|B \setminus U_1| = 2$, giving a fractional perfect matching on $X$ whose Balinski extreme points decompose into $K_2$-blocks and $2k_i \le 4$ odd cycles. Pairing alternating red/blue colorings of the cycles yields $r$-covers of strictly proper minors averaging to $2\bone_V$ (contradicting $z^*(V) < r$) unless $k_i = 2$ forces a full bipartite sunflower $U_1 \sqcup \{x, w\}$ inside $\cN_0$, which is ruled out by double-counting $U_1$-incidences on a contraction-deletion minor. Full proof in Appendix~\ref{app:common-apex}.
+\noindent\emph{Proof idea.} On the lower boundary $(\Delta = 1, n = 3r - 2, |U_1| = r - 1)$, every block $B \in \cB$ has $|B \setminus U_1| = 2$, inducing a fractional perfect matching on $X$ whose extreme points (by Balinski's theorem) decompose $X$ into vertex-disjoint edges and an even number of at most four odd cycles. Alternating $2$-colorings of the odd cycles produce pairs of $r$-covers of strictly proper minors averaging to $2\bone_V$ (contradicting $z^*(V) < r$) unless four odd cycles force all edges $U_1 \sqcup \{x, w\} \in E(\cN_0)$ across a large bipartition; contracting a sink then produces a sunflower of $r$-edges whose incidence count yields a contradiction. Full proof in Appendix~\ref{app:common-apex}.
 
-\subsection{All-rank co-star disjointness, weighted-cover certificates, and closure of \texorpdfstring{$r = 8$}{r = 8}}
+\subsection{Star disjointness, weighted-cover certificates, and the rank \texorpdfstring{$r = 8$}{r = 8}}
 
-We now develop three all-rank tools that simultaneously exclude $|U_1| = 6$ for \emph{every} $r \ge 8$, rule out the maximum boundary for every even $r \ge 4$, and close all seven remaining layers $n \in \{23, \dots, 29\}$ at $r = 8$ uniformly.
+We now develop three general tools that simultaneously exclude $|U_1| = 6$ for \emph{every} $r \ge 8$, rule out the maximum boundary for every even $r \ge 4$, and rule out all remaining orders $n \in \{23, \dots, 29\}$ at $r = 8$ uniformly.
 
 Write $V_2 := \{x \in X : |\Sigma(x)| = 2\}$ for the set of vertices of minimum sink degree. For any subfamily $\cF \subseteq \cB$, write $\mathrm{wt}(\cF) := \sum_{B \in \cF} (r - 1)\lambda_B$ for its scaled packing weight, and partition the exact-transversal packing $\cB = \cB_1 \sqcup \cB_0$ into $\cB_1 := \{B \in \cB : |B \cap U_1| = 1\}$ ($\mathrm{wt}(\cB_1) = |U_1|$) and $\cB_0 := \{B \in \cB : B \cap U_1 = \emptyset\}$ ($\mathrm{wt}(\cB_0) = r - 1 - |U_1|$). For $u \in U_1$, write $\cE_r(u) := \{h \in \cN_r : u \in h\}$.
 
-\begin{lemma}[All-rank co-star disjointness, weighted-cover certificate, and repeated-block coupling]
+\begin{lemma}[Star disjointness, weighted-cover certificate, and repeated-block coupling]
 \label{lem:allr-tools}
 Under the hypotheses of Theorem~\ref{thm:base-structure} with $r \ge 4$ and $s := |U_1| \le r - 1$, assume $|\Sigma(x)| \ge 2$ for every $x \in X$ (automatic by Theorem~\ref{thm:base-structure}(3)).
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
-\item \textnormal{(Co-star disjointness.)} For every $v \in V_2$ with $\Sigma(v) = \{u_1, u_2\}$, we have $\cE_r(u_1) \cap \cE_r(u_2) = \emptyset$, and $u_1, u_2 \notin F_j$ for every $j \in U_1 \setminus \{u_1, u_2\}$ and every $F_j \in \cE_r(j)$ avoiding $v$.
+\item \textnormal{(Star disjointness.)} For every $v \in V_2$ with $\Sigma(v) = \{u_1, u_2\}$, we have $\cE_r(u_1) \cap \cE_r(u_2) = \emptyset$, and $u_1, u_2 \notin F_j$ for every $j \in U_1 \setminus \{u_1, u_2\}$ and every $F_j \in \cE_r(j)$ avoiding $v$.
 \item \textnormal{(Weighted-cover certificate.)} Suppose $V_2 \neq \emptyset$. Fix $v \in V_2$ ($\Sigma(v) = \{u_1, u_2\}$), choose an indexed family $(F_\ell \in \cE_r(\ell))_{\ell \in U_1}$ with $v \notin F_\ell$ for all $\ell \in U_1 \setminus \{u_1, u_2\}$ (coincidences allowed), and set $k(x) := |\{\ell \in U_1 : x \in F_\ell\}|$ (so $k(u_1) = k(u_2) = 1$, $k(v) = 2$, $k(d_0) = s$, and $k(x) \ge |\Sigma(x)| \ge 2$ for all $x \in X$). On the proper $r$-ideal minor $H := \cN / u_1$, the vector $y := \bone_{V \setminus \{u_1\}} + e_v$ is an $r$-cover; for any packing $r\sum_{T \in b(H)} \mu(T)\bone_T \le y$ and cost $c(x) := k(x) + \bone_{x \in U_1 \setminus \{u_1\}}$, the $2$-element cover $T_0 := \{d_0, u_2\}$ is the unique $d_0$-containing cover in $\supp(\mu)$ (with exact weight $r\mu(T_0) = 1$ and cost $c(T_0) = s + 2$), and
 \[
 q_s \;:=\; \sum_{c(T) = s} r\mu(T) \;\ge\; r - s + 1 \;\ge\; 2.
 \]
 Every $T \in \supp(\mu)$ with $c(T) = s$ satisfies $T \subseteq X$, $T \in b(\cN)$ (hence $T$ covers $\cN_0 / U_1$), $|T \cap F_\ell| = 1$ for all $\ell \in U_1$, and $\sum_{x \in T} k(x) = s$.
-\item \textnormal{(All-even-$r$ maximum-order parity exclusion.)} For every even $r \ge 4$, no common-apex clutter with $|U_1| = r - 1$, $V_2 \neq \emptyset$, unique stars $|\cE_r(u)| = 1$ ($\forall u \in U_1$), and $|\Sigma(x)|$ even for all $x \in X$ exists; in particular, the maximum boundary $n = \binom{r - 1}{2} + r$ (where $V_2 = X$) is impossible for every even $r \ge 4$.
+\item \textnormal{(Maximum-order parity exclusion for even $r$.)} For every even $r \ge 4$, no common-apex clutter with $|U_1| = r - 1$, $V_2 \neq \emptyset$, unique stars $|\cE_r(u)| = 1$ ($\forall u \in U_1$), and $|\Sigma(x)|$ even for all $x \in X$ exists; in particular, the maximum boundary $n = \binom{r - 1}{2} + r$ (where $V_2 = X$) is impossible for every even $r \ge 4$.
 \item \textnormal{(Repeated-block coupling.)} For any $t$-element transversal $T \subseteq X$ of $\cN_0 / U_1$ with $1 \le t \le s - 2$ and $T \cap \bigcup_{B \in \cB_0} B = \emptyset$, setting $p_S := \sum_{B \in \cB_1 : B \cap T = S} (r - 1)\lambda_B$ for $S \subseteq T$, we have
 \[
 \sum_{\substack{S \subseteq T \\ |S| \ge 2}} p_S \;>\; 1.
@@ -861,21 +869,21 @@ In particular, no such $T$ can have $|T| \le 2$ (so $\tau(\cN_0 / U_1) \ge 3$ wh
 \end{enumerate}
 \end{lemma}
 
-\noindent\emph{Proof idea.} Contracting a sink $u_1 \in \Sigma(v)$ and testing the $r$-cover $y = \bone_{V \setminus \{u_1\}} + e_v$ on the proper $r$-ideal minor $\cN / u_1$ proves co-star disjointness~(1) by a linear-cost contradiction and forces a positive mass $q_s \ge r - s + 1$ of minimum-cost covers $T \subseteq X$ in~(2) (giving the all-even-$r$ parity obstruction~(3)). Part~(4) couples the $\cB_1$- and $\cB_0$-buckets into a random multiset of $r - 1$ blocks missing at least one vertex of $U_1$, contradicting $z^*(V) < r$ whenever $\sum_{|S| \ge 2} p_S \le 1$. Full proof in Appendix~\ref{app:common-apex}.
+\noindent\emph{Proof idea.} Contracting a sink $u_1 \in \Sigma(v)$ and testing the $r$-cover $y = \bone_{V \setminus \{u_1\}} + e_v$ on the proper $r$-ideal minor $\cN / u_1$ proves star disjointness~(1) by a linear-cost contradiction and forces a positive mass $q_s \ge r - s + 1$ of minimum-cost covers $T \subseteq X$ in~(2) (giving the parity obstruction~(3) for even $r$). Part~(4) couples blocks from $\cB_1$ and $\cB_0$ into a random multiset of $r - 1$ blocks missing at least one vertex of $U_1$, contradicting $z^*(V) < r$ whenever $\sum_{|S| \ge 2} p_S \le 1$. Full proof in Appendix~\ref{app:common-apex}.
 
-\begin{theorem}[Exclusion of $|U_1| = 6$ for $r \ge 8$ and exclusion of $r = 8$]
-\label{thm:r8-extinct}
+\begin{theorem}[Exclusion of $|U_1| = 6$ ($r \ge 8$) and of rank $r = 8$]
+\label{thm:r8-exclusion}
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
-\item For every $r \ge 8$, no minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$, $\tau(\cN_r) = 1$, and $|U_1| = 6$ exists. Consequently, every surviving common-apex clutter at any rank $r \ge 8$ obeys $|U_1| \ge 7$.
+\item For every $r \ge 8$, no minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$, $\tau(\cN_r) = 1$, and $|U_1| = 6$ exists. Consequently, every minor-minimal non-$r$-ideal clutter with minimum edge size $r \ge 8$ and $\tau(\cN_r) = 1$ satisfies $|U_1| \ge 7$.
 \item At $r = 8$, no minor-minimal non-$8$-ideal clutter $\cN$ with $\min_{h \in E(\cN)} |h| = 8$, $\tau(\cN_8) = 1$, and $|U_1| = 7$ exists.
 \end{enumerate}
 \end{theorem}
 
-\noindent\emph{Proof idea.} For $|U_1| = 6$ ($r \ge 8$), co-star disjointness forces pairwise disjoint $r$-stars and partitions $X$ into $k$-degree classes $K_2, K_3$ with $|K_3| = 6$; zero slack in the weighted-cover packing of Lemma~\ref{lem:allr-tools}(2) together with repeated-block coupling~(4) then forces $6 \le 4$. At $r = 8$ and $|U_1| = 7$, Lemma~\ref{lem:allr-tools}(2) produces a $3$-element transversal $T = \{t_1, t_2, t_3\}$ with degree partition $(3, 2, 2)$; co-star disjointness forbids any block containing $\{t_1, t_2\}$ or $\{t_1, t_3\}$, contradicting Lemma~\ref{lem:allr-tools}(4). Full proof in Appendix~\ref{app:common-apex}.
+\noindent\emph{Proof idea.} For $|U_1| = 6$ ($r \ge 8$), Lemma~\ref{lem:allr-tools}(1) forces the $r$-edge stars of distinct vertices in $U_1$ to be pairwise disjoint, partitioning $X$ into vertices of multiplicity $2$ and $3$ (with exactly six vertices of multiplicity $3$) across a chosen family of six $r$-edges; equality in the weight sum of Lemma~\ref{lem:allr-tools}(2) combined with Lemma~\ref{lem:allr-tools}(4) then yields the contradiction $6 \le 4$. At $r = 8$ and $|U_1| = 7$, Lemma~\ref{lem:allr-tools}(2) produces a $3$-element transversal $T = \{t_1, t_2, t_3\}$ of $\cN_0 / U_1$ with multiplicity partition $(3, 2, 2)$; star disjointness forbids any packing block from containing $\{t_1, t_2\}$ or $\{t_1, t_3\}$, contradicting Lemma~\ref{lem:allr-tools}(4). Full proof in Appendix~\ref{app:common-apex}.
 
-Combining Theorems~\ref{thm:base-structure}, \ref{thm:boundary-r67}, and \ref{thm:r8-extinct} (at $r = 8$, Theorem~\ref{thm:base-structure}(4) pins $|U_1| \in \{6, 7\}$) yields our main common-apex exclusion theorem:
+Combining Theorems~\ref{thm:base-structure}, \ref{thm:boundary-r67}, and \ref{thm:r8-exclusion} (at $r = 8$, Theorem~\ref{thm:base-structure}(4) forces $|U_1| \in \{6, 7\}$) yields our main common-apex exclusion theorem:
 
-\begin{corollary}[Complete common-apex exclusion through rank $8$]
+\begin{corollary}[Exclusion of the common-apex case for $3 \le r \le 8$]
 \label{cor:r3to8}
 For every $r \in \{3, 4, 5, 6, 7, 8\}$ and every minor-minimal non-$r$-ideal clutter $\cN = (V, E)$ with $\min_{h \in E(\cN)} |h| = r$ (of arbitrary order $n \ge 1$ and arbitrary mixed edge sizes $\ge r$), we have
 \[
@@ -883,12 +891,12 @@ For every $r \in \{3, 4, 5, 6, 7, 8\}$ and every minor-minimal non-$r$-ideal clu
 \]
 \end{corollary}
 
-\section{All-Rank Sharp and Nonsharp Lehman-Minor Exclusions}
+\section{Lehman-Minor Exclusions Across All Ranks}
 \label{sec:lehman-ext}
 
 We now turn to the complementary regime $\tau(\cN_r) \ge 2$ and study extensions of proper Lehman minors across arbitrary rank $r$. Throughout this section, $\cN = (V, E)$ is a minor-minimal non-$r$-ideal clutter with minimum edge size $\min_{e \in E(\cN)} |e| = r$ and $\tau(\cN_r) \ge 2$ (with arbitrary mixed edge sizes $\ge r$). Suppose $D, C \subseteq V$ are disjoint sets ($|D| \ge 2$) such that $\cM := \cN \setminus D / C$ on $W := V \setminus (D \cup C)$ ($m := |W|$) is a nondegenerate Lehman clutter satisfying~\eqref{eq:lehman-core} with minimum edge size $q \ge r + 1$, covering number $s = \tau(\cM) \ge 2$, and core parameter $d := q s - m \ge 1$. Write $A, B \in \{0, 1\}^{m \times m}$ for the matched square incidence matrices of the minimum edges $A_1, \dots, A_m$ and minimum covers $B_1, \dots, B_m$ of $\cM$, so $A B^T = A^T B = J_m + d I_m$ and $\det(A), \det(B) \neq 0$ by Lemma~\ref{lem:Jk-lehman}(2).
 
-We call vertices of $D$ \emph{roots}, vertices of $C$ \emph{specials}, and vertices of $W$ \emph{ordinary sites}. A \emph{private edge} (or row) at a root $u \in D$ is an edge $e \in E(\cN)$ with $e \cap D = \{u\}$; its \emph{ordinary trace} is $e \cap W$. A root $u \in D$ is \emph{active} if it belongs to a private minimum $r$-edge of $\cN$. The extension has \emph{sharp order} when $m = r s + 1$. By Lemma~\ref{lem:Jk-lehman}(2), since $q \ge r + 1$ and $m = q s - d \ge (q - 1)s + 1$, sharp order $m = r s + 1$ forces
+We call vertices of $D$ \emph{roots}, vertices of $C$ \emph{specials}, and vertices of $W$ \emph{ordinary sites}. A \emph{private edge} at a root $u \in D$ is an edge $e \in E(\cN)$ with $e \cap D = \{u\}$; its \emph{ordinary trace} is $e \cap W$. A root $u \in D$ is \emph{active} if it belongs to a private minimum $r$-edge of $\cN$. The extension has \emph{sharp order} when $m = r s + 1$ (and \emph{larger order} when $m > r s + 1$). By Lemma~\ref{lem:Jk-lehman}(2), since $q \ge r + 1$ and $m = q s - d \ge (q - 1)s + 1$, sharp order $m = r s + 1$ forces
 \begin{equation}
 \label{eq:sharp-identities}
 q \;=\; r + 1, \qquad d \;=\; s - 1, \qquad\text{and}\qquad B_i \subseteq A_i \quad\forall\, i \in \{1, \dots, m\}
@@ -896,7 +904,7 @@ q \;=\; r + 1, \qquad d \;=\; s - 1, \qquad\text{and}\qquad B_i \subseteq A_i \q
 (because $|A_i \cap B_i| = 1 + d = s = |B_i|$).
 
 \paragraph{Packing terminology.}
-Throughout this section, we repeatedly apply Lemma~\ref{lem:r-ideal-poly}(1) to a feasible $r$-cover $y$ (referred to as a \emph{capacity vector}) on a proper $r$-ideal minor $\cN'$, obtaining a probability distribution $\mu$ on covers of $\cN'$ with $r\sum_t \mu_t \bone_{B_t} \le y$. A cover $B_t \in \supp(\mu)$ is called a \emph{supported draw}. An edge $e \in E(\cN')$ is \emph{tight} when $y(e) = r$, which forces $|B_t \cap e| = 1$ for every supported draw and $r\Prb_\mu[v \in B_t] = y_v$ for every $v \in e$; in particular, a vertex with $y_v = 1$ on a tight edge occurs on a \emph{unit-weight event} (probability $1/r$, i.e., scaled mass $r\mu = 1$). A deleted or contracted ordinary site $j \in W$ is called a \emph{hole}.
+Throughout this section, we repeatedly apply Lemma~\ref{lem:r-ideal-poly}(1) to a feasible $r$-cover $y$ (referred to as a \emph{capacity vector}) on a proper $r$-ideal minor $\cN'$, obtaining a probability distribution $\mu$ on covers of $\cN'$ with $r\sum_t \mu_t \bone_{B_t} \le y$. A cover $B_t \in \supp(\mu)$ is called a \emph{supported draw}. An edge $e \in E(\cN')$ is \emph{tight} when $y(e) = r$, which forces $|B_t \cap e| = 1$ for every supported draw and $r\Prb_\mu[v \in B_t] = y_v$ for every $v \in e$; in particular, a vertex with $y_v = 1$ on a tight edge occurs with probability $1/r$ (scaled weight $r\Prb_\mu[v \in B_t] = 1$). A deleted or contracted ordinary site $j \in W$ is called a \emph{hole}.
 
 \subsection{Sharp-order pure-deletion exclusions for all \texorpdfstring{$r \ge 3$}{r >= 3}}
 
@@ -912,9 +920,9 @@ Let $r \ge 3$, let $\cN$ be minor-minimal non-$r$-ideal with $\min_{e \in E(\cN)
 \end{enumerate}
 \end{lemma}
 
-\noindent\emph{Proof idea.} Packing capacities $r - h$ at $u$ and $1$ on $W \setminus \{j\}$ on the single-hole contraction $(\cN \setminus (D \setminus \{u\}))/(C \cup \{j\})$ forces exact minimum covers of $\cM$ with unique weights $\lambda_i = (1 - \bone_{j \in A_i})/d$; varying the hole $j$ exposes every cover $B_i$, pinning $B\bone_P = \bone - \bone_{I_u}$ and yielding~(1)--(3) directly from $A^T B = J + d I$. Full proof in Appendix~\ref{app:lehman-ext}.
+\noindent\emph{Proof idea.} Packing capacities $r - h$ at $u$ and $1$ on $W \setminus \{j\}$ on the single-hole contraction $(\cN \setminus (D \setminus \{u\}))/(C \cup \{j\})$ forces exact minimum covers $B_i$ of $\cM$ with unique scaled cover weights $\lambda_i = (1 - \bone_{j \in A_i})/d$; varying the hole $j$ yields every cover $B_i$ with positive weight, determining $B\bone_P = \bone - \bone_{I_u}$ and yielding~(1)--(3) directly from $A^T B = J + d I$. Full proof in Appendix~\ref{app:lehman-ext}.
 
-\begin{theorem}[All-$r \ge 3$ sharp-order pure-deletion exclusions]
+\begin{theorem}[Sharp-order pure-deletion exclusions for all $r \ge 3$]
 \label{thm:sharp-pure}
 Let $r \ge 3$, let $\cN = (V, E)$ be a minor-minimal non-$r$-ideal clutter with $\min_{h \in E(\cN)} |h| = r$, let $D$ be an inclusion-minimal transversal of $\cN_r$ with $|D| \ge 2$, and suppose $\cM := \cN \setminus D$ on $W = V \setminus D$ is a sharp-order ($m = r s + 1$) nondegenerate Lehman clutter with covering number $s = \tau(\cM) \ge 2$. Then:
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
@@ -924,13 +932,13 @@ Let $r \ge 3$, let $\cN = (V, E)$ be a minor-minimal non-$r$-ideal clutter with 
 \end{enumerate}
 \end{theorem}
 
-\noindent\emph{Proof idea.} Part~(1) follows immediately from Lemma~\ref{lem:sharp-displacement}(2) at $h = r - 1$. For $|D| = 2$~(2), deleting a site of minimal joint-edge column forces two distinct $2$-element covers of $\cM$ inside one joint-edge equivalence class $K$, which is then contradicted by contracting one site of $K \cap (P \setminus Q)$. At $s = 3$~(3), induction on $|f \cap D|$ via single-hole contractions and $A^T B = J + 2I$ forces $f \cap W \subseteq \bigcup_{u \in f \cap D} P_u$ and $|f \cap D| \neq 2$, yielding $|D|(r - 1) \ge 3r + 1$. Full proof in Appendix~\ref{app:lehman-ext}.
+\noindent\emph{Proof idea.} Part~(1) follows immediately from Lemma~\ref{lem:sharp-displacement}(2) at $h = r - 1$. For $|D| = 2$ in~(2), write $D = \{a, b\}$ with unique private traces $P_a, P_b$: deleting an ordinary site outside $P_a \cap P_b$ whose incident set of joint minimum $r$-edges is inclusion-minimal forces two distinct $2$-element covers of $\cM$ inside a single joint-edge equivalence class, which is contradicted by contracting one site in $P_a \setminus P_b$. At $s = 3$ in~(3), induction on $|f \cap D|$ via single-hole contractions and $A^T B = J + 2I$ forces $f \cap W \subseteq \bigcup_{u \in f \cap D} P_u$ and $|f \cap D| \neq 2$, yielding $|D|(r - 1) \ge 3r + 1$. Full proof in Appendix~\ref{app:lehman-ext}.
 
-\subsection{Sharp-order \texorpdfstring{$(2, 1)$}{(2, 1)} noncycle and \texorpdfstring{$(2, 2)$}{(2, 2)} exclusions for all \texorpdfstring{$r \ge 4$}{r >= 4}}
+\subsection{Sharp-order \texorpdfstring{$(2, 1)$}{(2, 1)} (\texorpdfstring{$s \ge 3$}{s >= 3}) and \texorpdfstring{$(2, 2)$}{(2, 2)} (\texorpdfstring{$s \ge 4$}{s >= 4}) exclusions for \texorpdfstring{$r \ge 4$}{r >= 4}}
 
-We now allow contracted specials ($|C| \ge 1$) and prove two all-rank ($r \ge 4$) sharp-order exclusions (illustrated in Figure~\ref{fig:lehman-ext}), where \emph{noncycle} refers to $s \ge 3$ (excluding the $s = 2$ odd-cycle case). First we isolate a completely general ``protected-deletion'' lemma that does not even require sharp order.
+We now allow contracted specials ($|C| \ge 1$) and prove two sharp-order exclusions valid for all $r \ge 4$ (for $(|D|, |C|) = (2, 1)$ with $s \ge 3$, leaving only the $s = 2$ odd-cycle case, and for $(2, 2)$ with $s \ge 4$). We first isolate a general deletion lemma that does not require sharp order.
 
-\begin{lemma}[Two roots and a protected deletion]
+\begin{lemma}[Two roots and a deletion obstruction]
 \label{lem:protected-del}
 Let $r \ge 3$, let $\cN$ be minor-minimal non-$r$-ideal with $\min|h| = r$, and let $\cM = \cN \setminus D / C$ on $W$ satisfy $D = \{a, b\}$, where $D$ is a transversal of $\cN_r$, $C \neq \emptyset$, and $\tau(\cM) \ge 3$. The following three conditions cannot hold simultaneously:
 \begin{enumerate}[label=\textnormal{(\roman*)},leftmargin=*,nosep]
@@ -940,105 +948,26 @@ Let $r \ge 3$, let $\cN$ be minor-minimal non-$r$-ideal with $\min|h| = r$, and 
 \end{enumerate}
 \end{lemma}
 
-\noindent\emph{Proof idea.} Deleting a site $j \in W \setminus (K \cup H)$ of inclusion-minimal minimum-edge column keeps all $a$-witnesses and $e_b$ intact; an $a$-draw avoids $C \cup K$, hits $H$ at most once, and excludes every other site of $W \setminus (K \cup H)$ by no-twins, leaving a cover of $\cM$ of size at most $2 < 3$. Full proof in Appendix~\ref{app:lehman-ext}.
+\noindent\emph{Proof idea.} Deleting a site $j \in W \setminus (K \cup H)$ whose incident set of minimum $r$-edges is inclusion-minimal keeps all chosen minimum $r$-edges at $a$ and $e_b$ intact. In a $\frac{1}{r}$-packing on $\cN \setminus j$, any supported cover containing $a$ avoids $C \cup K$, meets $H$ at most once, and excludes every other site of $W \setminus (K \cup H)$ by Lemma~\ref{lem:basic-mm}(3); restoring $j$ yields a cover of $\cM$ of size at most $2 < 3$. Full proof in Appendix~\ref{app:lehman-ext}.
 
-\begin{theorem}[All-rank sharp-order $(2, 1)$ noncycle and $(2, 2)$ exclusions, $r \ge 4$]
+\begin{theorem}[Sharp-order $(2, 1)$ ($s \ge 3$) and $(2, 2)$ ($s \ge 4$) exclusions for $r \ge 4$]
 \label{thm:sharp-dc}
 Let $r \ge 4$, let $\cN = (V, E)$ be a minor-minimal non-$r$-ideal clutter with $\min_{h \in E(\cN)} |h| = r$ and $\tau(\cN_r) \ge 2$, and suppose $\cM := \cN \setminus D / C$ on $W$ is a sharp-order ($m = r s + 1$) nondegenerate Lehman minor with $|D| = 2$ and $1 \le \ell := |C| \le r - 2$. Then:
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
 \item \textnormal{(Sharp ceiling.)} Necessarily $s \le \ell + 2$; moreover, at $s = \ell + 2$, each root in $D$ must miss at least one special of $C$ in all of its incident minimum $r$-edges.
-\item \textnormal{(Sharp noncycle $(2, 1)$ exclusion.)} If $|C| = 1$, then $s = 2$ (no sharp-order $(2, 1)$ extension with $s \ge 3$ exists for any $r \ge 4$).
+\item \textnormal{(Sharp $(2, 1)$ exclusion for $s \ge 3$.)} If $|C| = 1$, then $s = 2$ (no sharp-order $(2, 1)$ extension with $s \ge 3$ exists for any $r \ge 4$).
 \item \textnormal{(Sharp $(2, 2)$ exclusion for $s \ge 4$.)} If $|C| = 2$, then $s \le 3$ (no sharp-order $(2, 2)$ extension with $s \ge 4$ exists for any $r \ge 4$).
 \end{enumerate}
 \end{theorem}
 
-\noindent\emph{Proof idea.} For~(1)--(2), whenever $s \ge \ell + 2$ the displacement bound forces every private minimum $r$-edge to contain its root's unique shortest trace, so any root witnessing all $\ell$ specials triggers Lemma~\ref{lem:protected-del} (illustrated in Figure~\ref{fig:lehman-ext}(a)). For~(3) at $|C| = 2, s = 4$, each root owns one special with at most $3$ ordinary extras ($|U_a|, |U_b| \le 3$); fixing a complement witness $F$ for the cover $T = \{b, x\} \cup U_a$ before deleting a column-minimal hole $j \in Z \setminus F$ forces $r - 1 + \delta_0 \le |F \setminus T| \le r - 2$ (Figure~\ref{fig:lehman-ext}(b)). Full proof in Appendix~\ref{app:lehman-ext}.
+\noindent\emph{Proof idea.} For~(1)--(2), whenever $s \ge \ell + 2$, Lemma~\ref{lem:sharp-displacement}(3) forces every private minimum $r$-edge to contain its root's unique shortest trace, so any root witnessing all $\ell$ contracted specials triggers Lemma~\ref{lem:protected-del}. For~(3) at $|C| = 2$ and $s = 4$, each root pairs with a distinct special and has at most $3$ additional private ordinary vertices (proved by a single contraction and a count over core edges); forming a cover $T$ from one root, the other root's special, and its additional private vertices yields a complement witness $F$ via Lemma~\ref{lem:basic-mm}(4) before deleting a site $j \notin F$ outside all private minimum $r$-edges, which forces more than $r - 2$ expected hits in $F \setminus T$ (see Figure~\ref{fig:lehman-ext} in Appendix~\ref{app:lehman-ext}). Full proof in Appendix~\ref{app:lehman-ext}.
 
-\begin{figure}[ht]
-\centering
-\resizebox{\textwidth}{!}{%
-\begin{tikzpicture}[font=\small, >=Stealth]
+\subsection{Excess bounds and parity laws beyond sharp order}
 
-\begin{scope}[shift={(-4.15, 0)}]
-    \node[font=\bfseries\small] at (0, 3.15) {(a) Sharp $(2, 1)$ protected deletion ($s \ge 3$)};
+Finally, we establish two quantitative results governing the regime beyond sharp order ($m > r s + 1$). Fix a root $u \in D$, delete $D \setminus \{u\}$, and contract $C$, obtaining a proper $r$-ideal minor on $\{u\} \sqcup W$ whose $u$-avoiding minor is $\cM$ (with minimum edge size $q \ge r + 1$, covering number $s$, and $d = q s - m \ge 1$). Call a minimum cover $B_i$ of $\cM$ \emph{good} (at $u$) if it hits every $u$-private ordinary trace (including larger private edges), and \emph{bad} otherwise; write $g_i := 1$ if $B_i$ is good and $g_i := 0$ if $B_i$ is bad.
 
-    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.56cm, font=\scriptsize\bfseries] (a) at (-1.95, 2.25) {$a$};
-    \node[diamond, draw=accentblue, fill=accentblue!18, line width=0.9pt, inner sep=2pt, font=\scriptsize\bfseries] (c) at (-0.65, 2.25) {$c$};
-    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.56cm, font=\scriptsize\bfseries] (b) at (1.15, 2.25) {$b$};
-
-    \draw[draw=black!60, fill=openfill!55, rounded corners=4pt, line width=0.8pt] (-3.30, -1.75) rectangle (3.30, 1.35);
-    \node[font=\scriptsize\bfseries, anchor=west] at (-3.18, -1.42) {$W$ ($m = rs + 1 \ge 3r + 1$)};
-
-    \draw[draw=accentblue, fill=accentblue!14, rounded corners=3pt, line width=0.8pt] (-3.05, -0.95) rectangle (-0.75, 0.58);
-    \node[font=\scriptsize\bfseries, text=accentblue!90!black] at (-1.90, 0.25) {$K$};
-    \node[font=\tiny, text=accentblue!80!black, align=center] at (-1.90, -0.40) {$a$-witness of $c$\\$|K| \le r - 2$};
-
-    \draw[draw=newfill!80!black, fill=priorfill!75, rounded corners=3pt, line width=0.8pt] (-0.45, -0.95) rectangle (2.10, 0.58);
-    \node[font=\scriptsize\bfseries, text=newfill!85!black] at (0.82, 0.25) {$H \supseteq P$};
-    \node[font=\tiny, text=newfill!80!black, align=center] at (0.82, -0.40) {all $b$-private minima\\$|H| \le r - 1$};
-
-    \node[circle, draw=failline, fill=failfill!30, line width=1.1pt, minimum size=0.52cm, font=\scriptsize\bfseries] (j) at (2.72, -0.15) {$j$};
-    \node[font=\tiny\bfseries, text=failline, align=center] at (2.72, -1.18) {minimal\\hole};
-
-    \draw[accentblue, line width=0.9pt] (a) -- (c);
-    \draw[accentblue, line width=0.9pt] (a) -- (-2.15, 0.58);
-    \draw[accentblue, line width=0.9pt] (c) -- (-1.35, 0.58);
-    \draw[newfill!80!black, line width=0.9pt] (b) -- (0.95, 0.58);
-
-    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.35)
-        {Deleting $j \notin K \cup H$ on $a$-draw bars $c, K$, allows\\
-        $\le 1$ site of $H$, leaving $\tau(\cM) \le 2 < 3 \le s$.};
-\end{scope}
-
-\begin{scope}[shift={(4.15, 0)}]
-    \node[font=\bfseries\small] at (0, 3.15) {(b) Sharp $(2, 2)$ split specials ($s = 4$)};
-
-    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.54cm, font=\scriptsize\bfseries] (a2) at (-2.15, 2.18) {$a$};
-    \node[diamond, draw=accentblue, fill=accentblue!18, line width=0.9pt, inner sep=1.8pt, font=\scriptsize\bfseries] (x2) at (-0.85, 2.18) {$x$};
-    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.54cm, font=\scriptsize\bfseries] (b2) at (0.85, 2.18) {$b$};
-    \node[diamond, draw=newfill!80!black, fill=priorfill, line width=0.9pt, inner sep=1.8pt, font=\scriptsize\bfseries] (y2) at (2.15, 2.18) {$y$};
-
-    \draw[draw=black!60, fill=openfill!55, rounded corners=4pt, line width=0.8pt] (-3.30, -1.75) rectangle (3.30, 1.35);
-    \node[font=\scriptsize\bfseries, anchor=east] at (3.18, 1.10) {$W$ ($m = 4r + 1$)};
-
-    \draw[draw=accentblue, fill=accentblue!14, rounded corners=2pt, line width=0.8pt] (-3.10, 0.12) rectangle (-1.58, 0.78);
-    \node[font=\tiny\bfseries, text=accentblue!90!black] at (-2.34, 0.45) {$P$ ($r-2$)};
-    \draw[draw=accentblue, fill=accentblue!25, rounded corners=2pt, line width=0.8pt] (-1.42, 0.12) rectangle (-0.25, 0.78);
-    \node[font=\tiny\bfseries, text=accentblue!90!black] at (-0.84, 0.45) {$U_a$ ($\le 3$)};
-
-    \draw[draw=newfill!80!black, fill=priorfill!75, rounded corners=2pt, line width=0.8pt] (0.25, 0.12) rectangle (1.78, 0.78);
-    \node[font=\tiny\bfseries, text=newfill!85!black] at (1.02, 0.45) {$Q$ ($r-2$)};
-    \draw[draw=newfill!80!black, fill=newlight!55, rounded corners=2pt, line width=0.8pt] (1.92, 0.12) rectangle (3.10, 0.78);
-    \node[font=\tiny\bfseries, text=newfill!85!black] at (2.51, 0.45) {$U_b$ ($\le 3$)};
-
-    \draw[failline, line width=1.0pt, dashed, rounded corners=4pt] (-1.48, 2.58) -- (1.30, 2.58) -- (1.30, 1.72) -- (-0.18, 0.85) -- (-0.18, 0.04) -- (-1.48, 0.04) -- cycle;
-    \node[font=\tiny\bfseries, text=failline, fill=white, inner sep=1pt] at (0.0, 2.66) {$T = \{b, x\} \cup U_a$};
-
-    \draw[draw=black!55, fill=white, rounded corners=3pt, line width=0.8pt] (-3.10, -1.60) rectangle (3.10, -0.18);
-    \node[font=\scriptsize\bfseries, anchor=west] at (-2.98, -0.44) {$Z$ ($|Z| \ge 2r - 1$, joint-only)};
-
-    \draw[draw=failline, fill=failfill!18, rounded corners=2pt, line width=0.8pt] (-2.92, -1.46) rectangle (1.30, -0.72);
-    \node[font=\tiny\bfseries, text=failline, align=center] at (-0.81, -1.09) {$F \setminus T$ ($|F \setminus T| \le r - 2$)\\fixed \emph{before} choosing $j$};
-    \node[circle, draw=failline, fill=failfill!35, line width=1.0pt, minimum size=0.46cm, font=\scriptsize\bfseries] (j2) at (2.22, -0.88) {$j$};
-    \node[font=\tiny\bfseries, text=failline] at (2.22, -1.36) {$j \in Z \setminus F$};
-
-    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.35)
-        {Deleting $j \in Z \setminus F$ forces $(r - 1 - \delta_0) + 2\delta_0$\\
-        $= r - 1 + \delta_0 > r - 2$ expected hits in $F \setminus T$.};
-\end{scope}
-
-\end{tikzpicture}%
-}
-\caption{Geometric obstructions to sharp-order Lehman minors ($m = rs + 1$, $r \ge 4$). (a)~In the $(2, 1)$ noncycle case ($s \ge 3$), deleting a column-minimal ordinary site $j \notin K \cup H$ forces a cover of $\cM$ of size at most $2$. (b)~In the $(2, 2)$ split-special case ($s = 4$), fixing a complement witness $F$ for the cover $T = \{b, x\} \cup U_a$ of $\cN$ \emph{before} deleting a column-minimal hole $j \in Z \setminus F$ forces all smaller $Z$-columns into $F \setminus T$ and yields the strict contradiction $r - 1 + \delta_0 \le |F \setminus T| \le r - 2$.}
-\label{fig:lehman-ext}
-\end{figure}
-
-\subsection{Nonsharp excess bound and repeated-label parity laws}
-
-Finally, we establish two quantitative all-rank tools explaining exactly what survives beyond sharp order ($m > r s + 1$). Fix a root $u \in D$, delete $D \setminus \{u\}$, and contract $C$, obtaining a proper $r$-ideal minor on $\{u\} \sqcup W$ whose $u$-avoiding minor is $\cM$ (with minimum edge size $q \ge r + 1$, covering number $s$, and $d = q s - m \ge 1$). Call a minimum cover $B_i$ of $\cM$ \emph{good} (at $u$) if it hits every $u$-private ordinary trace (including larger private edges), and \emph{bad} otherwise; write $g_i := 1$ if $B_i$ is good and $g_i := 0$ if $B_i$ is bad.
-
-\begin{theorem}[All-rank nonsharp excess bound and repeated-label avoidance/exactness laws]
-\label{thm:nonsharp}
+\begin{theorem}[Excess bound and repeated-cover avoidance/exactness for $m > rs + 1$]
+\label{thm:larger-order}
 Under the standing hypotheses above, fix an active root $u \in D$ and a shortest $u$-private ordinary trace $P$ of size $h \le r - 1$.
 \begin{enumerate}[label=\textnormal{(\arabic*)},leftmargin=*,nosep]
 \item \textnormal{(Quantitative excess bound.)} Define the nonnegative integer excess $e_i := |B_i \cap P| - g_i \ge 0$ for each $i \in \{1, \dots, m\}$. Whenever either $d = 1$ (and $q \ge r + 1$ is arbitrary) or $q = r + 1$ (and $d \ge 1$ is arbitrary), we have
@@ -1047,7 +976,7 @@ Under the standing hypotheses above, fix an active root $u \in D$ and a shortest
 r \sum_{i = 1}^m e_i \;\le\; (m - r s)(m - h).
 \end{equation}
 In particular, for thin three-covers ($q = r + 1, s = 3, d = 1, m = 3r + 2$) with $|C| = 1$ ($h \ge r - 2$), $\sum_i e_i \le 4 + \frac{8}{r}$ ($\le 4$ for $r \ge 9$); for the first wider cycle ($q = r + 2, s = 2, d = 1, m = 2r + 3$) with $|C| = 1$, $\sum_i e_i \le 3 + \frac{15}{r}$ ($\le 3$ for $r \ge 16$).
-\item \textnormal{(Repeated-label avoidance/exactness theorem.)} For any multiset (list allowing repetitions) of at most $r$ minimum covers of $\cM$ that includes at least one bad cover, there exists an actual $u$-private ordinary trace $S$ that is disjoint from every listed bad cover and hits every listed good cover \emph{exactly once}.
+\item \textnormal{(Repeated-cover avoidance/exactness theorem.)} For any multiset (list allowing repetitions) of at most $r$ minimum covers of $\cM$ that includes at least one bad cover, there exists a $u$-private ordinary trace $S$ that is disjoint from every listed bad cover and hits every listed good cover \emph{exactly once}.
 \item \textnormal{(Thin three-cover odd-cycle avoidance and wider odd-cycle even-run parity.)}
 \begin{itemize}[leftmargin=*,nosep]
 \item In the thin three-cover case ($q = r + 1, s = 3, d = 1$), letting $Z_b$ be the union of all bad triples $B_i$, every good triple contains a vertex outside $Z_b$; at $r \ge 5$, no good triple can contain two ``forced'' vertices (vertices forming the sole point outside $Z_b$ of some good triple); and no odd cycle of $k$ distinct vertices joined by good triples whose third vertices lie in $Z_b$ can have those third vertices covered by $c \ge 1$ bad triples with $k + c \le r$.
@@ -1056,62 +985,62 @@ In particular, for thin three-covers ($q = r + 1, s = 3, d = 1, m = 3r + 2$) wit
 \end{enumerate}
 \end{theorem}
 
-\noindent\emph{Proof idea.} For~(1), choosing hole sets $H_{k, x} = (B_k \setminus A_k) \cup \{x\}$ (and uniformly trimming to $r$ covers when $d = 1$) builds integral capacity vectors packing $r$ covers of $\cM$; uniform averaging over $(k, x)$ gives~\eqref{eq:excess-bound}. Part~(2) packs the incidence sum $y$ of any length-$r$ multiset of covers on $(\cN \setminus (D \setminus \{u\}))/C$, where nonsingularity of $B$ forces exactness on good covers and avoidance of bad covers, and~(3) applies~(2) to small forbidden patterns of triples and alternating odd-cycle runs. Full proof in Appendix~\ref{app:lehman-ext}.
+\noindent\emph{Proof idea.} For~(1), for each index $k$ and each matched vertex $x \in A_k \cap B_k$, deleting the hole set $H_{k, x} := (B_k \setminus A_k) \cup \{x\}$ (and uniformly trimming to $r$ covers when $d = 1$) builds integral capacity vectors packing $r$ covers of $\cM$; uniform averaging over $(k, x)$ gives~\eqref{eq:excess-bound}. Part~(2) packs the incidence sum $y$ of any length-$r$ multiset of covers on $(\cN \setminus (D \setminus \{u\}))/C$, where nonsingularity of $B$ forces exactness on good covers and avoidance of bad covers, and~(3) applies~(2) to small forbidden patterns of triples and alternating odd-cycle runs. Full proof in Appendix~\ref{app:lehman-ext}.
 
 \section{Discussion}
 \label{sec:discussion}
 
-Guoli Ding's 1993 conjecture remains open for every $r \ge 3$, yet the results established here substantially reshape what a hypothetical counterexample can look like. By Theorem~\ref{thm:equiv}, attacking the conjecture at rank $r$ is equivalent to classifying minor-minimal non-$r$-ideal clutters; by Theorem~\ref{thm:Nrstar} and Proposition~\ref{prop:N3star-minimal}, however, any such classification must accommodate clutters that are not minimally non-ideal yet still obey Lehman's core identity~\eqref{eq:lehman-core}, at least at $r = 3$.
+Guoli Ding's 1993 conjecture remains open for every $r \ge 3$, yet the results established here sharply restrict the structure of any minimal counterexample. By Theorem~\ref{thm:equiv}, attacking the conjecture at rank $r$ is equivalent to classifying minor-minimal non-$r$-ideal clutters; by Theorem~\ref{thm:Nrstar} and Proposition~\ref{prop:N3star-minimal}, however, any such classification must accommodate clutters that are not minimally non-ideal yet still obey Lehman's core identity~\eqref{eq:lehman-core}, at least at $r = 3$.
 
-In the common-apex case $\tau(\cN_r) = 1$ (with minimum edge size $r$), our multi-sink descent, Balinski $2$-coloring averaging, co-star disjointness, and repeated-block coupling arguments close all six ranks $r = 3, 4, 5, 6, 7, 8$, while squeezing higher ranks into the corridor $3r - 2 \le n \le (r - 1)\lfloor r/2 \rfloor + 1$ with $|U_1| \ge 7$. The sharp-order Lehman-minor exclusions of Section~\ref{sec:lehman-ext} rule out entire infinite families of deletion and deletion-contraction minors across every rank simultaneously, pinpointing the sharp odd-cycle branch ($s = 2$) and the nonsharp thin/wider frontiers as the genuine remaining obstructions. In a companion preprint~\cite{Goel2026}, we further verify Ding's conjecture at rank $r = 3$ for every clutter without $2$-edges on at most $11$ vertices.
+In the common-apex case $\tau(\cN_r) = 1$ (with minimum edge size $r$), our multi-sink descent, Balinski $2$-coloring averaging, star disjointness, and repeated-block coupling arguments rule out all six ranks $r = 3, 4, 5, 6, 7, 8$, while confining higher ranks to the range $3r - 2 \le n \le (r - 1)\lfloor r/2 \rfloor + 1$ with $|U_1| \ge 7$. The sharp-order Lehman-minor exclusions of Section~\ref{sec:lehman-ext} rule out entire infinite families of deletion and deletion-contraction minors for all ranks simultaneously, leaving the sharp-order odd-cycle case ($s = 2$) and the regime beyond sharp order ($m > rs + 1$) as the principal remaining obstructions. In a companion preprint~\cite{Goel2026}, we further verify Ding's conjecture at rank $r = 3$ for every clutter without $2$-edges on at most $11$ vertices.
 
-Several sharp questions jump out directly from the structure proved in Sections~\ref{sec:foundations}--\ref{sec:lehman-ext}.
+Several natural questions arise from the results of Sections~\ref{sec:foundations}--\ref{sec:lehman-ext}.
 
-\medskip
-\noindent\textbf{Conjecture 6.1 (Universal common-apex exclusion).}
-\emph{For every integer $r \ge 3$ and every minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$, the minimum $r$-edges have covering number $\tau(\cN_r) \ge 2$.}
-\medskip
+\begin{conjecture}[Universal common-apex exclusion]
+\label{conj:common-apex}
+For every integer $r \ge 3$ and every minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$, the minimum $r$-edges have covering number $\tau(\cN_r) \ge 2$.
+\end{conjecture}
 
-Theorem~\ref{thm:base-structure} through Corollary~\ref{cor:r3to8} prove Conjecture~6.1 for all $r \in \{3, 4, 5, 6, 7, 8\}$ and rule out $|U_1| = 6$ for every $r \ge 8$ as well as the maximum boundary for every even $r \ge 4$; the first open rank is $r = 9$ (with $|U_1| \in \{7, 8\}$ and $25 \le n \le 33$). Finding a uniform all-$r$ argument that closes the corridor $n \in [3r - 2, (r - 1)\lfloor r/2 \rfloor + 1]$ without rank-by-rank analysis remains an enticing challenge.
+Theorem~\ref{thm:base-structure} through Corollary~\ref{cor:r3to8} prove Conjecture~\ref{conj:common-apex} for all $r \in \{3, 4, 5, 6, 7, 8\}$ and rule out $|U_1| = 6$ for every $r \ge 8$ as well as the maximum boundary for every even $r \ge 4$; the first open rank is $r = 9$ (with $|U_1| \in \{7, 8\}$ and $25 \le n \le 33$). Finding a uniform argument for all $r \ge 3$ that rules out the entire interval $3r - 2 \le n \le (r - 1)\lfloor r/2 \rfloor + 1$ without rank-by-rank analysis remains open.
 
-\medskip
-\noindent\textbf{Conjecture 6.2 (All-rank sharp-order Lehman-minor exclusion).}
-\emph{For every integer $r \ge 4$, no minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$ and $\tau(\cN_r) \ge 2$ admits a sharp-order ($m = r s + 1$) nondegenerate Lehman minor $\cM = \cN \setminus D / C$ with $|D| = 2$ and $|C| \in \{1, 2\}$.}
-\medskip
+\begin{conjecture}[Sharp-order Lehman-minor exclusion for all $r \ge 4$]
+\label{conj:sharp-dc}
+For every integer $r \ge 4$, no minor-minimal non-$r$-ideal clutter $\cN$ with minimum edge size $r$ and $\tau(\cN_r) \ge 2$ admits a sharp-order ($m = r s + 1$) nondegenerate Lehman minor $\cM = \cN \setminus D / C$ with $|D| = 2$ and $|C| \in \{1, 2\}$.
+\end{conjecture}
 
-Theorem~\ref{thm:sharp-dc} settles Conjecture~6.2 for all $(2, 1)$ minors with $s \ge 3$ and all $(2, 2)$ minors with $s \ge 4$ across every $r \ge 4$; the remaining cases are sharp $(2, 1)$ odd-cycle minors ($s = 2$) and sharp $(2, 2)$ minors with $s \in \{2, 3\}$.
+Theorem~\ref{thm:sharp-dc} settles Conjecture~\ref{conj:sharp-dc} for all $(2, 1)$ minors with $s \ge 3$ and all $(2, 2)$ minors with $s \ge 4$ across every $r \ge 4$; the remaining cases are sharp $(2, 1)$ odd-cycle minors ($s = 2$) and sharp $(2, 2)$ minors with $s \in \{2, 3\}$.
 
-\medskip
-\noindent\textbf{Open Problem 6.3 (Minor-minimal non-mni Lehman cores at $r \ge 4$).}
-\emph{Does there exist, for any integer $r \ge 4$ (or for all $r \ge 4$), a minor-minimal non-$r$-ideal clutter $\cN$ that satisfies Lehman's core property~\eqref{eq:lehman-core} with $r_0 \le r$ yet is not minimally non-ideal?}
-\medskip
+\begin{openproblem}[Minor-minimal Lehman cores failing minimal non-idealness for $r \ge 4$]
+\label{prob:non-mni-r4}
+Does there exist, for any integer $r \ge 4$ (or for all $r \ge 4$), a minor-minimal non-$r$-ideal clutter $\cN$ that satisfies Lehman's core property~\eqref{eq:lehman-core} with $r_0 \le r$ yet is not minimally non-ideal?
+\end{openproblem}
 
-At $r = 3$, Proposition~\ref{prop:N3star-minimal} provides the $14$-vertex example $\cN_3^*$, yet Theorem~\ref{thm:Nrstar}(4) shows that its natural all-$r$ generalization $\cN_r^*$ loses minor-minimality for every $r \ge 4$ via an explicit $C_3^2$ minor. Whether the non-mni Lehman-core phenomenon is a genuine all-rank feature of Ding's conjecture or an exceptional low-rank artifact at $r = 3$—and whether a short computer-free proof of the minor-minimality of $\cN_3^*$ exists—remains wide open.
+At $r = 3$, Proposition~\ref{prop:N3star-minimal} provides the $14$-vertex example $\cN_3^*$, yet Theorem~\ref{thm:Nrstar}(4) shows that its natural generalization $\cN_r^*$ loses minor-minimality for every $r \ge 4$ via an explicit $C_3^2$ minor. Whether Lehman cores that are not minimally non-ideal occur for all ranks $r \ge 3$ or are an exceptional low-rank phenomenon at $r = 3$—and whether a short computer-free proof of the minor-minimality of $\cN_3^*$ exists—remains open.
 
 \clearpage
 \appendix
 
-\section{Technical Proofs for Common-Apex Ranks 6--8}
+\section{Proofs for Common-Apex Ranks 6--8}
 \label{app:common-apex}
 
-This appendix collects the complete proofs of Lemma~\ref{lem:tau-MU1-bound}, Theorem~\ref{thm:boundary-r67}, Lemma~\ref{lem:allr-tools}, and Theorem~\ref{thm:r8-extinct} from Section~\ref{sec:base-layer}.
+This appendix collects the complete proofs of Lemma~\ref{lem:tau-MU1-bound}, Theorem~\ref{thm:boundary-r67}, Lemma~\ref{lem:allr-tools}, and Theorem~\ref{thm:r8-exclusion} from Section~\ref{sec:common-apex}.
 
 \begin{proof}[Proof of Lemma~\ref{lem:tau-MU1-bound}]
 If some $w \in Z_{v^*} \cap X$ existed, then $\cH(w) \subseteq \cH(v^*)$ would give $z^*_w \le z^*_{v^*} - \delta < z^*_{v^*}$ by Lemma~\ref{lem:basic-mm}(2), contradicting the choice of $v^*$; thus $Z_{v^*} = Z_{v^*} \cap U_1 = \Sigma(v^*)$.
 
 (1) First verify $\bigcap_{f \in \cH_{v^*}} f = \emptyset$. If $x \in \bigcap_{f \in \cH_{v^*}} f$, pick $B \in \cB$ containing $x$ ($|B| \ge 3$). Every $w \in B \setminus \{x\}$ avoids all $f \in \cH_{v^*}$ (by exact transversality $|B \cap f| = 1$) and therefore lies in $\{v^*\} \cup Z_{v^*} = \{v^*\} \cup \Sigma(v^*)$. If $v^* \notin B$, then $|B \cap U_1| \ge |B| - 1 \ge 2$, contradicting Theorem~\ref{thm:base-structure}(2). If $v^* \in B$, any third vertex $w \in B \setminus \{x, v^*\}$ lies in $\Sigma(v^*)$, so any $f \in \cH(w)$ also contains $v^*$, giving $|B \cap f| \ge 2$, contradiction.
 
-Now set $t := \tau((\cN_0 / U_1) \setminus v^*)$ (if $t \le 2$ the bound holds trivially since $|W| \ge (r - 1)(\Delta + 2) > 2r + \Delta$, as $(r - 1)(\Delta + 2) - (2r + \Delta) = (r - 2)\Delta - 2 \ge 2$ for $r \ge 6$ and $\Delta \ge 1$, so assume $t \ge 3$). Pick any $\Delta$-subset $A \subseteq \Sigma(v^*)$ (Theorem~\ref{thm:base-structure}(3)), put $\Sigma' := \Sigma(v^*) \setminus A$ ($|\Sigma'| = |\Sigma(v^*)| - \Delta \ge 1$), and form the proper $r$-ideal minor $\cR := (\cN \setminus v^*) / A$ on $V_{\cR} := V \setminus (\{v^*\} \sqcup A)$. As in Theorem~\ref{thm:base-structure}(3), $\min_{h \in E(\cR)} |h| = r$, so $\frac{1}{r}\bone_{V_{\cR}} \ge \sum_j \mu_j \bone_{C_j}$ for covers $C_j \in b(\cR)$ and $\mu_j > 0$ ($\sum \mu_j = 1$). Every $x \in V \setminus (\{v^*\} \sqcup \Sigma(v^*))$ lies on a surviving $r$-edge $\{d_0\} \sqcup f$ ($f \in \cH_{v^*}$), forcing $\Prb[x \in C] = \frac{1}{r}$ and $|C_j \cap (\{d_0\} \sqcup f)| = 1$ for all $j$.
+Now set $t := \tau((\cN_0 / U_1) \setminus v^*)$ (if $t \le 2$ the bound holds trivially since $|W| \ge (r - 1)(\Delta + 2) > 2r + \Delta$, as $(r - 1)(\Delta + 2) - (2r + \Delta) = (r - 2)\Delta - 2 \ge 2$ for $r \ge 6$ and $\Delta \ge 1$, so assume $t \ge 3$). Pick any $\Delta$-subset $A \subseteq \Sigma(v^*)$ (Theorem~\ref{thm:base-structure}(3)), put $\Sigma' := \Sigma(v^*) \setminus A$ ($|\Sigma'| = |\Sigma(v^*)| - \Delta \ge 1$), and form the proper $r$-ideal minor $\cR := (\cN \setminus v^*) / A$ on $V_{\cR} := V \setminus (\{v^*\} \sqcup A)$. As in Theorem~\ref{thm:base-structure}(3), $\min_{h \in E(\cR)} |h| = r$, so $\frac{1}{r}\bone_{V_{\cR}} \ge \sum_j \mu_j \bone_{C_j}$ for covers $C_j \in b(\cR)$ and $\mu_j > 0$ ($\sum \mu_j = 1$). Let $C$ denote a random cover drawn from $\{C_j\}$ according to $(\mu_j)$. Every $x \in V \setminus (\{v^*\} \sqcup \Sigma(v^*))$ lies on a surviving $r$-edge $\{d_0\} \sqcup f$ ($f \in \cH_{v^*}$), forcing $\Prb[x \in C] = \frac{1}{r}$ and $|C_j \cap (\{d_0\} \sqcup f)| = 1$ for all $j$.
 
 Whenever $d_0 \in C_j$ (total probability $\frac{1}{r}$), exactness forces $C_j \subseteq \{d_0\} \sqcup \Sigma'$; since some $e^* \in E(\cN_0)$ avoids $v^*$, its trace $e^* \setminus A$ forces $C_j \cap \Sigma' \neq \emptyset$. Hence $\sum_{u \in \Sigma'} \Prb[u \in C, d_0 \in C] \ge \frac{1}{r}$, so $\sum_{u \in \Sigma'} \Prb[u \in C, d_0 \notin C] \le \frac{|\Sigma'| - 1}{r} = \frac{|\Sigma(v^*)| - \Delta - 1}{r}$. Adding $\Prb[x \in C, d_0 \notin C] = \frac{1}{r}$ over the $|W| - 1 - |\Sigma(v^*)|$ vertices of $W \setminus (\{v^*\} \sqcup \Sigma(v^*))$ and dividing by $\Prb[d_0 \notin C] = \frac{r - 1}{r}$ cancels $|\Sigma(v^*)|$ identically:
 \[
-\E\bigl[|C_j| \;\big|\; d_0 \notin C_j\bigr] \;\le\; \frac{|W| - \Delta - 2}{r - 1}.
+\E\bigl[|C| \;\big|\; d_0 \notin C\bigr] \;\le\; \frac{|W| - \Delta - 2}{r - 1}.
 \]
-Similarly, summing $\Prb[u \in C_j \mid d_0 \notin C_j]$ over $U_1 \setminus A = (U_1 \setminus \Sigma(v^*)) \sqcup \Sigma'$ gives
+Similarly, summing $\Prb[u \in C \mid d_0 \notin C]$ over $U_1 \setminus A = (U_1 \setminus \Sigma(v^*)) \sqcup \Sigma'$ gives
 \[
-\sum_{u \in U_1 \setminus A} \Prb\bigl[u \in C_j \;\big|\; d_0 \notin C_j\bigr] \;\le\; \frac{|U_1| - \Delta - 1}{r - 1} \;\le\; 1 - \frac{\Delta + 1}{r - 1}.
+\sum_{u \in U_1 \setminus A} \Prb\bigl[u \in C \;\big|\; d_0 \notin C\bigr] \;\le\; \frac{|U_1| - \Delta - 1}{r - 1} \;\le\; 1 - \frac{\Delta + 1}{r - 1}.
 \]
-Every supported cover $C_j$ with $d_0 \notin C_j$ hits all of $\cH_{v^*}$, so $\bigcap_{f \in \cH_{v^*}} f = \emptyset$ forces $|C_j| \ge 2$. Moreover, any $C_j$ with $d_0 \notin C_j$ and $C_j \cap (U_1 \setminus A) = \emptyset$ covers $(\cN_0 / U_1) \setminus v^*$ and therefore has $|C_j| \ge t$. Setting $q := \Prb[|C_j| \ge t \mid d_0 \notin C_j] \ge 1 - \sum_{u \in U_1 \setminus A} \Prb[u \in C_j \mid d_0 \notin C_j] \ge \frac{\Delta + 1}{r - 1}$, we obtain
+Every supported cover $C_j$ with $d_0 \notin C_j$ hits all of $\cH_{v^*}$, so $\bigcap_{f \in \cH_{v^*}} f = \emptyset$ forces $|C_j| \ge 2$. Moreover, any $C_j$ with $d_0 \notin C_j$ and $C_j \cap (U_1 \setminus A) = \emptyset$ covers $(\cN_0 / U_1) \setminus v^*$ and therefore has $|C_j| \ge t$. Setting $q := \Prb[|C| \ge t \mid d_0 \notin C] \ge 1 - \sum_{u \in U_1 \setminus A} \Prb[u \in C \mid d_0 \notin C] \ge \frac{\Delta + 1}{r - 1}$, we obtain
 \[
 \frac{|W| - \Delta - 2}{r - 1} \;\ge\; 2(1 - q) + t q \;=\; 2 + (t - 2)q \;\ge\; 2 + (t - 2)\frac{\Delta + 1}{r - 1},
 \]
@@ -1130,7 +1059,7 @@ By Lemma~\ref{lem:tau-MU1-bound}(2), no $(r - 1)$-partition of $W$ exists in $\c
 y^{(i)}_1 \;:=\; e_{d_0} + \sum_{B \in \mathrm{RED}} \bone_B, \qquad
 y^{(i)}_2 \;:=\; e_{d_0} + \sum_{B \in \mathrm{BLUE}} \bone_B
 \]
-have nonempty zero sets $Z_a := \{v \in V : y^{(i)}_a(v) = 0\} \neq \emptyset$ ($a \in \{1, 2\}$) and satisfy $y^{(i)}_a(h) \ge r$ for every $h \in E(\cN_0)$. Whenever a partition is valid, every $d_0$-edge $h$ clears $y^{(i)}_a(h) = 1 + \sum_{B} |h \cap B| \ge 1 + (r - 1) = r$, so $y^{(i)}_a|_{V \setminus Z_a}$ is an $r$-cover of the strictly proper $r$-ideal minor $\cN / Z_a$, yielding $(z^*)^T y^{(i)}_a \ge r$ and $(z^*)^T(y^{(i)}_1 + y^{(i)}_2) \ge 2r$. Since $y^{(i)}_1 + y^{(i)}_2 = 2 e_{d_0} + 2\sum_{B \in \cB} x^{(i)}_B \bone_B$, averaging over $\alpha_i$ gives
+have nonempty zero sets $Z_a := \{v \in V : y^{(i)}_a(v) = 0\} \neq \emptyset$ ($a \in \{1, 2\}$) and satisfy $y^{(i)}_a(h) \ge r$ for every $h \in E(\cN_0)$. Whenever a partition is valid, every $d_0$-edge $h$ satisfies $y^{(i)}_a(h) = 1 + \sum_{B} |h \cap B| \ge 1 + (r - 1) = r$, so $y^{(i)}_a|_{V \setminus Z_a}$ is an $r$-cover of the strictly proper $r$-ideal minor $\cN / Z_a$, yielding $(z^*)^T y^{(i)}_a \ge r$ and $(z^*)^T(y^{(i)}_1 + y^{(i)}_2) \ge 2r$. Since $y^{(i)}_1 + y^{(i)}_2 = 2 e_{d_0} + 2\sum_{B \in \cB} x^{(i)}_B \bone_B$, averaging over $\alpha_i$ gives
 \[
 \sum_i \alpha_i \bigl(y^{(i)}_1 + y^{(i)}_2\bigr) \;=\; 2 e_{d_0} + 2\sum_{B \in \cB} (r - 1)\lambda_B \bone_B \;=\; 2\bone_V.
 \]
@@ -1138,10 +1067,10 @@ Thus, if every extreme point $x^{(i)}$ admits a valid partition, then $2r \le 2 
 
 For every extreme point $x^{(i)}$, place one copy of each $K_2$-block in $\mathrm{RED}$ and one in $\mathrm{BLUE}$. On any odd cycle $C$ of length $2\ell + 1$, alternatingly color its blocks either \emph{BLUE-heavy at $v \in V(C)$} ($\ell + 1$ BLUE, $\ell$ RED, making $v$ the unique RED zero on $V(C)$) or \emph{RED-heavy at $v \in V(C)$} ($\ell + 1$ RED, $\ell$ BLUE, making $v$ the unique BLUE zero on $V(C)$). Choosing $k_i$ cycles BLUE-heavy and $k_i$ RED-heavy always gives $|\mathrm{RED}| = |\mathrm{BLUE}| = r - 1$ and $y^{(i)}_1(U_1) = y^{(i)}_2(U_1) = r - 1$:
 \begin{itemize}[leftmargin=*,nosep]
-\item \emph{$k_i = 0$:} Put $\mathrm{RED} = \mathrm{BLUE} = \{B_1, \dots, B_{r-1}\}$. Because no $(r - 1)$-partition of $W$ exists, some $u_0 \in U_1$ avoids all $B_j$ (since their $X$-parts partition $X$, covering every vertex of $U_1$ would give an $(r - 1)$-partition of $W$), so $Z_1 = Z_2 \ni u_0$ is nonempty; every $v \in X$ has $y^{(i)}_a(v) = 1$, so every $h \in E(\cN_0)$ ($|h \setminus U_1| \ge 2$) clears $(r - 1) + 2 > r$. Thus the partition is valid.
+\item \emph{$k_i = 0$:} Put $\mathrm{RED} = \mathrm{BLUE} = \{B_1, \dots, B_{r-1}\}$. Because no $(r - 1)$-partition of $W$ exists, some $u_0 \in U_1$ avoids all $B_j$ (since their $X$-parts partition $X$, covering every vertex of $U_1$ would give an $(r - 1)$-partition of $W$), so $Z_1 = Z_2 \ni u_0$ is nonempty; every $v \in X$ has $y^{(i)}_a(v) = 1$, so every $h \in E(\cN_0)$ ($|h \setminus U_1| \ge 2$) satisfies $y^{(i)}_a(h) \ge (r - 1) + 2 > r$. Thus the partition is valid.
 \item \emph{$k_i = 1$ (cycles $C_1, C_2$):} Pick any $v_1 \in V(C_1)$ (BLUE-heavy) and $v_2 \in V(C_2)$ (RED-heavy). Then $y^{(i)}_1$ has only the single zero $v_1$ on $X$, so every $h \in E(\cN_0)$ ($|h \setminus U_1| \ge 2$) satisfies $y^{(i)}_1(h) \ge (r - 1) + 1 = r$ (and symmetrically for $y^{(i)}_2$). Thus the partition is valid.
 \end{itemize}
-Because $2(r - 1) \le 16 < 18 = 6 \cdot 3$, we have $k_i \le 2$ (and at $r = 6$, $2(r - 1) = 10 < 12$ already forces $k_i \le 1$, closing $r = 6$). Hence for $r \in \{7, 8, 9\}$, some extreme point $x^{(i)}$ must have $k_i = 2$ (four disjoint odd cycles $C_1, C_2, C_3, C_4$, $V_{\mathrm{cyc}} := \bigsqcup_{j=1}^4 V(C_j)$ of size $\ge 12$) and admit no valid partition. If $I$ met all four cycles at $v_j \in V(C_j) \cap I$, making $C_1, C_2$ BLUE-heavy at $v_1, v_2$ and $C_3, C_4$ RED-heavy at $v_3, v_4$ would put all $X$-zeros inside $I$, so every $h \in E(\cN_0)$ (hitting $T = X \setminus I$) would clear $(r - 1) + 1 = r$, giving a valid partition. Thus, without loss of generality, $V(C_1) \subseteq T$.
+Because $2(r - 1) \le 16 < 18 = 6 \cdot 3$, we have $k_i \le 2$ (and at $r = 6$, $2(r - 1) = 10 < 12$ already forces $k_i \le 1$, ruling out $r = 6$). Hence for $r \in \{7, 8, 9\}$, some extreme point $x^{(i)}$ must have $k_i = 2$ (four disjoint odd cycles $C_1, C_2, C_3, C_4$, $V_{\mathrm{cyc}} := \bigsqcup_{j=1}^4 V(C_j)$ of size $\ge 12$) and admit no valid partition. If $I$ met all four cycles at $v_j \in V(C_j) \cap I$, making $C_1, C_2$ BLUE-heavy at $v_1, v_2$ and $C_3, C_4$ RED-heavy at $v_3, v_4$ would put all $X$-zeros inside $I$, so every $h \in E(\cN_0)$ (hitting $T = X \setminus I$) would satisfy $y^{(i)}_a(h) \ge (r - 1) + 1 = r$, giving a valid partition. Thus, without loss of generality, $V(C_1) \subseteq T$.
 
 Since $|V(C_1)| \ge 3$ and $|T| \le 5$, we have $|T \setminus V(C_1)| \le 2 < 3 \le |V(C_j)|$ for $j \in \{2, 3, 4\}$, so $I$ meets each of $C_2, C_3, C_4$, and $I_C := V_{\mathrm{cyc}} \setminus T$ satisfies $|I_C| \ge 12 - 5 = 7$. If some $x \in V(C_1)$ and $w \in I_C$ (say $w \in V(C_b)$, $\{c, d\} = \{2, 3, 4\} \setminus \{b\}$) satisfied $U_1 \sqcup \{x, w\} \notin E(\cN_0)$, then picking $v_c \in V(C_c) \cap I$, $v_d \in V(C_d) \cap I$ and making $C_1, C_b$ BLUE-heavy at $x, w$ and $C_c, C_d$ RED-heavy at $v_c, v_d$ would give a valid partition (as no $h \in E(\cN_0)$ has $h \setminus U_1 \subseteq \{x, w\}$). Therefore $h_{x, w} := U_1 \sqcup \{x, w\} \in E(\cN_0)$ for \emph{every} $x \in V(C_1)$ and \emph{every} $w \in I_C$.
 
@@ -1151,7 +1080,7 @@ Consequently, for every $u \in U_1$, choosing any $f_u \in \cH(u)$ gives $|N_{\c
 \[
 14 \;\le\; 2|I_C| \;\le\; \sum_{w \in I_C} |\Sigma(w)| \;=\; \sum_{u \in U_1} |N_{\cG}(u) \cap I_C| \;\le\; |U_1| \;=\; r - 1 \;\le\; 8,
 \]
-a contradiction. Finally, by Theorem~\ref{thm:base-structure}(3)--(4), every surviving common-apex clutter at $r = 6$ has $(\Delta, n, |U_1|) = (1, 16, 5)$ and every survivor at $r = 7$ has $(\Delta, n, |U_1|) = (1, 19, 6)$, so both ranks are completely excluded.
+a contradiction. Finally, by Theorem~\ref{thm:base-structure}(3)--(4), every common-apex clutter at $r = 6$ has $(\Delta, n, |U_1|) = (1, 16, 5)$ and every example at $r = 7$ has $(\Delta, n, |U_1|) = (1, 19, 6)$, so both ranks are completely excluded.
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{lem:allr-tools}]
@@ -1179,7 +1108,7 @@ whence $q_s \ge r - s + 1 \ge 2$.
 \[
 p_\emptyset \;=\; s - \sum_{S \neq \emptyset} p_S \;=\; (s - t) q_0 + \sum_{|S| \ge 2} (s - 1 - t + |S|) p_S \;\ge\; s - t \;\ge\; 2 \;>\; 0.
 \]
-Write $\cF_S := \{B \in \cB_1 : B \cap T = S\}$. Define a random multiset of $r - 1$ blocks from $\cB$ by taking $s$ blocks from $\cB_1$ (sampling proportionally to $(r - 1)\lambda_B$ inside each bucket $\cF_S$, omitting zero-probability events):
+Write $\cF_S := \{B \in \cB_1 : B \cap T = S\}$. Define a random multiset of $r - 1$ blocks from $\cB$ by taking $s$ blocks from $\cB_1$ (sampling proportionally to $(r - 1)\lambda_B$ inside each class $\cF_S$, omitting zero-probability events):
 \begin{itemize}[leftmargin=*,nosep]
 \item with probability $q_0$: one block from each $\cF_{\{i\}}$ ($i \in T$) plus $s - t$ copies of a single block $B_\emptyset \in \cF_\emptyset$;
 \item for each $S \subseteq T$ ($|S| \ge 2$), with probability $p_S$: one block from $\cF_S$, one block from each $\cF_{\{i\}}$ ($i \in T \setminus S$), plus $s - 1 - t + |S|$ copies of a single block $B_\emptyset \in \cF_\emptyset$;
@@ -1187,18 +1116,18 @@ Write $\cF_S := \{B \in \cB_1 : B \cap T = S\}$. Define a random multiset of $r 
 and, if $s < r - 1$, independently adding $r - 1 - s$ copies of a single block $B_0 \in \cB_0$ (sampled proportionally to $(r - 1)\lambda_{B_0}$). Every block $B \in \cB$ has exact expected multiplicity $(r - 1)\lambda_B$, so $y_\omega := e_{d_0} + \sum_{j=1}^{r-1} \bone_{B_j}$ satisfies $\E_\omega[y_\omega] = \bone_V$. On every outcome $\omega$: every $d_0$-edge gets $1 + (r - 1) = r$; every $h \in E(\cN_0)$ gets $y_\omega(U_1) = s$, at least $1$ on $h \setminus U_1$ from the $\cB_1$-blocks (which cover $T$), and at least $r - 1 - s$ on $h \setminus U_1$ from the $r - 1 - s$ copies of $B_0 \in \cB_0$ (as $B_0 \cap U_1 = \emptyset$), totaling $\ge r$. Because at most $t + 1 \le s - 1 < |U_1|$ distinct $\cB_1$-blocks are drawn (and $B_0 \cap U_1 = \emptyset$), the zero set $Z_\omega := \{v \in V : y_\omega(v) = 0\}$ meets $U_1$ and is nonempty. Proper-minor $r$-idealness of $\cN / Z_\omega$ gives $(z^*)^T y_\omega \ge r$ for every $\omega$, whence $r \le \E_\omega[(z^*)^T y_\omega] = z^*(V) = r - \delta < r$, a contradiction.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:r8-extinct}]
+\begin{proof}[Proof of Theorem~\ref{thm:r8-exclusion}]
 (1) Fix $r \ge 8$ and suppose $|U_1| = 6 < r - 1$. By Theorem~\ref{thm:base-structure}(4), $(\Delta + 1)(\Delta + 2) \le 6$ forces $\Delta = 1$, and~\eqref{eq:block-cap} gives $3 \le |B| \le \lfloor (6 + |B \cap U_1|)/2 \rfloor = 3$, so $|B| = 3$ for every $B \in \cB$. Hence $|W| = 3(r - 1)$, $|X| = 3r - 9$, $\mathrm{wt}(\cB_1) = 6$, and $\mathrm{wt}(\cB_0) = r - 7 \ge 1$. Moreover, every $B \in \cB_1$ obeys $\sum_{x \in B \setminus U_1} |\Sigma(x)| \le 5$ and every $B_0 \in \cB_0$ obeys $\sum_{x \in B_0} |\Sigma(x)| \le 6$, forcing $|\Sigma(x)| \in \{2, 3\}$ for all $x \in X$ and $|V_2| \ge 3r - 15 \ge 9 > 0$. Setting $\mathrm{def}(u) := (r - 2) - |N_{\cG}(u)| \ge 0$ for $u \in U_1$ and $n_3 := |\{x \in X : |\Sigma(x)| = 3\}|$, counting edges of $\cG$ gives $2(3r - 9) + n_3 = 6(r - 2) - \sum_{w \in U_1} \mathrm{def}(w)$, so $n_3 = 6 - \sum_{w \in U_1} \mathrm{def}(w)$.
 
 We claim $\cE_r(u) \cap \cE_r(w) = \emptyset$ for all distinct $u, w \in U_1$. If some $f^* \in \cE_r(u) \cap \cE_r(w)$ existed, then $\{d_0, u, w\} \sqcup (N_{\cG}(u) \cup N_{\cG}(w)) \subseteq f^*$ ($|f^*| = r$) would give $|N_{\cG}(u) \cap N_{\cG}(w)| \ge (r - 2 - \mathrm{def}(u)) + (r - 2 - \mathrm{def}(w)) - (r - 3) = r - 1 - \mathrm{def}(u) - \mathrm{def}(w)$, leaving at least $(r - 1 - \mathrm{def}(u) - \mathrm{def}(w)) - n_3 \ge r - 7 \ge 1$ vertices $v \in V_2$ with $\Sigma(v) = \{u, w\}$, contradicting Lemma~\ref{lem:allr-tools}(1).
 
-Now pick any $v \in V_2$ ($\Sigma(v) = \{u_1, u_2\}$) and indexed $r$-edges $(F_\ell \in \cE_r(\ell))_{\ell \in U_1}$ avoiding $v$ for $\ell \in U_1 \setminus \{u_1, u_2\}$. By pairwise star-disjointness, $k(u) = 1$ for all $u \in U_1$. By exact transversality $|B \cap (F_\ell \setminus \{d_0\})| = 1$, every $B \in \cB$ obeys $\sum_{x \in B} k(x) = 6$: every $B_0 \in \cB_0$ ($|B_0| = 3$, $k \ge 2$) forces $k \equiv 2$ on $B_0$, and every $B \in \cB_1$ ($|B \setminus U_1| = 2$) forces $\{k(x), k(y)\} = \{3, 2\}$. Thus $X$ partitions into $K_3 := \{x \in X : k(x) = 3\}$ and $K_2 := \{x \in X : k(x) = 2\}$ with $\bigcup_{B \in \cB_0} B \subseteq K_2$ and $v \in K_2$. Counting $\sum_{x \in X} k(x) = 6(r - 2) = 2|X| + |K_3| = 6r - 18 + |K_3|$ pins $|K_3| = 6$ and $|K_2| = 3r - 15$.
+Now pick any $v \in V_2$ ($\Sigma(v) = \{u_1, u_2\}$) and indexed $r$-edges $(F_\ell \in \cE_r(\ell))_{\ell \in U_1}$ avoiding $v$ for $\ell \in U_1 \setminus \{u_1, u_2\}$. By pairwise star disjointness, $k(u) = 1$ for all $u \in U_1$. By exact transversality $|B \cap (F_\ell \setminus \{d_0\})| = 1$, every $B \in \cB$ obeys $\sum_{x \in B} k(x) = 6$: every $B_0 \in \cB_0$ ($|B_0| = 3$, $k \ge 2$) forces $k \equiv 2$ on $B_0$, and every $B \in \cB_1$ with $B \setminus U_1 = \{x, y\}$ satisfies $\{k(x), k(y)\} = \{3, 2\}$. Thus $X$ partitions into $X_3 := \{x \in X : k(x) = 3\}$ and $X_2 := \{x \in X : k(x) = 2\}$ with $\bigcup_{B \in \cB_0} B \subseteq X_2$ and $v \in X_2$. Counting $\sum_{x \in X} k(x) = 6(r - 2) = 2|X| + |X_3| = 6r - 18 + |X_3|$ determines $|X_3| = 6$ and $|X_2| = 3r - 15$.
 
-Apply Lemma~\ref{lem:allr-tools}(2) at $s = 6$: $T_0 = \{d_0, u_2\}$ has weight $1$ (exhausting $y(u_2) = 1$), $q_6 \ge r - 5$, and every $T \in \supp(\mu) \setminus \{T_0\}$ (total weight $r - 1$) lies in $(U_1 \setminus \{u_1, u_2\}) \sqcup K_3 \sqcup K_2$. Write $a(T) := |T \cap (U_1 \setminus \{u_1, u_2\})|$, $b_3(T) := |T \cap K_3|$, $b_2(T) := |T \cap K_2|$; then $k(T) = a(T) + 3 b_3(T) + 2 b_2(T) \ge 6$. Summing over $T \neq T_0$ (using $y(U_1 \setminus \{u_1, u_2\}) = 4$, $y(K_3) = 6$, and $y(K_2) = 3r - 14$) hits exact zero slack:
+Apply Lemma~\ref{lem:allr-tools}(2) at $s = 6$: $T_0 = \{d_0, u_2\}$ has weight $1$ (exhausting $y(u_2) = 1$), $q_6 \ge r - 5$, and every $T \in \supp(\mu) \setminus \{T_0\}$ (total weight $r - 1$) lies in $(U_1 \setminus \{u_1, u_2\}) \sqcup X_3 \sqcup X_2$. Write $a(T) := |T \cap (U_1 \setminus \{u_1, u_2\})|$, $b_3(T) := |T \cap X_3|$, $b_2(T) := |T \cap X_2|$; then $k(T) = a(T) + 3 b_3(T) + 2 b_2(T) \ge 6$. Summing over $T \neq T_0$ (using $y(U_1 \setminus \{u_1, u_2\}) = 4$, $y(X_3) = 6$, and $y(X_2) = 3r - 14$, since $v \in X_2$ has $y_v = 2$) holds with equality:
 \[
 6(r - 1) \;\le\; \sum_{T \neq T_0} r\mu(T)\,k(T) \;\le\; 1\cdot 4 + 3\cdot 6 + 2(3r - 14) \;=\; 6(r - 1).
 \]
-Hence $a(T) + 3 b_3(T) + 2 b_2(T) = 6$ for every $T \neq T_0$, and zero slack in the packing forces every coordinate of $K_3$ to be saturated, giving $\sum_{T \neq T_0} r\mu(T)\,b_3(T) = y(K_3) = 6$. If $a(T) = 0$ (mass $q_6 \ge r - 5$), then $b_3(T) \in \{0, 2\}$; yet $b_3(T) = 2$ would make $T \subseteq K_3$ a $2$-element transversal of $\cN_0 / U_1$ disjoint from $\bigcup_{B \in \cB_0} B \subseteq K_2$, contradicting Lemma~\ref{lem:allr-tools}(4) (with $s = 6, t = 2 \le 4$), so $b_3(T) = 0$. If $a(T) \ge 1$ (mass $(r - 1) - q_6 \le 4$), then $3 b_3(T) \le 6 - a(T) \le 5$ forces $b_3(T) \le 1$. Summing gives $6 = y(K_3) \le (r - 1) - q_6 \le 4$, a contradiction. By Theorem~\ref{thm:base-structure}(4), any survivor at $r \ge 8$ has $|U_1| = r - 1 \ge 7$ or $|U_1| \ge 6$, hence $|U_1| \ge 7$.
+Hence $a(T) + 3 b_3(T) + 2 b_2(T) = 6$ for every $T \neq T_0$, and equality in the packing forces every coordinate of $X_3$ to be saturated, giving $\sum_{T \neq T_0} r\mu(T)\,b_3(T) = y(X_3) = 6$. If $a(T) = 0$ (mass $q_6 \ge r - 5$), then $b_3(T) \in \{0, 2\}$; yet $b_3(T) = 2$ would make $T \subseteq X_3$ a $2$-element transversal of $\cN_0 / U_1$ disjoint from $\bigcup_{B \in \cB_0} B \subseteq X_2$, contradicting Lemma~\ref{lem:allr-tools}(4) (with $s = 6, t = 2 \le 4$), so $b_3(T) = 0$. If $a(T) \ge 1$ (mass $(r - 1) - q_6 \le 4$), then $3 b_3(T) \le 6 - a(T) \le 5$ forces $b_3(T) \le 1$. Summing gives $6 = y(X_3) \le (r - 1) - q_6 \le 4$, a contradiction. By Theorem~\ref{thm:base-structure}(4), any common-apex example at $r \ge 8$ has $|U_1| = r - 1 \ge 7$ or $|U_1| \ge 6$, hence $|U_1| \ge 7$.
 
 (2) Now take $r = 8$ and $|U_1| = 7$. By Theorem~\ref{thm:base-structure}(3)--(4) and Theorem~\ref{thm:boundary-r67} (which rules out $n = 22$), we have $\Delta = 1$, $n \in \{23, \dots, 29\}$ ($|X| = n - 8 \ge 15$), $|B \cap U_1| = 1$ for all $B \in \cB$ (so $\cB_0 = \emptyset$), and $|B \setminus U_1| \in \{2, 3\}$. Since $\sum_{x \in X} |\Sigma(x)| = \sum_{u \in U_1} |N_{\cG}(u)| \le 7 \cdot 6 = 42$ and $|\Sigma(x)| \ge 2$ on $X$, we get $|V_2| \ge 3|X| - 42 = 3n - 66 \ge 3 > 0$.
 
@@ -1209,10 +1138,10 @@ We claim that no block $B = \{u\} \sqcup S \in \cB$ ($u \in U_1$, $S \subseteq X
 Symmetrically, no block $B \in \cB$ contains $\{t_1, t_3\}$. Therefore $p_{\{t_1, t_2, t_3\}} = p_{\{t_1, t_2\}} = p_{\{t_1, t_3\}} = 0$, leaving $\sum_{S \subseteq T, |S| \ge 2} p_S = p_{\{t_2, t_3\}} \le 1$, directly contradicting Lemma~\ref{lem:allr-tools}(4) (with $s = 7, t = 3 \le 5$).
 \end{proof}
 
-\section{Technical Proofs for Sharp and Nonsharp Lehman-Minor Exclusions}
+\section{Proofs for Lehman-Minor Exclusions}
 \label{app:lehman-ext}
 
-This appendix collects the complete proofs of Lemma~\ref{lem:sharp-displacement}, Theorem~\ref{thm:sharp-pure}, Lemma~\ref{lem:protected-del}, Theorem~\ref{thm:sharp-dc}, and Theorem~\ref{thm:nonsharp} from Section~\ref{sec:lehman-ext}.
+This appendix collects the complete proofs of Lemma~\ref{lem:sharp-displacement}, Theorem~\ref{thm:sharp-pure}, Lemma~\ref{lem:protected-del}, Theorem~\ref{thm:sharp-dc}, and Theorem~\ref{thm:larger-order} from Section~\ref{sec:lehman-ext}.
 
 \begin{proof}[Proof of Lemma~\ref{lem:sharp-displacement}]
 (1) Form the proper $r$-ideal minor $\cN_u := (\cN \setminus (D \setminus \{u\})) / C$ on $\{u\} \sqcup W$, and assign capacity $r - h \ge 1$ at $u$ and $1$ on every site of $W$. Every edge of $\cM$ has size $\ge r + 1 > r$, and every $u$-private edge has ordinary trace of size $\ge h$ and thus receives at least $(r - h) + h = r$, with equality on every shortest trace of size $h$. In an $r$-ideal packing of these capacities on $\cN_u$, every shortest $u$-private edge is tight, forcing $r\Prb[u \in B_t] = r - h \ge 1 > 0$ and excluding its trace whenever $u$ is selected. Letting $U$ be the union of all shortest $u$-private traces and $W_0 := W \setminus U$, every draw selecting $u$ avoids $U$ and still covers $\cM$, so $W_0$ contains a cover of $\cM$.
@@ -1222,7 +1151,7 @@ Now fix any $j \in W_0$ and contract $j$ as well in $\cN_u$ (leaving capacities 
 \label{eq:one-hole-law}
 \lambda_i \;=\; \frac{1 - \bone_{j \in A_i}}{d} \qquad (i = 1, \dots, m).
 \end{equation}
-Notice that the derivation of~\eqref{eq:one-hole-law} uses only that the capacity vector is feasible on a proper $r$-ideal minor containing $\cM / j$ and restricts to $\bone_{W \setminus \{j\}}$ on $W \setminus \{j\}$; hence~\eqref{eq:one-hole-law} holds identically in any multi-root contraction with unit ordinary capacities on $W \setminus \{j\}$. On the positive-$u$ event of the packing on $\cN_u / j$, some supported cover $B_{i_1}$ lies inside $W_0 \setminus \{j\}$. Repeating with a hole $j' \in B_{i_1} \subseteq W_0$ produces a second distinct cover $B_{i_2} \subseteq W_0 \setminus \{j'\}$. Because $s \ge 2$ and every off-diagonal intersection $|A_i \cap B_k|$ equals $1 < s$, no single edge $A_i$ can contain both $B_{i_1}$ and $B_{i_2}$. Therefore, for \emph{every} index $i \in \{1, \dots, m\}$, there exists a hole $j \in W_0 \setminus A_i$ that exposes $B_i$ with positive weight $\lambda_i = 1/d$. On any supported draw using $B_i$, every shortest $u$-private trace $P'$ is tight simultaneously, forcing $|B_i \cap P'| = 1 - \bone_{u \text{ in draw}} \in \{0, 1\}$. Thus $B\bone_{P'} = B\bone_{P}$ row by row; nonsingularity of $B$ yields $P' = P$. Whenever $|B_i \cap P| = 1$, $u$ is absent on that draw, so $B_i$ hits every $u$-private ordinary trace (including larger edges).
+Notice that the derivation of~\eqref{eq:one-hole-law} uses only that the capacity vector is feasible on a proper $r$-ideal minor containing $\cM / j$ and restricts to $\bone_{W \setminus \{j\}}$ on $W \setminus \{j\}$; hence~\eqref{eq:one-hole-law} holds identically in any multi-root contraction with unit ordinary capacities on $W \setminus \{j\}$. On the event $\{u \in B_t\}$ (which has positive probability) in the packing on $\cN_u / j$, some supported cover $B_{i_1}$ lies inside $W_0 \setminus \{j\}$. Repeating with a hole $j' \in B_{i_1} \subseteq W_0$ produces a second distinct cover $B_{i_2} \subseteq W_0 \setminus \{j'\}$. Because $s \ge 2$ and every off-diagonal intersection $|A_i \cap B_k|$ equals $1 < s$, no single edge $A_i$ can contain both $B_{i_1}$ and $B_{i_2}$. Therefore, for \emph{every} index $i \in \{1, \dots, m\}$, there exists a hole $j \in W_0 \setminus A_i$ for which $B_i$ occurs with positive weight $\lambda_i = 1/d$. On any supported draw using $B_i$, every shortest $u$-private trace $P'$ is tight simultaneously, forcing $|B_i \cap P'| = 1 - \bone_{u \text{ in draw}} \in \{0, 1\}$. Thus $B\bone_{P'} = B\bone_{P}$ row by row; nonsingularity of $B$ yields $P' = P$. Whenever $|B_i \cap P| = 1$, $u$ is absent on that draw, so $B_i$ hits every $u$-private ordinary trace (including larger edges).
 
 (2) By~(1), $B\bone_P = \bone - \bone_{I_u}$. Multiplying on the left by $A^T$ and using $A^T B = J + d I$ and $A^T \bone = (r + 1)\bone$ gives
 \[
@@ -1246,7 +1175,7 @@ Because $C = \emptyset$ and $D$ is an inclusion-minimal transversal of $\cN_r$, 
 
 Choose $k \in L$ minimizing $|J(k)|$ and set $K := \{x \in L : J(x) = J(k)\}$. Pick a root (say $a$) whose private residual $P$ avoids $k$. In the proper $r$-ideal deletion $\cN \setminus k$ with unit capacities, the private edge $\{a\} \cup P$ survives tightly, so some supported draw selects $a$ (probability $1/r$). That draw avoids all of $P$ (hence avoids $P \cap Q$), and every selected vertex $x \in W \setminus \{k\}$ satisfies $J(x) \subseteq J(k)$ (any joint edge avoiding $k$ survives tightly and already contains $a$), so $x \in K$ by minimality of $|J(k)|$. Adjoining $k$ to the core sites of this draw yields a cover of $\cM$ contained in $K \setminus P$. Since $K$ has at most one vertex of each of the three types and avoids $P$, this cover has size at most $2$, forcing $s = 2$ (ruling out $s = 3$) and forcing $K$ to contain a site $j \notin P \cup Q$ (so $J(j) \neq \emptyset$).
 
-Repeating the same deletion argument at $j \notin P \cup Q$—where both private edges $\{a\} \cup P$ and $\{b\} \cup Q$ survive—produces two \emph{distinct} $2$-element covers of $\cM$ inside $K$: an $a$-draw yielding $B_i := \{j, q_K\}$ ($q_K \in K \cap (Q \setminus P)$) and a $b$-draw yielding $B_\ell := \{j, p_K\}$ ($p_K \in K \cap (P \setminus Q)$). Since $j \in B_i \subseteq A_i$ by~\eqref{eq:sharp-identities} and $|A_i \cap B_\ell| = 1$, we have $B_\ell \setminus A_i = \{p_K\}$; set $k' := p_K \in P \setminus Q$. Form the proper contraction $\cN / k'$ with unit capacities on $W \setminus \{k'\}$, capacity $2$ on $a$ (the unique root whose private residual contains $k'$), and capacity $1$ on $b$. Every private minimum edge losing $k'$ recovers its unit from the doubled root $a$, every joint minimum edge losing $k'$ retains capacity $r$ (total root weight $3$ plus $r - 3$ remaining core sites), and every larger edge retains at least $r$ units. By~\eqref{eq:one-hole-law}, since $k' \notin A_i$, the cover $B_i$ occurs with positive probability. Take any joint edge $f \in J(j)$: because $K \subseteq \{x : J(x) = J(j)\}$, we have $K \subseteq f$, so $f \setminus \{k'\}$ is tight of capacity $r$ yet contains both vertices of $B_i$ (as $B_i \subseteq K \setminus \{k'\}$), contradicting exact tightness on $f \setminus \{k'\}$.
+Repeating the same deletion argument at $j \notin P \cup Q$—where both private edges $\{a\} \cup P$ and $\{b\} \cup Q$ survive—produces two \emph{distinct} $2$-element covers of $\cM$ inside $K$: a supported cover containing $a$ yields $B_i := \{j, q_K\}$ ($q_K \in K \cap (Q \setminus P)$), and a supported cover containing $b$ yields $B_\ell := \{j, p_K\}$ ($p_K \in K \cap (P \setminus Q)$). Since $j \in B_i \subseteq A_i$ by~\eqref{eq:sharp-identities} and $|A_i \cap B_\ell| = 1$, we have $B_\ell \setminus A_i = \{p_K\}$; set $k' := p_K \in P \setminus Q$. Form the proper contraction $\cN / k'$ with unit capacities on $W \setminus \{k'\}$, capacity $2$ on $a$ (the unique root whose private residual contains $k'$), and capacity $1$ on $b$. Every private minimum $r$-edge losing $k'$ recovers its unit from the doubled root $a$, every joint minimum $r$-edge losing $k'$ retains capacity $r$ (total root weight $3$ plus $r - 3$ remaining core sites), and every larger edge retains at least $r$ units. By~\eqref{eq:one-hole-law}, since $k' \notin A_i$, the cover $B_i$ occurs with positive probability. Take any joint edge $f \in J(j)$: because $K \subseteq \{x : J(x) = J(j)\}$, we have $K \subseteq f$, so $f \setminus \{k'\}$ is tight of capacity $r$ yet contains both vertices of $B_i$ (as $B_i \subseteq K \setminus \{k'\}$), contradicting exact tightness on $f \setminus \{k'\}$.
 
 (3) Assume $s = 3$, so $d = 2$ and $|W| = 3r + 1$. For any minimum $r$-edge $f \in \cN_r$, set $S := f \cap D$, $h_f := |S| \ge 1$, $R := f \cap W$, and $U := \bigcup_{u \in S} P_u$. Define for each $i \in \{1, \dots, m\}$
 \[
@@ -1256,9 +1185,9 @@ where $I_u = \{i : B_i \cap P_u = \emptyset\}$. We prove by induction on $h_f$ t
 
 Suppose first that $t_i < 0$ for some $i$; then $B_i \cap R = \emptyset$ and $|B_i \cap P_u| = 1$ for every $u \in S$. We derive a contradiction in three steps:
 \begin{enumerate}[label=\textnormal{(\roman*)},leftmargin=*,nosep]
-\item \emph{$U \subseteq A_i$:} Otherwise pick $j \in U \setminus A_i$ and work on the proper $r$-ideal minor $(\cN \setminus (D \setminus S)) / j$ with unit capacities on $W \setminus \{j\}$ and capacity $1 + \bone_{j \in P_u}$ at each $u \in S$. Every private minimum edge at $u \in S$ has projected capacity $r$; every minimum edge on a proper subset $S' \subsetneq S$ losing $j$ has $j \in \bigcup_{u \in S'} P_u$ by inductive containment and is compensated by a doubled root in $S'$; every minimum edge on all of $S$ losing $j$ is compensated because $j \in U$; and every larger edge retains $\ge r$ units. By~\eqref{eq:one-hole-law}, $B_i$ occurs with positive probability. Tightness of all private minimum edges excludes every root in $S$ on that draw (since $B_i \subseteq A_i$ avoids $j$), leaving $f \setminus \{j\}$ uncovered (since $S \subseteq f \setminus \{j\}$ is nonempty and $B_i \cap R = \emptyset$), a contradiction.
-\item \emph{Two distinct roots $u, v \in S$ share a bad label $\ell \in I_u \cap I_v$:} By~(i), each $P_u$ ($u \in S$) is a $(r - 1)$-subset of the $(r + 1)$-set $A_i$ meeting the $3$-set $B_i \subseteq A_i$ once, so $P_u = (A_i \setminus B_i) \cup \{b_u\}$ for some $b_u \in B_i$. For any distinct $u, v \in S$, since $|I_u| = m - 3|P_u| = (3r + 1) - 3(r - 1) = 4$ (and similarly $|I_v| = 4$), either $P_u = P_v$ (so $I_u = I_v$ of size $4$) or $P_u \triangle P_v = \{b_u, b_v\}$, giving $\bone_{I_u} - \bone_{I_v} = B(e_{b_v} - e_{b_u})$ whose support has size at most $3 + 3 = 6 < 8 = |I_u| + |I_v|$ (as each column of $B$ has sum $3$); thus $I_u \cap I_v \neq \emptyset$.
-\item \emph{Contradiction at the shared bad label $\ell \in I_u \cap I_v$:} Since $|W \setminus U| \ge (3r + 1) - (r + 1) = 2r > r + 1 = |A_\ell|$, choose $j \in W \setminus (U \cup A_\ell)$ and consider $(\cN \setminus (D \setminus S)) / j$ with unit capacities on $W \setminus \{j\}$. If some minimum edge on $S$ contains $j$, give one root in $S$ capacity $2$ and the rest $1$; otherwise give all roots in $S$ capacity $1$. Minimum edges on proper subsets of $S$ avoid $j$ by inductive containment, so the capacities are feasible and some minimum edge on $S$ is tight (one through $j$ in the doubled case, or $f$ otherwise). By~\eqref{eq:one-hole-law}, $B_\ell$ occurs with positive probability; because $\ell \in I_u \cap I_v$, its draw requires both $u$ and $v$, hitting the tight $S$-edge at least twice, a contradiction.
+\item \emph{$U \subseteq A_i$:} Otherwise pick $j \in U \setminus A_i$ and work on the proper $r$-ideal minor $(\cN \setminus (D \setminus S)) / j$ with unit capacities on $W \setminus \{j\}$ and capacity $1 + \bone_{j \in P_u}$ at each $u \in S$. Every private minimum edge at $u \in S$ has projected capacity $r$; every minimum $r$-edge whose root intersection is a proper subset $S' \subsetneq S$ and that loses $j$ has $j \in \bigcup_{u \in S'} P_u$ by inductive containment and is compensated by a doubled root in $S'$; every minimum $r$-edge whose root intersection is $S$ and that loses $j$ is compensated because $j \in U$; and every larger edge retains $\ge r$ units. By~\eqref{eq:one-hole-law}, $B_i$ occurs with positive probability. Tightness of all private minimum edges excludes every root in $S$ on that draw (since $B_i \subseteq A_i$ avoids $j$), leaving $f \setminus \{j\}$ uncovered (since $S \subseteq f \setminus \{j\}$ is nonempty and $B_i \cap R = \emptyset$), a contradiction.
+\item \emph{Two distinct roots $u, v \in S$ share a bad label $\ell \in I_u \cap I_v$:} By~(i), each $P_u$ ($u \in S$) is an $(r - 1)$-subset of the $(r + 1)$-set $A_i$ meeting the $3$-set $B_i \subseteq A_i$ once, so $P_u = (A_i \setminus B_i) \cup \{b_u\}$ for some $b_u \in B_i$. For any distinct $u, v \in S$, since $|I_u| = m - 3|P_u| = (3r + 1) - 3(r - 1) = 4$ (and similarly $|I_v| = 4$), either $P_u = P_v$ (so $I_u = I_v$ of size $4$) or $P_u \triangle P_v = \{b_u, b_v\}$, giving $\bone_{I_u} - \bone_{I_v} = B(e_{b_v} - e_{b_u})$ whose support has size at most $3 + 3 = 6 < 8 = |I_u| + |I_v|$ (as each column of $B$ has sum $3$); thus $I_u \cap I_v \neq \emptyset$.
+\item \emph{Contradiction at the shared bad label $\ell \in I_u \cap I_v$:} Since $|W \setminus U| \ge (3r + 1) - (r + 1) = 2r > r + 1 = |A_\ell|$, choose $j \in W \setminus (U \cup A_\ell)$ and consider $(\cN \setminus (D \setminus S)) / j$ with unit capacities on $W \setminus \{j\}$. If some minimum $r$-edge with root intersection $S$ contains $j$, give one root in $S$ capacity $2$ and the rest $1$; otherwise give all roots in $S$ capacity $1$. Minimum $r$-edges whose root intersection is a proper subset of $S$ avoid $j$ by inductive containment, so the capacities are feasible and some minimum $r$-edge with root intersection $S$ is tight (one through $j$ in the doubled case, or $f$ otherwise). By~\eqref{eq:one-hole-law}, $B_\ell$ occurs with positive probability; because $\ell \in I_u \cap I_v$, its draw requires both $u$ and $v$, hitting that tight minimum $r$-edge at least twice, a contradiction.
 \end{enumerate}
 Hence $t \ge 0$. Defining $v := \sum_{u \in S} \bone_{P_u} - \bone_R$ (with $\sum v = (h_f - 1)r$), we have $t = (h_f - 1)\bone - B v$ and $\sum t = h_f - 1$. Multiplying by $A^T$ ($A^T B = J + 2 I$) yields
 \[
@@ -1270,7 +1199,7 @@ Finally, by Lemma~\ref{lem:basic-mm}(1), every $w \in W$ belongs to a minimum $r
 \end{proof}
 
 \begin{proof}[Proof of Lemma~\ref{lem:protected-del}]
-Suppose (i)--(iii) hold. Among all $j \in W \setminus (K \cup H)$, choose $j$ with inclusion-minimal incident set of minimum $r$-edges of $\cN$. Consider the proper $r$-ideal deletion $\cN \setminus j$ with unit capacities. Because $C \neq \emptyset$, every chosen $a$-witness for $c \in C$ avoids $j$ (as $j \notin K$) and survives tightly, so $a$ lies on at least one surviving minimum $r$-edge. Choose a supported draw containing $a$ (probability $1/r$). By tightness of the $a$-witnesses, this draw avoids $C \cup K$. Since $j \notin H$, at least one $b$-private minimum $r$-edge survives tightly, so the draw contains at most one vertex of $\{b\} \cup H$; meanwhile $e_b$ avoids $j$ (as $P_0 \subseteq H$), so the draw must contain $b$ or a point of $P_0 \subseteq H$. For any other selected ordinary site $w \in W \setminus (K \cup H)$, every minimum $r$-edge of $\cN$ containing $w$ must also contain $j$: no minimum $r$-edge avoids $D$ (since $D$ covers $\cN_r$), an intact $r$-edge through $a$ is already hit at $a$, and an intact $b$-private $r$-edge is already hit at $b$ or $P_0$. Thus the minimum-edge column of $w$ is contained in that of $j$; minimality of $j$ and Lemma~\ref{lem:basic-mm}(3) (no twins) exclude any such $w$. Restoring $j$ yields a cover of $\cN$ avoiding $C$ whose ordinary part has size at most $2$ (namely $j$ plus at most one site of $H$), which covers $\cM$ and contradicts $\tau(\cM) \ge 3$.
+Suppose (i)--(iii) hold. Among all $j \in W \setminus (K \cup H)$, choose $j$ with inclusion-minimal incident set of minimum $r$-edges of $\cN$. Consider the proper $r$-ideal deletion $\cN \setminus j$ with unit capacities. Because $C \neq \emptyset$, every chosen minimum $r$-edge witnessing $c \in C$ at $a$ avoids $j$ (as $j \notin K$) and survives tightly, so $a$ lies on at least one surviving minimum $r$-edge. Choose a supported draw containing $a$ (probability $1/r$). By tightness of these chosen minimum $r$-edges, this draw avoids $C \cup K$. Since $j \notin H$, at least one $b$-private minimum $r$-edge survives tightly, so the draw contains at most one vertex of $\{b\} \cup H$; meanwhile $e_b$ avoids $j$ (as $P_0 \subseteq H$), so the draw must contain $b$ or a point of $P_0 \subseteq H$. For any other selected ordinary site $w \in W \setminus (K \cup H)$, every minimum $r$-edge of $\cN$ containing $w$ must also contain $j$: no minimum $r$-edge avoids $D$ (since $D$ covers $\cN_r$), an intact $r$-edge through $a$ is already hit at $a$, and an intact $b$-private $r$-edge is already hit at $b$ or $P_0$. Thus the incident set of minimum $r$-edges at $w$ is contained in that of $j$; minimality of $j$ and Lemma~\ref{lem:basic-mm}(3) (no twins) exclude any such $w$. Restoring $j$ yields a cover of $\cN$ avoiding $C$ whose ordinary part has size at most $2$ (namely $j$ plus at most one site of $H$), which covers $\cM$ and contradicts $\tau(\cM) \ge 3$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:sharp-dc}]
@@ -1280,33 +1209,112 @@ Write $D = \{a, b\}$. Since $q = r + 1 > r$, $D$ is a transversal of $\cN_r$; be
 \[
 |K \cup H| \;\le\; \ell(r - 2) + (r - 1) \;<\; (\ell + 2)r + 1 \;\le\; r s + 1 \;=\; m,
 \]
-so Lemma~\ref{lem:protected-del} yields a contradiction (since $C \neq \emptyset$ and $s \ge \ell + 2 \ge 3$). Thus each root must miss at least one special in every incident minimum $r$-edge. If $s = \ell + 3$, then $d = \ell + 2$, so Lemma~\ref{lem:sharp-displacement}(2) forces $h \le (r + 1) - (\ell + 2) = r - 1 - \ell$, which is the minimum possible value $r - 1 - |C|$; any private edge $e$ lifting a shortest private ordinary trace $P$ of size $r - 1 - \ell$ obeys $r \le |e| \le 1 + |C| + |P| = r$, forcing $e$ to be a private minimum $r$-edge containing \emph{all} $\ell$ specials of $C$, contradicting the condition just proved. Hence $s \le \ell + 2$. For $\ell = 1$, every special has a minimum $r$-edge witness through $a$ or $b$ (Lemma~\ref{lem:basic-mm}(1)), so one root covers $C$ and $s \ge 3$ is impossible, proving~(2).
+so Lemma~\ref{lem:protected-del} yields a contradiction (since $C \neq \emptyset$ and $s \ge \ell + 2 \ge 3$; see Figure~\ref{fig:lehman-ext}(a)). Thus each root must miss at least one special in every incident minimum $r$-edge. If $s = \ell + 3$, then $d = \ell + 2$, so Lemma~\ref{lem:sharp-displacement}(2) forces $h \le (r + 1) - (\ell + 2) = r - 1 - \ell$, which is the minimum possible value $r - 1 - |C|$; any private edge $e$ lifting a shortest private ordinary trace $P$ of size $r - 1 - \ell$ obeys $r \le |e| \le 1 + |C| + |P| = r$, forcing $e$ to be a private minimum $r$-edge containing \emph{all} $\ell$ specials of $C$, contradicting the condition just proved. Hence $s \le \ell + 2$. For $\ell = 1$, every special has a minimum $r$-edge witness through $a$ or $b$ (Lemma~\ref{lem:basic-mm}(1)), so one root covers $C$ and $s \ge 3$ is impossible, proving~(2).
 
-(3) Suppose $|C| = 2$ ($C = \{x, y\}$) and $s \ge 4$. By~(1), we must have $s = 4$ ($m = 4r + 1$, $q = r + 1$, $d = 3$), and each root misses one special in all its minimum $r$-edges: without loss of generality, $x$ appears in no minimum $r$-edge through $b$, and $y$ appears in no minimum $r$-edge through $a$. In particular, no joint minimum $r$-edge contains $x$ or $y$, and by Lemma~\ref{lem:basic-mm}(1) each special has a private minimum $r$-edge at its own root. By Lemma~\ref{lem:sharp-displacement}(2)--(3), the shortest private traces $P$ (at $a$) and $Q$ (at $b$) cannot have size $r - 3$ (which would require both $x$ and $y$ in one private minimum) and satisfy $h \le r + 1 - 3 = r - 2$, forcing $|P| = |Q| = r - 2$. Moreover, by Lemma~\ref{lem:sharp-displacement}(3) ($d = 3 > 2$), every $a$-private minimum $r$-edge consists of $\{a\} \cup P$ plus one vertex from $\{x\} \cup U_a$ (where $U_a \subseteq W$ is the set of ordinary extras at $a$), and every $b$-private minimum $r$-edge consists of $\{b\} \cup Q$ plus one vertex from $\{y\} \cup U_b$ ($U_b \subseteq W$). We complete the contradiction in three steps.
+(3) Suppose $|C| = 2$ ($C = \{c_1, c_2\}$) and $s \ge 4$. By~(1), we must have $s = 4$ ($m = 4r + 1$, $q = r + 1$, $d = 3$), and each root misses one special in all its minimum $r$-edges: without loss of generality, $c_1$ appears in no minimum $r$-edge through $b$, and $c_2$ appears in no minimum $r$-edge through $a$. In particular, no joint minimum $r$-edge contains $c_1$ or $c_2$, and by Lemma~\ref{lem:basic-mm}(1) each special has a private minimum $r$-edge at its own root. By Lemma~\ref{lem:sharp-displacement}(2)--(3), the shortest private traces $P$ (at $a$) and $Q$ (at $b$) cannot have size $r - 3$ (which would require both $c_1$ and $c_2$ in one private minimum) and satisfy $h \le r + 1 - 3 = r - 2$, forcing $|P| = |Q| = r - 2$. Moreover, by Lemma~\ref{lem:sharp-displacement}(3) ($d = 3 > 2$), every $a$-private minimum $r$-edge consists of $\{a\} \cup P$ plus one vertex from $\{c_1\} \cup U_a$ (where $U_a \subseteq W$ is the set of additional private ordinary vertices at $a$), and every $b$-private minimum $r$-edge consists of $\{b\} \cup Q$ plus one vertex from $\{c_2\} \cup U_b$ ($U_b \subseteq W$). We complete the contradiction in three steps (illustrated in Figure~\ref{fig:lehman-ext}(b)).
 
-\emph{Step 1: $|U_a| \le 3$ and $|U_b| \le 3$.} Consider the proper $r$-ideal minor $\cN_1 := (\cN \setminus b) / y$. Every edge of $\cM$ retains at least $q = r + 1$ ordinary sites; every original $a$-private edge loses at most $y$ (which lies in no $a$-private minimum), so $\min_{h \in E(\cN_1)} |h| = r$. Any original $a$-private edge newly attaining size $r$ in $\cN_1$ had original size $r + 1$ and contained $y$, so its ordinary trace had size $r - 2$ or $r - 1 < (r - 2) + 3$ and therefore contained $P$ by Lemma~\ref{lem:sharp-displacement}(3). Hence every minimum $r$-edge of $\cN_1$ has the form $\{a\} \cup P \cup \{w\}$ with $w \in \{x\} \cup U'_a$ ($U_a \subseteq U'_a \subseteq W$). In a $\frac{1}{r}$-packing of $\bone_{V(\cN_1)}$ on $\cN_1$, tightness of all minimum $r$-edges puts $x$ and all of $U'_a$ on the exact same unit-weight event (probability $1/r$). For every core edge $A_i$ of $\cM$, pick a root-free lift $e_i \in E(\cN \setminus \{a, b\})$ with $e_i \cap W = A_i$; on the $r - 1$ scaled units off the $x$-event, $e_i \setminus \{y\}$ must be hit inside $A_i \setminus U'_a$ (since both $x$ and $U'_a$ are absent on those draws), giving $|A_i \setminus U'_a| \ge r - 1$ and $|A_i \cap U'_a| \le (r + 1) - (r - 1) = 2$. Since $|P \cup (A_i \cap U'_a)| \le (r - 2) + 2 = r < r + 1 = |A_i|$, pick $j \in A_i \setminus (P \cup U'_a)$ and contract $j$ in $\cN_1$. Because $j$ lies in no minimum $r$-edge of $\cN_1$, $\bone_{V(\cN_1) \setminus \{j\}}$ is still an $r$-cover of $\cN_1 / j$, and the same count on $e_i \setminus \{y, j\}$ forces $|A_i \setminus (U'_a \cup \{j\})| \ge r - 1$, i.e., $|A_i \cap U'_a| \le 1$. Summing over all $m = 4r + 1$ core rows gives $(r + 1)|U_a| \le (r + 1)|U'_a| \le 4r + 1 < 4(r + 1)$, so $|U_a| \le 3$; symmetrically $|U_b| \le 3$.
+\emph{Step 1: $|U_a| \le 3$ and $|U_b| \le 3$.} Consider the proper $r$-ideal minor $\cN_1 := (\cN \setminus b) / c_2$. Every edge of $\cM$ retains at least $q = r + 1$ ordinary sites; every original $a$-private edge loses at most $c_2$ (which lies in no $a$-private minimum), so $\min_{h \in E(\cN_1)} |h| = r$. Any original $a$-private edge newly attaining size $r$ in $\cN_1$ had original size $r + 1$ and contained $c_2$, so its ordinary trace had size $r - 2$ or $r - 1 < (r - 2) + 3$ and therefore contained $P$ by Lemma~\ref{lem:sharp-displacement}(3). Hence every minimum $r$-edge of $\cN_1$ has the form $\{a\} \cup P \cup \{w\}$ with $w \in \{c_1\} \cup U'_a$ ($U_a \subseteq U'_a \subseteq W$). In a $\frac{1}{r}$-packing of $\bone_{V(\cN_1)}$ on $\cN_1$, tightness of all minimum $r$-edges places $c_1$ and every vertex of $U'_a$ on the exact same probability-$1/r$ event $\{c_1 \in B_t\}$ (scaled weight $1$). For every core edge $A_i$ of $\cM$, pick a root-free lift $e_i \in E(\cN \setminus \{a, b\})$ with $e_i \cap W = A_i$; on the remaining scaled weight $r - 1$ outside the event $\{c_1 \in B_t\}$, $e_i \setminus \{c_2\}$ must be hit inside $A_i \setminus U'_a$ (since both $c_1$ and $U'_a$ are absent on those draws), giving $|A_i \setminus U'_a| \ge r - 1$ and $|A_i \cap U'_a| \le (r + 1) - (r - 1) = 2$. Since $|P \cup (A_i \cap U'_a)| \le (r - 2) + 2 = r < r + 1 = |A_i|$, pick $j \in A_i \setminus (P \cup U'_a)$ and contract $j$ in $\cN_1$. Because $j$ lies in no minimum $r$-edge of $\cN_1$, $\bone_{V(\cN_1) \setminus \{j\}}$ is still an $r$-cover of $\cN_1 / j$, and the same count on $e_i \setminus \{c_2, j\}$ forces $|A_i \setminus (U'_a \cup \{j\})| \ge r - 1$, i.e., $|A_i \cap U'_a| \le 1$. Summing over all $m = 4r + 1$ core edges gives $(r + 1)|U_a| \le (r + 1)|U'_a| \le 4r + 1 < 4(r + 1)$, so $|U_a| \le 3$; symmetrically $|U_b| \le 3$.
 
-\emph{Step 2: Every ordinary extra in $U_a \cup U_b$ belongs to no other minimum $r$-edge.} Set $Z := W \setminus (P \cup Q \cup U_a \cup U_b)$; then $|Z| \ge (4r + 1) - 2(r - 2) - 6 = 2r - 1 > r - 2$ (for all $r \ge 4$). Every $z \in Z$ lies in no private minimum $r$-edge, so its incident family $J(z)$ of joint minimum $r$-edges is nonempty, and the sets $J(z)$ ($z \in Z$) are pairwise distinct by Lemma~\ref{lem:basic-mm}(3). Pick $j \in Z$ with inclusion-minimal $J(j)$, and consider the $\frac{1}{r}$-packing of $\bone_{V \setminus \{j\}}$ on $\cN \setminus j$. Both private families survive tightly. On the unit-weight event selecting $b$, all of $y, Q, U_b$ are absent. If $x$ were also absent on a positive-weight draw selecting $b$, then $U_a$ would be absent (same event as $x$) and at most one point of $P$ could occur (tightness of $\{a, x\} \cup P$); any selected $w \in Z \setminus \{j\}$ would satisfy $J(w) \subseteq J(j)$ (any intact joint edge through $w$ already contains $b$), excluded by minimality of $J(j)$ and no twins. Restoring $j$ would leave a special-free cover of $\cM$ of size at most $2 < 4$, impossible. Hence $b$ and $x$ (and all of $U_a$) coincide on one full unit; symmetrically $a$ coincides with $y$ and all of $U_b$. Because $\{a, x\} \cup P$ and $\{b, y\} \cup Q$ are tight, these two units are disjoint, excluding any overlap of $U_a$ with $Q \cup U_b$ or of $U_b$ with $P$. Moreover, for any prescribed joint minimum $r$-edge $F_0$ ($|F_0 \cap W| = r - 2 < |Z|$), choosing $j \in Z \setminus F_0$ with minimal $J(j)$ among $Z \setminus F_0$ automatically makes $J(j)$ minimal among all of $Z$ (any smaller column also omits $F_0$), so $F_0$ survives on $\cN \setminus j$ and its tight $b$-unit (resp.\ $a$-unit) excludes all of $U_a$ (resp.\ $U_b$) from $F_0$. Thus every $u \in U_a$ occurs solely in its own $a$-private minimum $r$-edge, and symmetrically for $U_b$.
+\emph{Step 2: Every vertex in $U_a \cup U_b$ belongs to no other minimum $r$-edge.} Set $Z := W \setminus (P \cup Q \cup U_a \cup U_b)$; then $|Z| \ge (4r + 1) - 2(r - 2) - 6 = 2r - 1 > r - 2$ (for all $r \ge 4$). Every $z \in Z$ lies in no private minimum $r$-edge, so its incident family $J(z)$ of joint minimum $r$-edges is nonempty, and the sets $J(z)$ ($z \in Z$) are pairwise distinct by Lemma~\ref{lem:basic-mm}(3). Pick $j \in Z$ with inclusion-minimal $J(j)$, and consider the $\frac{1}{r}$-packing of $\bone_{V \setminus \{j\}}$ on $\cN \setminus j$. All private minimum $r$-edges survive tightly. On the event $\{b \in B_t\}$ (scaled weight $1$), all of $c_2, Q, U_b$ are absent. If $c_1$ were also absent on a positive-weight draw containing $b$, then $U_a$ would be absent (same event as $c_1$) and at most one point of $P$ could occur (tightness of $\{a, c_1\} \cup P$); any selected $w \in Z \setminus \{j\}$ would satisfy $J(w) \subseteq J(j)$ (any intact joint edge through $w$ already contains $b$), excluded by minimality of $J(j)$ and no twins. Restoring $j$ would leave a special-free cover of $\cM$ of size at most $2 < 4$, impossible. Hence the events $\{b \in B_t\}$ and $\{c_1 \in B_t\}$ (and $\{u \in B_t\}$ for all $u \in U_a$) coincide on a full unit of scaled weight; symmetrically $\{a \in B_t\}$ coincides with $\{c_2 \in B_t\}$ and all of $U_b$. Because $\{a, c_1\} \cup P$ and $\{b, c_2\} \cup Q$ are tight, these two events are disjoint, excluding any overlap of $U_a$ with $Q \cup U_b$ or of $U_b$ with $P$. Moreover, for any prescribed joint minimum $r$-edge $F_0$ ($|F_0 \cap W| = r - 2 < |Z|$), choosing $j \in Z \setminus F_0$ with minimal $J(j)$ among $Z \setminus F_0$ automatically makes $J(j)$ minimal among all of $Z$ (any smaller incident set also omits $F_0$), so $F_0$ survives on $\cN \setminus j$ and the tight event $\{b \in B_t\}$ (resp.\ $\{a \in B_t\}$) excludes all of $U_a$ (resp.\ $U_b$) from $F_0$. Thus every $u \in U_a$ occurs solely in its own $a$-private minimum $r$-edge, and symmetrically for $U_b$.
 
-\emph{Step 3: Fixed transversal $T = \{b, x\} \cup U_a$ and witness chosen before the final hole.} We first verify that $T := \{b, x\} \cup U_a$ is a cover of $\cN$. If $U_a \neq \emptyset$, pick $u \in U_a$ and form $\cN \setminus u$: every joint minimum and both special short edges survive by Step~2. On the $b$-unit of $\cN \setminus u$, all of $y, Q, U_b, Z$ are absent; off $x$, all of $U_a \setminus \{u\}$ are absent and at most one point of $P$ occurs, leaving at most two ordinary sites after restoring $u$, impossible. Hence $b$ coincides with $x$, barring $a$ and $P$ on that unit, so restoring $u$ yields a cover of $\cN$ contained in $T$. If $U_a = \emptyset$, form $\cN \setminus x$: every $p \in P$ must belong to a $b$-private or joint minimum $r$-edge (else its sole minimum $r$-edge is $\{a, x\} \cup P$, making $p$ a twin of $x$ contrary to Lemma~\ref{lem:basic-mm}(3)). On the $b$-unit of $\cN \setminus x$, every $p \in P$ and every vertex of $W \setminus P$ is barred by its $b$-private or joint witness, $y$ is barred by $\{b, y\} \cup Q$, and $a$ is barred by a surviving joint minimum ($Z \neq \emptyset$), so restoring $x$ yields the cover $\{b, x\} = T$ of $\cN$.
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[font=\small, >=Stealth]
+
+\begin{scope}[shift={(-4.15, 0)}]
+    \node[font=\bfseries\small] at (0, 3.15) {(a) Sharp $(2, 1)$ exclusion ($s \ge 3$)};
+
+    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.56cm, font=\scriptsize\bfseries] (a) at (-1.95, 2.25) {$a$};
+    \node[diamond, draw=accentblue, fill=accentblue!18, line width=0.9pt, inner sep=2pt, font=\scriptsize\bfseries] (c) at (-0.65, 2.25) {$c$};
+    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.56cm, font=\scriptsize\bfseries] (b) at (1.15, 2.25) {$b$};
+
+    \draw[draw=black!60, fill=openfill!55, rounded corners=4pt, line width=0.8pt] (-3.30, -1.75) rectangle (3.30, 1.35);
+    \node[font=\scriptsize\bfseries, anchor=west] at (-3.18, -1.42) {$W$ ($m = rs + 1 \ge 3r + 1$)};
+
+    \draw[draw=accentblue, fill=accentblue!14, rounded corners=3pt, line width=0.8pt] (-3.05, -0.95) rectangle (-0.75, 0.58);
+    \node[font=\scriptsize\bfseries, text=accentblue!90!black] at (-1.90, 0.25) {$K$};
+    \node[font=\tiny, text=accentblue!80!black, align=center] at (-1.90, -0.40) {$a$-edge through $c$\\$|K| \le r - 2$};
+
+    \draw[draw=newfill!80!black, fill=priorfill!75, rounded corners=3pt, line width=0.8pt] (-0.45, -0.95) rectangle (2.10, 0.58);
+    \node[font=\scriptsize\bfseries, text=newfill!85!black] at (0.82, 0.25) {$H \supseteq P$};
+    \node[font=\tiny, text=newfill!80!black, align=center] at (0.82, -0.40) {all $b$-private minima\\$|H| \le r - 1$};
+
+    \node[circle, draw=failline, fill=failfill!30, line width=1.1pt, minimum size=0.52cm, font=\scriptsize\bfseries] (j) at (2.72, -0.15) {$j$};
+    \node[font=\tiny\bfseries, text=failline, align=center] at (2.72, -1.18) {minimal\\hole};
+
+    \draw[accentblue, line width=0.9pt] (a) -- (c);
+    \draw[accentblue, line width=0.9pt] (a) -- (-2.15, 0.58);
+    \draw[accentblue, line width=0.9pt] (c) -- (-1.35, 0.58);
+    \draw[newfill!80!black, line width=0.9pt] (b) -- (0.95, 0.58);
+
+    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.35)
+        {Deleting $j \notin K \cup H$: a cover with $a$ avoids $c, K$, hits\\
+        $\le 1$ site of $H$, leaving $\tau(\cM) \le 2 < 3 \le s$.};
+\end{scope}
+
+\begin{scope}[shift={(4.15, 0)}]
+    \node[font=\bfseries\small] at (0, 3.15) {(b) Sharp $(2, 2)$ separated specials ($s = 4$)};
+
+    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.54cm, font=\scriptsize\bfseries] (a2) at (-2.15, 2.18) {$a$};
+    \node[diamond, draw=accentblue, fill=accentblue!18, line width=0.9pt, inner sep=1.2pt, font=\scriptsize\bfseries] (x2) at (-0.85, 2.18) {$c_1$};
+    \node[circle, draw=black, fill=accentamber!28, line width=0.9pt, minimum size=0.54cm, font=\scriptsize\bfseries] (b2) at (0.85, 2.18) {$b$};
+    \node[diamond, draw=newfill!80!black, fill=priorfill, line width=0.9pt, inner sep=1.2pt, font=\scriptsize\bfseries] (y2) at (2.15, 2.18) {$c_2$};
+
+    \draw[draw=black!60, fill=openfill!55, rounded corners=4pt, line width=0.8pt] (-3.30, -1.75) rectangle (3.30, 1.35);
+    \node[font=\scriptsize\bfseries, anchor=east] at (3.18, 1.10) {$W$ ($m = 4r + 1$)};
+
+    \draw[draw=accentblue, fill=accentblue!14, rounded corners=2pt, line width=0.8pt] (-3.10, 0.12) rectangle (-1.58, 0.78);
+    \node[font=\tiny\bfseries, text=accentblue!90!black] at (-2.34, 0.45) {$P$ ($r-2$)};
+    \draw[draw=accentblue, fill=accentblue!25, rounded corners=2pt, line width=0.8pt] (-1.42, 0.12) rectangle (-0.25, 0.78);
+    \node[font=\tiny\bfseries, text=accentblue!90!black] at (-0.84, 0.45) {$U_a$ ($\le 3$)};
+
+    \draw[draw=newfill!80!black, fill=priorfill!75, rounded corners=2pt, line width=0.8pt] (0.25, 0.12) rectangle (1.78, 0.78);
+    \node[font=\tiny\bfseries, text=newfill!85!black] at (1.02, 0.45) {$Q$ ($r-2$)};
+    \draw[draw=newfill!80!black, fill=newlight!55, rounded corners=2pt, line width=0.8pt] (1.92, 0.12) rectangle (3.10, 0.78);
+    \node[font=\tiny\bfseries, text=newfill!85!black] at (2.51, 0.45) {$U_b$ ($\le 3$)};
+
+    \draw[failline, line width=1.0pt, dashed, rounded corners=4pt] (-1.48, 2.58) -- (1.30, 2.58) -- (1.30, 1.72) -- (-0.18, 0.85) -- (-0.18, 0.04) -- (-1.48, 0.04) -- cycle;
+    \node[font=\tiny\bfseries, text=failline, fill=white, inner sep=1pt] at (0.0, 2.66) {$T = \{b, c_1\} \cup U_a$};
+
+    \draw[draw=black!55, fill=white, rounded corners=3pt, line width=0.8pt] (-3.10, -1.60) rectangle (3.10, -0.18);
+    \node[font=\scriptsize\bfseries, anchor=west] at (-2.98, -0.44) {$Z$ ($|Z| \ge 2r - 1$, only in joint $r$-edges)};
+
+    \draw[draw=failline, fill=failfill!18, rounded corners=2pt, line width=0.8pt] (-2.92, -1.46) rectangle (1.30, -0.72);
+    \node[font=\tiny\bfseries, text=failline, align=center] at (-0.81, -1.09) {$(F \setminus T) \cap Z$ ($|F \setminus T| \le r - 2$)\\fixed \emph{before} choosing $j$};
+    \node[circle, draw=failline, fill=failfill!35, line width=1.0pt, minimum size=0.46cm, font=\scriptsize\bfseries] (j2) at (2.22, -0.88) {$j$};
+    \node[font=\tiny\bfseries, text=failline] at (2.22, -1.36) {$j \in Z \setminus F$};
+
+    \node[font=\scriptsize, align=center, text=black!75] at (0, -2.35)
+        {Deleting $j \in Z \setminus F$ forces $(r - 1 - \delta_0) + 2\delta_0$\\
+        $= r - 1 + \delta_0 > r - 2$ expected hits in $F \setminus T$.};
+\end{scope}
+
+\end{tikzpicture}%
+}
+\caption{Geometric obstructions in the proof of Theorem~\ref{thm:sharp-dc} ($m = rs + 1$, $r \ge 4$). (a)~In the $(2, 1)$ case ($s \ge 3$), deleting an ordinary site $j \notin K \cup H$ with inclusion-minimal incident set of minimum $r$-edges forces a cover of $\cM$ of size at most $2$. (b)~In the $(2, 2)$ separated-special case ($s = 4$, $C = \{c_1, c_2\}$), fixing a complement witness $F$ for the cover $T = \{b, c_1\} \cup U_a$ of $\cN$ \emph{before} deleting a hole $j \in Z \setminus F$ with inclusion-minimal $J(j)$ forces every site $w \in Z \setminus \{j\}$ with $J(w) \subseteq J(j)$ into $(F \setminus T) \cap Z$; writing $\delta_0 \ge 0$ for the scaled mass of the event $\{b \in B_t,\, c_1 \notin B_t\}$ in the $\frac{1}{r}$-packing on $\cN \setminus j$ then yields the contradiction $r - 1 + \delta_0 \le |F \setminus T| \le r - 2$.}
+\label{fig:lehman-ext}
+\end{figure}
+
+\emph{Step 3: Fixed transversal $T = \{b, c_1\} \cup U_a$ and witness chosen before the final hole.} We first verify that $T := \{b, c_1\} \cup U_a$ is a cover of $\cN$. If $U_a \neq \emptyset$, pick $u \in U_a$ and form $\cN \setminus u$: every joint minimum $r$-edge and both private minimum $r$-edges containing $c_1$ or $c_2$ survive by Step~2. On the event $\{b \in B_t\}$ of $\cN \setminus u$, all of $c_2, Q, U_b, Z$ are absent (since every $z \in Z$ lies in a surviving joint minimum $r$-edge through $b$); outside $\{c_1 \in B_t\}$, all of $U_a \setminus \{u\}$ are absent and at most one point of $P$ occurs, leaving at most two ordinary sites after restoring $u$, impossible. Hence $\{b \in B_t\}$ coincides with $\{c_1 \in B_t\}$, excluding $a$ and $P$ on that event, so restoring $u$ yields a cover of $\cN$ contained in $T$. If $U_a = \emptyset$, form $\cN \setminus c_1$: every $p \in P$ must belong to a $b$-private or joint minimum $r$-edge (else its sole minimum $r$-edge is $\{a, c_1\} \cup P$, making $p$ a twin of $c_1$ contrary to Lemma~\ref{lem:basic-mm}(3)). On the event $\{b \in B_t\}$ of $\cN \setminus c_1$, every $p \in P$ and every vertex of $W \setminus P$ is excluded by its $b$-private or joint witness, $c_2$ is excluded by $\{b, c_2\} \cup Q$, and $a$ is excluded by a surviving joint minimum ($Z \neq \emptyset$), so restoring $c_1$ yields the cover $\{b, c_1\} = T$ of $\cN$.
 
 By Lemma~\ref{lem:basic-mm}(4) applied to the nonempty cover $T$, there exists an edge $F \in E(\cN)$ with $|F \setminus T| \le r - 2$. Because $Z$ is disjoint from $T$ and $|Z| \ge 2r - 1 > r - 2$, we may select $j \in Z \setminus F$ with inclusion-minimal $J(j)$ among $Z \setminus F$. Then every $w \in Z \setminus \{j\}$ with $J(w) \subseteq J(j)$ must lie in $F \setminus T$.
 
-Finally, form the $\frac{1}{r}$-packing of $\bone_{V \setminus \{j\}}$ on $\cN \setminus j$, using unnormalized mass $r$ in total. All private minima survive, so $T = \{b, x\} \cup U_a$ is hit only on the union of the unit-mass $b$-event and the unit-mass $x$-event. Let $\delta_0 \ge 0$ be the mass of the event ``$b$ selected, $x$ absent''; then the union of the $b$- and $x$-events has mass $1 + \delta_0$, leaving mass $r - 1 - \delta_0$ completely avoiding $T$. On every draw avoiding $T$, the surviving edge $F$ requires at least $1$ hit in $F \setminus T$. On every draw with $b$ selected and $x$ absent (mass $\delta_0$), there are no specials, no sites of $U_a \cup Q \cup U_b$, and at most one site of $P$; restoring $j$ must cover $\cM$ ($\tau(\cM) = 4$), so at least \emph{two} selected sites $w_1, w_2 \in Z \setminus \{j\}$ are required, both satisfying $J(w_i) \subseteq J(j)$ and hence both lying in $F \setminus T$. Summing expected hits inside $F \setminus T$ gives
+Finally, form the $\frac{1}{r}$-packing of $\bone_{V \setminus \{j\}}$ on $\cN \setminus j$, using unnormalized mass $r$ in total. All private minima survive, so $T = \{b, c_1\} \cup U_a$ is hit only on the union of the unit-mass event $\{b \in B_t\}$ and the unit-mass event $\{c_1 \in B_t\}$. Let $\delta_0 \ge 0$ be the mass of the event $\{b \in B_t,\, c_1 \notin B_t\}$; then the union of the two events has mass $1 + \delta_0$, leaving mass $r - 1 - \delta_0$ completely avoiding $T$. On every draw avoiding $T$, the surviving edge $F$ requires at least $1$ hit in $F \setminus T$. On every draw in $\{b \in B_t,\, c_1 \notin B_t\}$ (mass $\delta_0$), there are no specials, no sites of $U_a \cup Q \cup U_b$, and at most one site of $P$; restoring $j$ must cover $\cM$ ($\tau(\cM) = 4$), so at least \emph{two} selected sites $w_1, w_2 \in Z \setminus \{j\}$ are required, both satisfying $J(w_i) \subseteq J(j)$ and hence both lying in $F \setminus T$. Summing expected hits inside $F \setminus T$ gives
 \[
 |F \setminus T| \;\ge\; (r - 1 - \delta_0)\cdot 1 + \delta_0 \cdot 2 \;=\; r - 1 + \delta_0 \;>\; r - 2 \;\ge\; |F \setminus T|,
 \]
 a contradiction.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{thm:nonsharp}]
-(1) Fix any index $k \in \{1, \dots, m\}$ and any matched site $x \in A_k \cap B_k$ (there are $d + 1$ choices of $x$). Set $H_{k, x} := (B_k \setminus A_k) \cup \{x\}$, of size $s - d$. Every edge $A_i$ meets $H_{k, x}$ in at most one vertex (for $i = k$, $A_k \cap H_{k, x} = \{x\}$; for $i \neq k$, $|A_i \cap B_k| = 1$). Defining weights $\alpha_i := (1 - |A_i \cap H_{k, x}|)/d \ge 0$, the identity $B^T A = J + d I$ gives $\sum_i \alpha_i = q - 1$ and $\sum_i \alpha_i \bone_{B_i} = \bone_W - \bone_{H_{k, x}}$. If $q = r + 1$, then $\sum_i \alpha_i = r$ and $y := \bone_W - \bone_{H_{k, x}}$ is an integral capacity vector on $W$ of total weight $m - (s - d) = (r + 1)s - d - s + d = r s$. If $d = 1$ and $q \ge r + 1$, then $\alpha_i \in \{0, 1\}$ selects $q - 1$ pairwise-disjoint covers $B_i$; trimming uniformly to any $r$ of them yields an integral capacity vector $y \in \{0, 1\}^W$ of total weight $r s$ with unused site set $H' := \{w \in W : y_w = 0\}$ of size $m - r s$.
+\begin{proof}[Proof of Theorem~\ref{thm:larger-order}]
+(1) Fix any index $k \in \{1, \dots, m\}$ and any matched site $x \in A_k \cap B_k$ (there are $d + 1$ choices of $x$). Set $H_{k, x} := (B_k \setminus A_k) \cup \{x\}$, of size $s - d$. Every edge $A_i$ meets $H_{k, x}$ in at most one vertex (for $i = k$, $A_k \cap H_{k, x} = \{x\}$; for $i \neq k$, $|A_i \cap B_k| = 1$). Defining weights $\alpha_i := (1 - |A_i \cap H_{k, x}|)/d \ge 0$, the identity $B^T A = J + d I$ gives $\sum_i \alpha_i = q - 1$ and $\sum_i \alpha_i \bone_{B_i} = \bone_W - \bone_{H_{k, x}}$. If $q = r + 1$, then $\sum_i \alpha_i = r$ and $y := \bone_W - \bone_{H_{k, x}}$ is an integral capacity vector on $W$ of total weight $m - (s - d) = (r + 1)s - d - s + d = r s$. If $d = 1$ and $q \ge r + 1$, then $\alpha_i \in \{0, 1\}$ selects $q - 1$ pairwise-disjoint covers $B_i$; trimming uniformly to any $r$ of them yields an integral capacity vector $y \in \{0, 1\}^W$ of total weight $r s$. In either case, $y \in \{0, 1\}^W$ has total weight $r s$ and unused site set $H' := \{w \in W : y_w = 0\}$ of size $m - r s$ (with $H' = H_{k, x}$ when $q = r + 1$).
 
-On each resulting test vector $y$ (which is a sum $\sum_i \lambda_i \bone_{B_i}$ with $\sum_i \lambda_i = r$), set $h_y := \min_S y(S)$ over all $u$-private ordinary traces $S$, and assign capacity $r - h_y \ge 0$ at $u$ on the proper $r$-ideal minor $(\cN \setminus (D \setminus \{u\})) / C$. Because $y$ packs $r$ covers of $\cM$ and every $u$-private edge clears $(r - h_y) + h_y = r$, the capacities are feasible. Total ordinary capacity $r s$ forces every draw to select a minimum cover $B_i$ and saturate $y$; nonsingularity of $B$ pins the scaled cover weights uniquely to $\lambda_i$. Every bad cover ($g_i = 0$) requires $u$, so the root budget $r - h_y$ satisfies $r - h_y \ge \sum_i \lambda_i (1 - g_i) = r - \sum_i \lambda_i g_i$, giving $h_y \le \sum_i \lambda_i g_i$. Conversely, every $u$-private trace hits every good cover, so $h_y \ge \sum_i \lambda_i g_i$, forcing equality $h_y = \sum_i \lambda_i g_i$. Since every $u$-private trace $S$ has size at least $h$, we have $y(P) = |P| - |H' \cap P| = h - |H' \cap P|$ and $h_y = \min_S (|S| - |H' \cap S|) \ge h - |H'|$, so
+On each resulting test vector $y$ (which is a sum $\sum_i \lambda_i \bone_{B_i}$ with $\sum_i \lambda_i = r$), set $h_y := \min_S y(S)$ over all $u$-private ordinary traces $S$, and assign capacity $r - h_y \ge 0$ at $u$ on the proper $r$-ideal minor $(\cN \setminus (D \setminus \{u\})) / C$. Because $y$ packs $r$ covers of $\cM$ and every $u$-private edge receives at least $(r - h_y) + h_y = r$, the capacities are feasible. Total ordinary capacity $r s$ forces every draw to select a minimum cover $B_i$ and saturate $y$; nonsingularity of $B$ uniquely determines the scaled cover weights as $\lambda_i$. Every bad cover ($g_i = 0$) requires $u$, so the root capacity $r - h_y$ satisfies $r - h_y \ge \sum_i \lambda_i (1 - g_i) = r - \sum_i \lambda_i g_i$, giving $h_y \le \sum_i \lambda_i g_i$. Conversely, every $u$-private trace hits every good cover, so $h_y \ge \sum_i \lambda_i g_i$, forcing equality $h_y = \sum_i \lambda_i g_i$. Since every $u$-private trace $S$ has size at least $h$, we have $y(P) = |P| - |H' \cap P| = h - |H' \cap P|$ and $h_y = \min_S (|S| - |H' \cap S|) \ge h - |H'|$, so
 \[
 \sum_{i = 1}^m \lambda_i e_i \;=\; y(P) - \sum_{i = 1}^m \lambda_i g_i \;=\; y(P) - h_y \;\le\; |H'| - |H' \cap P| \;=\; |H' \setminus P|.
 \]
-Uniformly average over all $m(d + 1)$ pairs $(k, x)$ (and over all $\binom{q - 1}{r}$ trimmings when $d = 1$): by the diagonal of $A^T B = J + d I$, each vertex $w \in W$ is an unmatched member of $s - d - 1$ covers and a matched member of $d + 1$ covers, so its hole probability in $H_{k, x}$ is $(s - d)/m$. Each cover $B_i$ has mean weight $(q - 1)/m$ before trimming and $r/m$ after trimming, while each vertex $w \in W$ has mean unused capacity $(m - r s)/m$. Averaging the displayed inequality gives $\frac{r}{m}\sum_i e_i \le \frac{m - r s}{m}(m - h)$, proving~\eqref{eq:excess-bound}.
+Uniformly average over all $m(d + 1)$ pairs $(k, x)$ (and over all $\binom{q - 1}{r}$ trimmings when $d = 1$): by the diagonal of $A^T B = J + d I$, each vertex $w \in W$ is an unmatched member of $s - d - 1$ covers and a matched member of $d + 1$ covers, so its hole probability in $H_{k, x}$ is $\frac{(s - d - 1)(d + 1) + (d + 1)}{m(d + 1)} = \frac{s - d}{m}$. Each cover $B_i$ has mean weight $(q - 1)/m$ before trimming and $r/m$ after trimming, while each vertex $w \in W$ has mean unused capacity $(m - r s)/m$. Averaging the displayed inequality gives $\frac{r}{m}\sum_i e_i \le \frac{m - r s}{m}(m - h)$, proving~\eqref{eq:excess-bound}.
 
 (2) Extend the given list of at most $r$ covers to length $r$ by repeating one of its covers, and let $y := \sum_{j = 1}^r \bone_{B_{i_j}}$ be the sum of their incidence vectors on $W$ (so $\sum_{w \in W} y_w = r s$, and $y$ covers every edge of $\cM$ to width $r$). Put $h_y := \min_S y(S)$ over all $u$-private traces $S$, and assign capacity $\max(0, r - h_y)$ at $u$ on $(\cN \setminus (D \setminus \{u\})) / C$. As in~(1), total ordinary capacity $r s$ and nonsingularity of $B$ uniquely force the scaled cover weights to equal the list multiplicities. Let $g$ be the number of good covers in this extended length-$r$ list; since at least one bad cover is listed, $r - g \ge 1$ units of bad draws require $u$, forcing $\max(0, r - h_y) \ge r - g \ge 1$, so $r - h_y \ge r - g$ and hence $h_y \le g$. On the other hand, every $u$-private trace $S$ meets each of the $g$ good copies at least once, so $y(S) \ge g$. Thus any $u$-private trace $S$ attaining $h_y = g$ must avoid every listed bad cover and meet each listed good cover exactly once.
 
@@ -1314,11 +1322,11 @@ Uniformly average over all $m(d + 1)$ pairs $(k, x)$ (and over all $\binom{q - 1
 
 \emph{Wider odd cycles ($s = 2, d = 1, m = 2q - 1$):} A shortest trace $P$ of size $h \le r - 1$ hits at most $2r - 2$ cycle edges, leaving at least $m - (2r - 2) \ge 3$ bad edges. Suppose a maximal run of consecutive good edges has odd length $2k + 1$ ($2k + 1 \le 2r - 2 \implies k \le r - 2$). List its two bounding bad edges together with the $k$ even-numbered good edges of the run (total $k + 2 \le r$ edges). By~(2), the resulting trace $S$ avoids both endpoints of the run; hitting the first good edge forces the second vertex into $S$, exactness on the second forces the third vertex out, and iterating leaves the $(2k + 1)$-st good edge uncovered, a contradiction. Hence every maximal good run has even length $2t_i$, so the number of good edges is even and $\Lambda = \sum_{i = 1}^m (|B_i \cap P| - g_i) = 2h - (\text{\# good edges})$ is even.
 
-Finally, suppose $q = r + 2$ ($m = 2r + 3$), good edges exist, the alternating maximal bad runs have lengths $b_i$, and $o \ge 3$ of the $b_i$ are odd. Each even good path of length $2t_i$ has a unique minimum vertex cover $R_i$ consisting of its $t_i$ odd-position internal vertices; let $R := \bigcup_i R_i$. In each bad run of length $b_i$, list an edge cover of all its $b_i + 1$ vertices using $\lfloor b_i / 2 \rfloor + 1$ bad edges (pairing successive vertices and adding the last edge if needed), and in each good run list its $t_i - 1$ interior even-numbered edges $2, 4, \dots, 2t_i - 2$. Because every vertex of every bad run (including both endpoints of every good run) is barred and the even good edges force exactness, every vertex outside $R$ is barred while $R$ itself is forced. The total number of listed edges is
+Finally, suppose $q = r + 2$ ($m = 2r + 3$), good edges exist, the equal number of alternating maximal good and bad runs have lengths $2t_i$ and $b_i$, and $o \ge 3$ of the $b_i$ are odd. Each even good path of length $2t_i$ has a unique minimum vertex cover $R_i$ consisting of its $t_i$ odd-position internal vertices; let $R := \bigcup_i R_i$. In each bad run of length $b_i$, list an edge cover of all its $b_i + 1$ vertices using $\lfloor b_i / 2 \rfloor + 1$ bad edges (pairing successive vertices and adding the last edge if needed), and in each good run list its $t_i - 1$ interior even-numbered edges $2, 4, \dots, 2t_i - 2$. Because every vertex of every bad run (including both endpoints of every good run) is excluded and the even good edges force exactness, every vertex outside $R$ is excluded while $R$ itself is forced. The total number of listed edges is
 \[
 \sum_i (t_i - 1) + \sum_i \left(\left\lfloor \frac{b_i}{2} \right\rfloor + 1\right) \;=\; \sum_i t_i + \sum_i \left\lfloor \frac{b_i}{2} \right\rfloor \;=\; \frac{2r + 3 - o}{2} \;\le\; r \qquad (o \ge 3).
 \]
-By~(2), $R$ itself is an actual $u$-private trace. Since every $u$-private trace must cover all the vertex-disjoint even good paths, every trace has size at least $|R|$ with equality only at $R$; thus $h = |R| = \sum_i t_i$, $\Lambda = 0$, and $R$ is unique.
+By~(2), $R$ itself is a $u$-private trace. Since every $u$-private trace must cover all the vertex-disjoint even good paths, every trace has size at least $|R|$ with equality only at $R$; thus $h = |R| = \sum_i t_i$, $\Lambda = 0$, and $R$ is unique.
 \end{proof}
 
 \section*{Acknowledgments}

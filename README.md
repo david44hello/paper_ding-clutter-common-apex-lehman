@@ -1,14 +1,16 @@
 # Exclusions for Ding's (1993) Clutter Conjecture: Common-Apex (Ranks 3–8) and Infinite Lehman-Minor Families
 
 **Author:** Dave Goel  
-**Version:** 2.01 (December 7, 2026; 33 pages; first version December 6, 2026)  
+**Version:** 2.02 (December 7, 2026; 34 pages; first version December 6, 2026)  
 **Lean 4 formalization & Palomar registration:** `v2.00` (December 7, 2026; `PALOMAR-2026-12-07-000030` v1)
 
-## Paper (Version 2.01)
+## Paper (Version 2.02)
 
-- **Manuscript (33 pages, 4 figures):** [`ding_clutter_common_apex_lehman_v2.01_988c5715.pdf`](ding_clutter_common_apex_lehman_v2.01_988c5715.pdf)
+- **Manuscript (34 pages, 4 figures):** [`ding_clutter_common_apex_lehman_v2.02_2f3df440.pdf`](ding_clutter_common_apex_lehman_v2.02_2f3df440.pdf)
+  - Hexagon Math: https://hexagonmath.org/2612.00717
   - Zenodo (all versions): https://doi.org/10.5281/zenodo.24899156
-- **Standalone LaTeX source:** [`ding_clutter_common_apex_lehman_v2.01.tex`](ding_clutter_common_apex_lehman_v2.01.tex) (reproduces the PDF identically)
+  - Companion paper: https://hexagonmath.org/2612.00674
+- **Standalone LaTeX source:** [`ding_clutter_common_apex_lehman_v2.02.tex`](ding_clutter_common_apex_lehman_v2.02.tex) (reproduces the PDF identically)
 
 ## Summary
 
@@ -27,13 +29,13 @@ This paper establishes three structural advances for $r \ge 3$:
 
 ## Contents
 
-- `ding_clutter_common_apex_lehman_v2.01_988c5715.pdf` — Focused paper (version 2.01, 33 pages, 4 figures; Zenodo all versions https://doi.org/10.5281/zenodo.24899156).
-- `ding_clutter_common_apex_lehman_v2.01.tex` — Complete standalone LaTeX source (version 2.01; reproduces the PDF identically).
+- `ding_clutter_common_apex_lehman_v2.02_2f3df440.pdf` — Focused paper (version 2.02, 34 pages, 4 figures; Hexagon Math https://hexagonmath.org/2612.00717; Zenodo all versions https://doi.org/10.5281/zenodo.24899156).
+- `ding_clutter_common_apex_lehman_v2.02.tex` — Complete standalone LaTeX source (version 2.02; reproduces the PDF identically).
 - `lean/` — Lean 4 formalization, Palomar registry challenge/solution pair (`RegistryChallenge.lean`, `RegistrySolution.lean`, `formalization.yaml`), and verification scripts.
 - `comparator/` — Full 20-target `lake comparator` challenge and configuration.
 - `LICENSE` and `NOTICE` — Apache License 2.0 (applies to repository code, Lean 4 formalization, and comparator infrastructure).
 
 ## Rights
 
-- **Paper PDF and LaTeX source (`ding_clutter_common_apex_lehman_v2.01_988c5715.pdf`, `ding_clutter_common_apex_lehman_v2.01.tex`):** Copyright (C) Dave Goel. All rights reserved.
+- **Paper PDF and LaTeX source (`ding_clutter_common_apex_lehman_v2.02_2f3df440.pdf`, `ding_clutter_common_apex_lehman_v2.02.tex`):** Copyright (C) Dave Goel. All rights reserved.
 - **Lean 4 formalization, comparator, and repository code (`lean/`, `comparator/`):** Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
