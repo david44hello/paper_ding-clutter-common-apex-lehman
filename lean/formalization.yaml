@@ -8,8 +8,11 @@ project:
     20 numbered results of the paper (11 flagship theorems, propositions, and headline
     corollaries compared directly in lean/RegistryChallenge.lean and lean/RegistrySolution.lean,
     backed by the full 20-declaration library DingClutter.Paper.Statements): (1) Section 3
-    foundations and examples: exact all-r >= 2 equivalence between Ding's unweighted conjecture
-    and weighted r-idealness (Theorem 3.2), the infinite all-r >= 3 non-minimally-non-ideal
+    foundations and examples: exact all-r >= 2 equivalence (Theorem 3.2) between the unweighted
+    statement (every minor-minimal unweighted tau_r-gap clutter with no J_k minor for k >= 2 has
+    a Lehman core) and the weighted r-idealness statement (every minor-minimal non-r-ideal clutter
+    is either isomorphic to some J_k with k >= 2 or has a Lehman core and minimum edge size <= r),
+    the infinite all-r >= 3 non-minimally-non-ideal
     Lehman-core family N_r* together with its explicit C_3^2 = J_2 triangle-minor collapse for
     all r >= 4 (Theorem 3.3), the 14-vertex 21-edge witness N_3* proved 2-ideal and
     minor-minimal non-3-ideal yet not minimally non-ideal via pure-kernel peeling certificates
@@ -18,14 +21,23 @@ project:
     universal tau(N_0) = 1, multi-sink descent, quadratic rank floor r >= (Delta + 1)^2 + 2 >= 6,
     and sharpened order ceiling n <= (r - 1)*floor(r/2) + 1 (Theorem 4.1), boundary exclusion
     at Delta = 1, n = 3r - 2, |U_1| = r - 1 for r in {6, 7, 8, 9} and common-apex closure for
-    r <= 7 via self-contained Balinski half-integrality (Theorem 4.3), universal |U_1| != 6
+    r <= 7 using a self-contained fractional perfect matching decomposition on finite loopless
+    multigraphs into half-integral extreme points (Theorem 4.3), universal |U_1| != 6
     (forcing |U_1| >= 7 for all r >= 8) and exclusion of r = 8, |U_1| = 7 (Theorem 4.5), and
     complete common-apex exclusion tau(N_r) >= 2 across all six consecutive ranks r = 3..8
-    (Corollary 4.6); and (3) Section 5 all-rank Lehman-minor exclusions: sharp-order pure-deletion
-    exclusions s <= 3, |D| >= 3, and s = 3 containment/order floors (Theorem 5.2), sharp-order
-    (2, 1) noncycle and (2, 2) exclusions for all r >= 4 (Theorem 5.4), and nonsharp excess
-    bounds, repeated-label avoidance/exactness, thin three-cover odd-cycle avoidance, and wider
-    odd-cycle even-run parity and unique shortest trace laws (Theorem 5.5). All 9 supporting
+    (Corollary 4.6); and (3) Section 5 all-rank Lehman-minor exclusions, all sharing the common
+    hypothesis that N is minor-minimal non-r-ideal with minimum edge size r: sharp-order
+    pure-deletion exclusions s <= 3, |D| >= 3, and s = 3 containment/order floors (Theorem 5.2),
+    sharp-order (2, 1) noncycle and (2, 2) exclusions for all r >= 4 (Theorem 5.4), and
+    nonsharp excess/avoidance/parity/uniqueness laws for an active root u in D and Lehman core
+    M = N \ D / C (Theorem 5.5), where a minimum-size cover B of M is called good at u if it meets
+    every u-private ordinary trace on W = V \ (D U C) and bad otherwise: quantitative excess
+    bounds (under d = 1 or q = r + 1), exact-hitting and bad-cover avoidance for any list of at
+    most r minimum covers containing at least one bad cover, thin three-cover odd-cycle exclusion
+    (at q = r + 1, s = 3, d = 1, when cycle length k plus bad-cover witness-list length <= r),
+    and wider odd-cycle (s = 2, d = 1, m = 2q - 1) unconditional even-run parity together with
+    conditional shortest-trace uniqueness when q = r + 2 and the cycle has at least three odd
+    maximal runs of bad edges. All 9 supporting
     numbered results (Lemmas 2.2-2.4, Example 3.1, Corollary 3.6, Lemmas 4.2, 4.4, 5.1, and 5.3)
     are likewise proved unconditionally from Lean's three standard axioms alone in
     DingClutter.Paper.Statements and compared in comparator/Challenge.lean.
@@ -84,7 +96,14 @@ sources:
   id: 10.1515/9781400869930-015
   type: paper
   relationship: background
-  note: Half-integrality of extreme points of the fractional vertex-cover/matching polytope; proved directly in Lean in DingClutter/Proofs/Balinski.lean for Theorem 4.3.
+  note: >-
+    Background reference for half-integrality in matching/covering polyhedra. What is proved
+    directly in Lean (DingClutter/Proofs/Balinski.lean) is the fractional perfect matching
+    decomposition on finite loopless multigraphs: every nonnegative edge weighting satisfying the
+    degree equality sum_{e ni v} x(e) = 1 at every vertex decomposes into a convex combination of
+    half-integral extreme points in {0, 1/2, 1}^E (disjoint K_2 blocks and simple odd cycles).
+    Theorem 4.3 applies this decomposition to a fractional perfect matching on the boundary 2-edge
+    multigraph to carry out the 2-coloring averaging step.
 status:
   scope: >-
     Formalizes all 20 numbered results of the v1.02 paper (Zenodo 10.5281/zenodo.24899157,
@@ -131,8 +150,9 @@ fidelity:
     minors of N_3* (and hence minor-minimality by +2 mod 14 cyclic symmetry) via 8 explicit
     kernel-checked decide 1-cover peeling trees in DingClutter/Proofs/NStarCerts.lean (zero
     native_decide); (4) Lemma 2.2 uses Mathlib's geometric_hahn_banach_point_closed for
-    polyhedral separation, and Theorem 4.3 uses a self-contained Lean proof of Balinski's
-    half-integral extreme-point theorem in DingClutter/Proofs/Balinski.lean.
+    polyhedral separation, and Theorem 4.3 uses a self-contained Lean proof in
+    DingClutter/Proofs/Balinski.lean decomposing fractional perfect matchings on finite loopless
+    multigraphs (with vertex degree equalities) into half-integral extreme points.
 review:
   status: agent-reviewed
   reviewers:
@@ -157,11 +177,11 @@ review:
 alignment:
   namespace: DingClutter
   statements:
-  - source: "Theorem 3.2: Exact polyhedral equivalence of Ding's unweighted conjecture and weighted r-idealness for all r >= 2"
+  - source: "Theorem 3.2: Exact polyhedral equivalence for all r >= 2 between the unweighted statement (every minor-minimal unweighted tau_r-gap clutter with no J_k minor for k >= 2 has a Lehman core) and the weighted characterization (every minor-minimal non-r-ideal clutter is isomorphic to some J_k with k >= 2 or has a Lehman core and minimum edge size <= r)"
     lean: DingClutter.theorem_3_2_weighted_equivalence
     module: RegistryChallenge
     status: proved
-    note: Proved unconditionally for all r >= 2 over Clutter Nat via parallel replication and J_k-minor preservation.
+    note: "Proved unconditionally for all r >= 2 over Clutter Nat via parallel replication and J_k-minor preservation: unweighted side excludes J_k (k >= 2) minors and concludes HasLehmanCore; weighted side concludes either isomorphism to J_k (k >= 2) or HasLehmanCore with minEdgeSize <= r."
   - source: "Theorem 3.3: All-r >= 3 non-mni Lehman-core family N_r* and r >= 4 explicit C_3^2 = J_2 triangle-minor collapse"
     lean: DingClutter.theorem_3_3_NStar_family
     module: RegistryChallenge
@@ -186,7 +206,7 @@ alignment:
     lean: DingClutter.theorem_4_3_boundary_exclusion_r6789
     module: RegistryChallenge
     status: proved
-    note: Proved unconditionally via self-contained Balinski half-integrality and 2-coloring averaging (Balinski.lean, CommonApexBoundary.lean).
+    note: Proved unconditionally via fractional perfect matching half-integral extreme-point decomposition on finite loopless multigraphs and 2-coloring averaging (Balinski.lean, CommonApexBoundary.lean).
   - source: "Theorem 4.5: Exclusion of |U_1| = 6 for all r >= 8 (forcing |U_1| >= 7) and exclusion of r = 8, |U_1| = 7"
     lean: DingClutter.theorem_4_5_U1_6_and_r8_exclusion
     module: RegistryChallenge
@@ -197,18 +217,31 @@ alignment:
     module: RegistryChallenge
     status: proved
     note: Proved unconditionally for all r in {3, 4, 5, 6, 7, 8} and every minor-minimal non-r-ideal clutter N with minEdgeSize = r.
-  - source: "Theorem 5.2: All-r >= 3 sharp-order pure-deletion exclusions"
+  - source: "Theorem 5.2: All-r >= 3 sharp-order pure-deletion exclusions for minor-minimal non-r-ideal clutters N with minEdgeSize = r"
     lean: DingClutter.theorem_5_2_sharp_pure_deletion
     module: RegistryChallenge
     status: proved
-    note: Proved unconditionally for all r >= 3, minimal cover D of N_r with |D| >= 2, and sharp-order Lehman core M = N \ D with minEdgeSize >= r + 1 and |V(M)| = r*tau(M) + 1.
-  - source: "Theorem 5.4: All-rank r >= 4 sharp-order (2, 1) noncycle and (2, 2) exclusions"
+    note: Proved unconditionally for all r >= 3, any minor-minimal non-r-ideal clutter N with minEdgeSize = r, minimal cover D of N_r with |D| >= 2, and sharp-order Lehman core M = N \ D with minEdgeSize >= r + 1 and |V(M)| = r*tau(M) + 1.
+  - source: "Theorem 5.4: All-rank r >= 4 sharp-order (2, 1) noncycle and (2, 2) exclusions for minor-minimal non-r-ideal clutters N with minEdgeSize = r"
     lean: DingClutter.theorem_5_4_sharp_dc_exclusions
     module: RegistryChallenge
     status: proved
-    note: Proved unconditionally for all r >= 4, tau(N_r) >= 2, |D| = 2, 1 <= |C| <= r - 2, and sharp-order Lehman core M = N \ D / C with minEdgeSize >= r + 1 and |V(M)| = r*tau(M) + 1.
-  - source: "Theorem 5.5: All-rank nonsharp excess bound, repeated-label avoidance/exactness, thin three-cover odd-cycle avoidance, and wider odd-cycle parity/uniqueness"
+    note: Proved unconditionally for all r >= 4, any minor-minimal non-r-ideal clutter N with minEdgeSize = r, tau(N_r) >= 2, |D| = 2, 1 <= |C| <= r - 2, and sharp-order Lehman core M = N \ D / C with minEdgeSize >= r + 1 and |V(M)| = r*tau(M) + 1.
+  - source: "Theorem 5.5: All-rank nonsharp excess bound, repeated-label exact-hitting/avoidance, thin three-cover odd-cycle exclusion, and wider odd-cycle parity/uniqueness for minor-minimal non-r-ideal clutters N with minEdgeSize = r"
     lean: DingClutter.theorem_5_5_nonsharp_excess_and_parity
     module: RegistryChallenge
     status: proved
-    note: Proved unconditionally for all r >= 3, tau(N_r) >= 2, |D| >= 2, Lehman core M = N \ D / C with minEdgeSize >= r + 1, active root u in D, and shortest u-private trace P with |P| <= r - 1 (with the quantitative excess bound carrying the paper's side condition d = 1 or q = r + 1).
+    note: >-
+      Proved unconditionally for all r >= 3, any minor-minimal non-r-ideal clutter N with
+      minEdgeSize = r, tau(N_r) >= 2, |D| >= 2, Lehman core M = N \ D / C with minEdgeSize >= r + 1,
+      active root u in D, and shortest u-private ordinary trace P on W = V \ (D U C) with
+      |P| = h <= r - 1. A minimum-size cover B of M is good at u (IsGoodCoverAt) if B meets every
+      u-private ordinary trace, and bad otherwise. Quantitative excess bound
+      r*totalExcess <= (m - r*s)*(m - h) assumes d = 1 or q = r + 1; exact-hitting (|B cap S| = 1
+      on good covers) and avoidance (disjoint from bad covers) holds for any list L of <= r minimum
+      covers containing at least one bad cover; thin three-cover odd-cycle exclusion (q = r + 1,
+      s = 3, d = 1) excludes odd cycles of length k with specified bad-cover witnesses from badList
+      when k + badList.length <= r; wider odd-cycle (s = 2, d = 1, m = 2q - 1) proves even good-run
+      length and even totalExcess unconditionally, and proves totalExcess = 0 and uniqueness of the
+      shortest trace P when q = r + 2 and the cycle contains at least three odd maximal runs of bad
+      edges.
