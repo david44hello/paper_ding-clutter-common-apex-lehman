@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-20 16:05:24 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `51a608eb61f12a598118d745c18fc7c8f8325a92f8656f5a66809294facb8afb`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 16:05:18 UTC** (signed by DigiCert, serial `0x01CCD6782CB5C2B3A070B2B0376DB515`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 16:05 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980952 at 2026-12-20 16:21:22 UTC** (block hash `00000000000000000000c81276e5eadf28c3a0e06761091811f578b690acaba5`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -59,8 +59,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `51a608eb61f12a598118d745c18fc7c8f8325a92f8656f5a66809294facb8afb`) at **`2026-12-20 16:05:18 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `ding_clutter_common_apex_lehman_v3.pdf.tsr` certifies `ding_clutter_common_apex_lehman_v3.pdf` (SHA-256 `deffb2dfc75fbe0eb7117ea3619ab8127d04909e1e7470fd34d4ea36a0696af1`) at **`2026-12-20 16:05:18 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `51a608eb61f12a598118d745c18fc7c8f8325a92f8656f5a66809294facb8afb`) — **Pending Bitcoin confirmation — submitted 2026-12-20 16:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `ding_clutter_common_apex_lehman_v3.pdf.ots` certifies `ding_clutter_common_apex_lehman_v3.pdf` (SHA-256 `deffb2dfc75fbe0eb7117ea3619ab8127d04909e1e7470fd34d4ea36a0696af1`) — **Pending Bitcoin confirmation — submitted 2026-12-20 16:05 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `51a608eb61f12a598118d745c18fc7c8f8325a92f8656f5a66809294facb8afb`) — **Confirmed in Bitcoin block #980952 at `2026-12-20 16:21:22 UTC`** (block `00000000000000000000c81276e5eadf28c3a0e06761091811f578b690acaba5`).
+- **OpenTimestamps (`.ots`):** `ding_clutter_common_apex_lehman_v3.pdf.ots` certifies `ding_clutter_common_apex_lehman_v3.pdf` (SHA-256 `deffb2dfc75fbe0eb7117ea3619ab8127d04909e1e7470fd34d4ea36a0696af1`) — **Confirmed in Bitcoin block #980952 at `2026-12-20 16:21:22 UTC`** (block `00000000000000000000c81276e5eadf28c3a0e06761091811f578b690acaba5`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25455358
