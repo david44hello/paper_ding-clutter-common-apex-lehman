@@ -8,7 +8,7 @@
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,positioning,patterns,shapes.geometric,fit,backgrounds}
-\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!70!black]{hyperref}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -57,15 +57,32 @@ Common-Apex (Ranks 3--8) and Infinite Lehman-Minor Families}}
 
 \author{Dave Goel}
 
-\date{\small First version: December 6, 2026. This version: December 20, 2026.}
+\date{\small \href{https://doi.org/10.5281/zenodo.24899157}{December 6, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/IIKFK.AVCLE}{mathpreprints.org/IIKFK.AVCLE}}
 
+\usepackage{xurl}
+\urlstyle{same}
+\dimen\footins=9.2in
 \begin{document}
 \maketitle
+\thispagestyle{empty}
+\enlargethispage{24pt}
+{\renewcommand{\footnotesize}{\fontsize{7.5}{8.8}\selectfont}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-06, 17:09 UTC} --- v1.02: \href{https://doi.org/10.5281/zenodo.24899157}{doi:10.5281/zenodo.24899157} (latest \href{https://doi.org/10.5281/zenodo.24899156}{24899156}) $\cdot$ \href{https://hexagonmath.org/2612.00717}{Hexagon 2612.00717}
+\item \textbf{2026-12-07, 18:26 UTC} --- v2.01: \href{https://doi.org/10.5281/zenodo.24947604}{doi:10.5281/zenodo.24947604} $\cdot$ \href{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.01}{GitHub v2.01}
+\item \textbf{2026-12-07, 20:34 UTC} --- v2.02: \href{https://doi.org/10.5281/zenodo.24952337}{doi:10.5281/zenodo.24952337} $\cdot$ \href{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.02}{GitHub v2.02}
+\item \textbf{2026-12-20, 16:03 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25455358}{doi:10.5281/zenodo.25455358} $\cdot$ \href{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v3}{GitHub v3}
+\item \textbf{2026-12-23, 04:34 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25551797}{doi:10.5281/zenodo.25551797} $\cdot$ \href{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v4}{GitHub v4}
+\end{itemize}}
+\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Palomar entry \texttt{PALOMAR-2026-12-07-000030} v1 at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1} registers 11 selected statements, covering~Theorems~3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and~5.5, Proposition~3.4, and~Corollary~4.6, on tag \url{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.02/lean} ). All 20 checked statements (Theorems~3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and~5.5, Proposition~3.4, Corollaries~3.6 and~4.6, Lemmas~2.2--2.4, 4.2, 4.4, 5.1, and~5.3, and~Example~3.1) are proved unconditionally using only Lean's three standard axioms (expository background and Remark~1.1 in~Section~1, and the open problems in~Section~6, lie outside this formalization).}
+}
+\setcounter{footnote}{2}
 
 \begin{abstract}
 A clutter is a finite family of pairwise incomparable subsets of a ground set. For an integer $r \ge 1$, its $r$-cover number $\tau_r$ is the minimum total multiplicity of a vertex multiset hitting every edge at least $r$ times, with ordinary covering number $\tau := \tau_1$. In 1993, Guoli Ding proved that every minor-minimal clutter satisfying $\tau_2 < 2\tau$ either contains a degenerate projective plane $J_k$ ($k \ge 2$) as a minor or has minimum edges and minimum covers obeying Alfred Lehman's square-matrix core identity, and conjectured that the same dichotomy holds for every integer $r \ge 2$. The conjecture has remained open for every $r \ge 3$ for over three decades.
 
-We establish three structural advances for $r \ge 3$. First, calling a clutter \emph{$r$-ideal} if $\tau_r^{(w)} = r\tau^{(w)}$ for all nonnegative integer weights $w$ (and \emph{ideal} if $r$-ideal for all $r \ge 1$), we prove Ding's unweighted conjecture at rank $r$ is equivalent to characterizing minor-minimal non-$r$-ideal clutters for all $r \ge 2$. When $\min|e| = r$ and all proper minors are $r$-ideal, we prove $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal ($k \ge 2$) of the $r$-edges. We also build an infinite family (one for each $r \ge 3$) of Lehman-core clutters that are not minimally non-ideal: at $r = 3$, exhaustive computer search confirms its $14$-vertex member is minor-minimal non-$3$-ideal—refuting the strengthening to minimal non-idealness—whereas every $r \ge 4$ member has a triangle minor. Second, for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose $r$-edges share a common apex, we prove universal order and edge-size bounds and rule out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, for minor-minimal non-$r$-ideal clutters $\cN$ with $\min|e| = r$ whose $r$-edges need at least two vertices to cover, we consider proper Lehman minors $\cN \setminus D / C$ on $m$ vertices with minimum edge size $q \ge r + 1$ and covering number $s \ge 2$ (so $m \ge rs + 1$): at the minimum order $m = rs + 1$, we rule out infinite families under pure deletions ($C = \emptyset$, $r \ge 3$) and under $(|D|, |C|) \in \{(2, 1), (2, 2)\}$ ($r \ge 4$), and we establish excess and parity laws when $m > rs + 1$. These results are verified in Lean.\footnote{These results are verified in Lean~4 using only Lean's three standard axioms, checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32, and registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1} (registration covers the eleven main results only, tag \texttt{v2.02}) --- Lean source: \url{https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean} --- Details: all 20 numbered results of this paper are proved unconditionally from Lean's three standard axioms alone and comparator-checked with \texttt{nanoda}~0.4.32; the Palomar registry entry covers specifically the 11 compared main results (Theorems~3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and~5.5, Proposition~3.4, and Corollary~4.6), while all 9 supporting numbered results (Lemmas~2.2--2.4, 4.2, 4.4, 5.1, and~5.3, Example~3.1, and Corollary~3.6) are likewise proved and comparator-checked in the Lean source.}
+We establish three structural advances for $r \ge 3$. First, calling a clutter \emph{$r$-ideal} if $\tau_r^{(w)} = r\tau^{(w)}$ for all nonnegative integer weights $w$ (and \emph{ideal} if $r$-ideal for all $r \ge 1$), we prove Ding's unweighted conjecture at rank $r$ is equivalent to characterizing minor-minimal non-$r$-ideal clutters for all $r \ge 2$. When $\min|e| = r$ and all proper minors are $r$-ideal, we prove $r\tau - \tau_r \le k - 2$ whenever some edge avoids a $k$-transversal ($k \ge 2$) of the $r$-edges. We also build an infinite family (one for each $r \ge 3$) of Lehman-core clutters that are not minimally non-ideal: at $r = 3$, exhaustive computer search confirms its $14$-vertex member is minor-minimal non-$3$-ideal—refuting the strengthening to minimal non-idealness—whereas every $r \ge 4$ member has a triangle minor. Second, for minor-minimal non-$r$-ideal clutters of minimum edge size $r$ whose $r$-edges share a common apex, we prove universal order and edge-size bounds and rule out all such clutters for $r = 3, 4, 5, 6, 7, 8$. Third, for minor-minimal non-$r$-ideal clutters $\cN$ with $\min|e| = r$ whose $r$-edges need at least two vertices to cover, we consider proper Lehman minors $\cN \setminus D / C$ on $m$ vertices with minimum edge size $q \ge r + 1$ and covering number $s \ge 2$ (so $m \ge rs + 1$): at the minimum order $m = rs + 1$, we rule out infinite families under pure deletions ($C = \emptyset$, $r \ge 3$) and under $(|D|, |C|) \in \{(2, 1), (2, 2)\}$ ($r \ge 4$), and we establish excess and parity laws when $m > rs + 1$.\hspace{0.2em}\footnotemark[2]
 \end{abstract}
 
 \section{Introduction}
@@ -1331,7 +1348,7 @@ By~(2), $R$ itself is a $u$-private trace. Since every $u$-private trace must co
 
 \section*{Acknowledgments}
 
-This work was done overwhelmingly by AI models, steered by the author in a continuous critical dialogue, variously with Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author takes full responsibility for the paper.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \begin{thebibliography}{10}
 

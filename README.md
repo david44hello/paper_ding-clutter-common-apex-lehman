@@ -1,16 +1,13 @@
 # Exclusions for Ding's (1993) Clutter Conjecture: Common-Apex (Ranks 3–8) and Infinite Lehman-Minor Families
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v3` (December 20, 2026; 34 pages; first version December 6, 2026; wording update, mathematics and Lean source unchanged)  
-**Lean 4 formalization & Palomar registration:** `v2.00` / `v2.02` (`PALOMAR-2026-12-07-000030` v1)
-
-## Paper (Version `v3`)
-
-- **Manuscript (34 pages, 4 figures):** [`ding_clutter_common_apex_lehman_v3.pdf`](ding_clutter_common_apex_lehman_v3.pdf) (MD5 `5756f4a0992dfb55250e3bf2597a36d0`)
-  - Hexagon Math: https://hexagonmath.org/2612.00717
-  - Zenodo (`v3`): https://doi.org/10.5281/zenodo.25455358 · Zenodo (all versions): https://doi.org/10.5281/zenodo.24899156
-  - Companion paper: https://hexagonmath.org/2612.00674
-- **Standalone LaTeX source:** [`ding_clutter_common_apex_lehman_v3.tex`](ding_clutter_common_apex_lehman_v3.tex) (MD5 `bf568eae331fa53db474cb99e13b0ebe`)
+**Version:** v4  
+**Permanent record:** https://mathpreprints.org/IIKFK.AVCLE  
+**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25551797  
+**Hexagon Math:** https://hexagonmath.org/2612.00717  
+**Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.24899156  
+**Companion paper:** https://hexagonmath.org/2612.00674  
+**Cryptographic Timestamps:** https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/main/timestamps
 
 ## Summary
 
@@ -21,25 +18,21 @@ This paper establishes three structural advances for `r ≥ 3`:
 2. Universal order and edge-size bounds plus complete pure-hand elimination of all common-apex counterexamples of minimum edge size `r` for `r = 3, 4, 5, 6, 7, 8`.
 3. All-rank exclusions of infinite sharp-order (`m = rs + 1`) proper Lehman-minor families under pure deletions (`r ≥ 3`) and under `(|D|, |C|) ∈ {(2, 1), (2, 2)}` (`r ≥ 4`), together with quantitative excess and parity laws when `m > rs + 1`.
 
-## Lean 4 Formalization and Palomar Registry
+## Lean 4 Verification
 
-These results are verified in Lean 4 using only Lean's three standard axioms, checked with `lake comparator` using `nanoda 0.4.32`, and registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1 (registration covers the eleven main results only, tag `v2.02`; all 9 supporting results are also proved unconditionally and checked by `lake comparator` in the Lean source).
-
-- **Palomar entry:** [`PALOMAR-2026-12-07-000030` (version 1)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1) — registered on commit `5e962a6d` (tag `v2.02`), comparing all 11 main results (Theorems 3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, 5.5; Proposition 3.4; Corollary 4.6). The `lean/` and `comparator/` trees are byte-identical to registered tag `v2.02`.
-- **[lean/](lean/)** (tagged snapshot: [`v2.00/lean`](https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean)) — Lean 4.35.0 formalization (`DingClutter`, Mathlib `v4.35.0`): all 20 numbered results of the paper are proved unconditionally from Lean's three standard axioms alone (`propext`, `Classical.choice`, `Quot.sound`), with zero custom axioms, zero external hypotheses, zero `native_decide`, and zero `sorry`. Start with [lean/README.md](lean/README.md).
-- **[comparator/](comparator/)** — 20-target full-library `lake comparator` challenge and configuration for `DingClutter.Paper.Statements`. See [comparator/README.md](comparator/README.md).
+Lean 4 source: https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.00/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-12-07-000030` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-12-07-000030&version=1 registers 11 selected statements, covering Theorems 3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and 5.5, Proposition 3.4, and Corollary 4.6, on tag https://github.com/david44hello/paper_ding-clutter-common-apex-lehman/tree/v2.02/lean ). All 20 checked statements (Theorems 3.2, 3.3, 3.5, 4.1, 4.3, 4.5, 5.2, 5.4, and 5.5, Proposition 3.4, Corollaries 3.6 and 4.6, Lemmas 2.2–2.4, 4.2, 4.4, 5.1, and 5.3, and Example 3.1) are proved unconditionally using only Lean's three standard axioms (expository background and Remark 1.1 in Section 1, and the open problems in Section 6, lie outside this formalization).
 
 ## Contents
 
-- `ding_clutter_common_apex_lehman_v3.pdf` — Focused paper (`v3`, 34 pages, 4 figures).
-- `ding_clutter_common_apex_lehman_v3.tex` — Complete standalone LaTeX source (`v3`).
+- `ding_clutter_common_apex_lehman_v4.pdf` — Focused paper (`v4`, 34 pages, 4 figures).
+- `ding_clutter_common_apex_lehman_v4.tex` — Complete standalone LaTeX source (`v4`).
 - `lean/` — Lean 4 formalization, Palomar registry challenge/solution pair (`RegistryChallenge.lean`, `RegistrySolution.lean`, `formalization.yaml`), and verification scripts.
 - `comparator/` — Full 20-target `lake comparator` challenge and configuration.
 - `LICENSE` and `NOTICE` — Apache License 2.0 (applies to repository code, Lean 4 formalization, and comparator infrastructure).
 
 ## Rights
 
-- **Paper PDF and LaTeX source (`ding_clutter_common_apex_lehman_v3.pdf`, `ding_clutter_common_apex_lehman_v3.tex`):** Copyright (C) Dave Goel. All rights reserved.
+- **Paper PDF and LaTeX source (`ding_clutter_common_apex_lehman_v4.pdf`, `ding_clutter_common_apex_lehman_v4.tex`):** Copyright (C) Dave Goel. All rights reserved.
 - **Lean 4 formalization, comparator, and repository code (`lean/`, `comparator/`):** Copyright (C) Dave Goel 2026–now. Licensed under the Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 <!-- TIMESTAMP_PROOFS_START -->
